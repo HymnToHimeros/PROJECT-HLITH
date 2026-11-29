@@ -15,7 +15,7 @@
  */
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { leakedIds, shownName } from './kits/names.ts';
+import { notLiveIds, shownName } from './kits/names.ts';
 import { stripTags } from '../src/core/text/markup.ts';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -301,8 +301,8 @@ const live = await getJson<Record<string, unknown>>(`${BASE}/${manifest.zzz.live
 const all = await getJson<Record<string, unknown>>(`${BASE}/${VERSION}/character.json`);
 
 const ids = Object.keys(all).sort((a, b) => Number(a) - Number(b));
-// Leaks (T39): every new character in the manifest that isn't released yet gets its beta kit text on each run.
-const leaks = leakedIds(manifest.zzz.new, live).filter((id) => id in all);
+// Leaks (T39): every character in the newest build that the live game doesn't have yet gets its beta kit text on each run.
+const leaks = notLiveIds(all, live);
 const wanted = new Set([...Object.values(GROUPS).flat(), ...leaks]);
 const profiles = [];
 const kits = [];

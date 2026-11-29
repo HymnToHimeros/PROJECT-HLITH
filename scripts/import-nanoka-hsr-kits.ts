@@ -14,7 +14,7 @@
  */
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { leakedIds, shownName } from './kits/names.ts';
+import { notLiveIds, shownName } from './kits/names.ts';
 import { stripTags } from '../src/core/text/markup.ts';
 
 const ROOT = resolve(import.meta.dirname, '..');
@@ -211,8 +211,8 @@ function kitOf(id: string, d: Detail, version: string) {
 const manifest = await getJson<{ hsr: { latest: string; live: string; new?: { character?: number[] } } }>(MANIFEST);
 const live = await getJson<Record<string, unknown>>(`${BASE}/${manifest.hsr.live}/character.json`);
 const latest = await getJson<Record<string, unknown>>(`${BASE}/${manifest.hsr.latest}/character.json`);
-// Leaks (T39): every new character in the manifest that isn't released yet gets its beta kit text on each run.
-const leaks = leakedIds(manifest.hsr.new, live);
+// Leaks (T39): every character in the newest build that the live game doesn't have yet gets its beta kit text on each run.
+const leaks = notLiveIds(latest, live);
 const details: { id: string; version: string; released: boolean; d: Detail }[] = [];
 for (const id of new Set([...Object.values(GROUPS).flat(), ...leaks])) {
   const released = id in live;

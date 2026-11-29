@@ -116,6 +116,10 @@ describe('Kit importers: leaks are read on every run, raw text keys are never sh
     // The manifest's new characters that aren't live yet are the leaks.
     expect(leakedIds({ character: [1511, 1415] }, { '1415': {} })).toEqual(['1511']);
     expect(leakedIds(undefined, {})).toEqual([]);
+    // Two betas ahead (ZZZ 3.4 and 3.5): the manifest's "new" list names only 3.5's Secilia, but every
+    // character the newest build has and the live game doesn't is still not out.
+    const { notLiveIds } = await import('../scripts/kits/names.ts');
+    expect(notLiveIds({ '1011': {}, '1601': {}, '1671': {}, '1651': {} }, { '1011': {} })).toEqual(['1601', '1651', '1671']);
   });
 
   it('no stored kit label shows a raw text key (both games)', async () => {
