@@ -1275,6 +1275,15 @@
     "currency": "oroberyl"
   },
   {
+    "id": "roaming-wilderpaw-2026-11-25",
+    "title": "Roaming Wilderpaw",
+    "kind": "login",
+    "start": "2026-11-25T04:00:00.000Z",
+    "end": "2027-01-06T22:00:00.000Z",
+    "reward": null,
+    "currency": "oroberyl"
+  },
+  {
     "id": "season-of-scattering-2026-11-25",
     "title": "Season of Scattering",
     "kind": "event",
