@@ -17,6 +17,7 @@
  */
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { shownName } from './kits/names.ts';
 import { fetchWiki, infobox } from './schedule/wiki.ts';
 import { stripTags } from '../src/core/text/markup.ts';
 
@@ -97,7 +98,8 @@ const plain = (v: unknown) => stripTags(String(v));
 function hsr(data: Record<string, Record<string, unknown>>): Out[] {
   return Object.entries(data).map(([id, c]) => {
     const role = need(HSR_PATH, String(c.baseType), 'path', id);
-    let name = plain(c.en);
+    // A raw text key where the name belongs is never shown (T39): "No name yet".
+    let name = shownName(plain(c.en));
     // The Trailblazer's name is the player's choice; odd ids are Caelus, even Stelle.
     if (name === '{NICKNAME}') name = `Trailblazer · ${HSR_PATH_LABEL[role] ?? role} (${Number(id) % 2 ? 'Caelus' : 'Stelle'})`;
     const out: Out = {
@@ -122,7 +124,8 @@ function zzz(data: Record<string, Record<string, unknown>>): Out[] {
     const icon = typeof c.icon === 'string' ? c.icon : undefined;
     return {
       id,
-      name: plain(c.en),
+      // A raw text key where the name belongs ("Avatar_Female_Size03_Secilia", ZZZ 3.5 beta) is never shown (T39).
+      name: shownName(plain(c.en)),
       rarity: c.rank === 4 ? ('top' as const) : ('mid' as const),
       element: need(ZZZ_ELEMENT, Number(c.element), 'attribute', id),
       role: need(ZZZ_TYPE, Number(c.type), 'specialty', id),

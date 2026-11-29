@@ -13,3 +13,8 @@
   beta kits are back; Secilia (1671) is a leak with her 3.5 beta kit.
 - Tests: notLiveIds in tests/leaksInTeams.test.ts; the ZZZ kit test no
   longer hard-codes the 3.4 three.
+- Review fix (MANAGER): Secilia's name came through as the raw text key
+  "Avatar_Female_Size03_Secilia". import-nanoka.ts now runs every character
+  name through shownName() (T39), so she reads "No name yet" until the files
+  carry her name; nothing is taken from leaks. Test:
+  tests/characterNames.test.ts (no ZZZ or HSR name is a raw key).

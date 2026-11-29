@@ -5,7 +5,7 @@
  */
 export const NO_NAME = 'No name yet';
 
-const RAW_KEY = /^[A-Za-z0-9]+(?:_[A-Za-z0-9]+)+$/;
+export const RAW_KEY = /^[A-Za-z0-9]+(?:_[A-Za-z0-9]+)+$/;
 
 export const shownName = (name: string) => (RAW_KEY.test(name.trim()) ? NO_NAME : name);
 
