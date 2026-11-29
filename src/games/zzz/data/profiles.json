@@ -453,5 +453,12 @@
     "attribute": "ether",
     "faction": "Unknown Realm",
     "assistType": "defensive"
+  },
+  {
+    "characterId": "1671",
+    "specialty": "support",
+    "attribute": "windbite",
+    "faction": "Angels of Delusion",
+    "assistType": "defensive"
   }
 ]

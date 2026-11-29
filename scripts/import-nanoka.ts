@@ -17,6 +17,7 @@
  */
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { shownName } from './kits/names.ts';
 import { fetchWiki, infobox } from './schedule/wiki.ts';
 import { stripTags } from '../src/core/text/markup.ts';
 
@@ -97,7 +98,8 @@ const plain = (v: unknown) => stripTags(String(v));
 function hsr(data: Record<string, Record<string, unknown>>): Out[] {
   return Object.entries(data).map(([id, c]) => {
     const role = need(HSR_PATH, String(c.baseType), 'path', id);
-    let name = plain(c.en);
+    // A raw text key where the name belongs is never shown (T39): "No name yet".
+    let name = shownName(plain(c.en));
     // The Trailblazer's name is the player's choice; odd ids are Caelus, even Stelle.
     if (name === '{NICKNAME}') name = `Trailblazer · ${HSR_PATH_LABEL[role] ?? role} (${Number(id) % 2 ? 'Caelus' : 'Stelle'})`;
     const out: Out = {
@@ -122,7 +124,8 @@ function zzz(data: Record<string, Record<string, unknown>>): Out[] {
     const icon = typeof c.icon === 'string' ? c.icon : undefined;
     return {
       id,
-      name: plain(c.en),
+      // A raw text key where the name belongs ("Avatar_Female_Size03_Secilia", ZZZ 3.5 beta) is never shown (T39).
+      name: shownName(plain(c.en)),
       rarity: c.rank === 4 ? ('top' as const) : ('mid' as const),
       element: need(ZZZ_ELEMENT, Number(c.element), 'attribute', id),
       role: need(ZZZ_TYPE, Number(c.type), 'specialty', id),
@@ -200,10 +203,13 @@ for (const [game, read] of [
   const list = read(raw).sort((a, b) => Number(a.id) - Number(b.id));
   // A build newer than the live game: its new characters are unreleased (leaks).
   if (m.latest !== m.live && !m.latest.startsWith(`${m.live}+`)) {
-    // nanoka's "new" list also names characters the build reworks (ZZZ 3.4: Vivian, Ju Fufu); a character
-    // the live game's files already have is out, never a leak.
+    // Every character the newest build has and the live game's files don't is not out yet: a leak until a
+    // version page announces it (import-schedule.ts then sets its release date). Not only nanoka's "new" list:
+    // that names only the newest build's additions, so with two betas ahead (ZZZ 3.4 and 3.5) the 3.4
+    // agents fell off it and, with no release date, counted as out. The "new" list also names reworked
+    // characters (ZZZ 3.4: Vivian, Ju Fufu); a character the live files already have is out, never a leak.
     const live = new Set(Object.keys(await getJson(`${STATIC}/${game}/${m.live}/character.json`)));
-    const fresh = new Set((m.new?.character ?? []).map(String).filter((id) => !live.has(id)));
+    const fresh = new Set(list.map((c) => c.id).filter((id) => !live.has(id)));
     for (const c of list) {
       if (!fresh.has(c.id)) continue;
       c.leak = { source: `nanoka.cc, game files of build ${m.latest} (live is ${m.live})` };
