@@ -279,7 +279,7 @@
     "title": "Angels Support Operation",
     "kind": "event",
     "start": "2026-09-09T03:00:00.000Z",
-    "end": "2026-11-29T19:59:00.000Z",
+    "end": "2026-11-29T19:59:59.000Z",
     "reward": 0,
     "currency": "polychrome",
     "serverTime": {
@@ -712,13 +712,12 @@
     "title": "Deadly Assault",
     "kind": "endgame",
     "start": "2026-11-19T20:00:00.000Z",
-    "end": "2026-12-03T19:59:59.000Z",
+    "end": "2026-12-01T19:59:59.000Z",
     "reward": 300,
     "currency": "polychrome",
     "serverTime": {
       "base": 8,
-      "start": true,
-      "end": true
+      "start": true
     }
   },
   {
