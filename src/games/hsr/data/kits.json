@@ -13616,7 +13616,7 @@
   {
     "characterId": "1514",
     "source": "nanoka.cc",
-    "version": "4.7.53",
+    "version": "4.7.54",
     "skills": [
       {
         "id": "skill-basic-atk-saw-teeth-trimming",
@@ -13637,7 +13637,7 @@
         "label": "Ultimate: Welcome to the Ice Age (Lv. 10)",
         "kind": "skill",
         "does": [],
-        "gameText": "Deals Ice DMG equal to 400% of Ellen's ATK to all enemies. Additionally deals Ice DMG equal to 240% of Ellen's ATK to enemy targets in the \"Bite Mark\" state."
+        "gameText": "Deals Ice DMG equal to 400% of Ellen's ATK to all enemies, and additionally deals Ice DMG equal to 240% of Ellen's ATK to enemy targets in the \"Bite Mark\" state."
       },
       {
         "id": "skill-talent-better-call-bangboo",
@@ -13696,7 +13696,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When Ellen's turn begins, recovers 4 point(s) of \"Shark's Gotta Bite.\" When Ellen uses \"Ice Sea Diving,\" all DMG dealt by this use of \"Ice Sea Diving\" to ignore 36% of the target's DEF. If this use of \"Ice Sea Diving\" consumes 6 points of \"Shark's Gotta Bite,\" Ellen's action advances by 25% after this attack ends."
+        "gameText": "When Ellen's turn begins, she gains 4 point(s) of \"Shark's Gotta Bite.\" When Ellen uses \"Ice Sea Diving,\" the Ice RES PEN of all DMG dealt by this use of \"Ice Sea Diving\" increases by 20%. If this use of \"Ice Sea Diving\" consumes 6 points of \"Shark's Gotta Bite,\" Ellen's action advances by 25% after this attack ends."
       },
       {
         "id": "eidolon-2",
@@ -13706,7 +13706,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "After Ellen uses \"Ice Sea Diving,\" \"Sharkboo\" immediately uses a Follow-Up ATK. When using each attack, \"Sharkboo\" regenerates 5 Energy and recovers 1 \"Shark's Gotta Bite\" for Ellen, and increases all CRIT DMG dealt by her next \"Ice Sea Diving\" by 40%. This effect does not stack."
+        "gameText": "After Ellen uses \"Ice Sea Diving,\" \"Sharkboo\" immediately uses a Follow-Up ATK. When using each attack, \"Sharkboo\" additionally gains [number not in the game files yet] \"Shark's Gotta Bite\" for Ellen, and increases all CRIT DMG dealt by her next \"Ice Sea Diving\" by 40%. This effect does not stack."
       },
       {
         "id": "eidolon-3",
@@ -13726,7 +13726,7 @@
           "dupes": 4
         },
         "does": [],
-        "gameText": "When Ellen uses \"Ice Sea Diving,\" increases the Ice RES PEN of all DMG dealt by this use of \"Ice Sea Diving\" by 12%."
+        "gameText": "When Ellen uses \"Ice Sea Diving,\" all DMG dealt by this use of \"Ice Sea Diving\" ignores 24% of the targets' DEF."
       },
       {
         "id": "eidolon-5",
@@ -13746,7 +13746,7 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "When Ellen uses \"Ice Sea Diving,\" all DMG dealt by this use of \"Ice Sea Diving\" has its Ice RES PEN increases by 20%, and the number of instances of DMG dealt to random single enemy targets increases by 3. After Ellen uses her Ultimate, she gains 1 stack(s) of \"Revelry Instant.\" The max limit of \"Revelry Instant\" stacks is 1. While possessing \"Revelry Instant,\" after Ellen's turn or \"Zoned In on Zero\" ends, 1 stack of \"Revelry Instant\" is immediately consumed, and Ellen gains 1 extra turn during which she can use her Ultimate, and regenerates 6 \"Shark's Gotta Bite.\""
+        "gameText": "When Ellen uses \"Ice Sea Diving,\" the Ice RES PEN of all DMG dealt by this use of \"Ice Sea Diving\" increases by 20%. After Ellen uses her Ultimate, she gains 1 stack(s) of \"Revelry Instant.\" The max limit of \"Revelry Instant\" stacks is 2. While possessing \"Revelry Instant,\" after Ellen's turn or \"Zoned In on Zero\" ends, 1 stack of \"Revelry Instant\" is immediately consumed, granting Ellen 1 extra turn during which she can use her Ultimate, and she gains 6 point(s) of \"Shark's Gotta Bite.\""
       }
     ],
     "beta": true
@@ -13754,7 +13754,7 @@
   {
     "characterId": "1515",
     "source": "nanoka.cc",
-    "version": "4.7.53",
+    "version": "4.7.54",
     "skills": [
       {
         "id": "skill-basic-atk-pirouette-pianissimo",
@@ -13768,21 +13768,21 @@
         "label": "Skill: Shine for You in Every Hue (Lv. 10)",
         "kind": "skill",
         "does": [],
-        "gameText": "Increases the ATK of all ally targets by an amount equal to 24% of Astra Yao's ATK plus 300, and enhances Astra Yao's Basic ATK into \"Cadenza Cascade,\" lasting for 3 turn(s). At the start of this unit's turn, this duration decreases by 1."
+        "gameText": "Increases the ATK of all ally targets by an amount equal to 24% of Astra Yao's ATK plus 300, and enhances Astra Yao's Basic ATK into \"Cadenza Cascade,\" lasting for 3 turn(s). At the start of this unit's every turn, this duration decreases by 1."
       },
       {
         "id": "skill-ultimate-astral-encore",
         "label": "Ultimate: Astral Encore (Lv. 10)",
         "kind": "skill",
         "does": [],
-        "gameText": "Deals Quantum DMG equal to 320% of Astra Yao's ATK to all enemies and deploys a Zone that lasts for 4 turn(s). At the start of this unit's turn, the Zone's duration decreases by 1. While the Zone is active, DMG taken by all enemies increases by 32%. After an ally character uses a Basic ATK to attack enemies, Astra Yao deals 1 instance of Quantum Additional DMG equal to 40% of her ATK to the target hit by this Basic ATK."
+        "gameText": "Deals Quantum DMG equal to 320% of Astra Yao's ATK to all enemies and deploys a Zone that lasts for 4 turn(s). At the start of this unit's every turn, the Zone's duration decreases by 1. While the Zone is active, DMG taken by all enemies increases by 32%. After an ally character uses a Basic ATK to attack enemies, Astra Yao deals 1 instance of Quantum Additional DMG equal to 40% of her ATK to the target hit by this Basic ATK."
       },
       {
         "id": "skill-talent-play-the-galaxy-s-message",
         "label": "Talent: Play the Galaxy's Message (Lv. 10)",
         "kind": "skill",
         "does": [],
-        "gameText": "When an ally target attacks an enemy, Astra Yao gains 1 \"Syncopation.\" Each \"Syncopation\" increases DMG dealt by all ally targets' Basic ATK by 5.0%. This effect lasts for 3 turn(s), and its duration decreases by 1 at the start of this unit's turn. Astra Yao can gain a maximum of 10 \"Syncopation.\""
+        "gameText": "When an ally target attacks an enemy, Astra Yao gains 1 \"Syncopation.\" Each \"Syncopation\" increases DMG dealt by all ally targets' Basic ATK by 5.0%. This effect lasts for 3 turn(s), and its duration decreases by 1 at the start of this unit's every turn. Astra Yao can gain a maximum of 10 \"Syncopation.\""
       },
       {
         "id": "skill-talent-zoned-in-on-zero",

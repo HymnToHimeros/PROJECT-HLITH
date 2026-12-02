@@ -2,7 +2,7 @@
   {
     "characterId": "1011",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-turbo-volt",
@@ -167,7 +167,7 @@
   {
     "characterId": "1021",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-kitty-slash",
@@ -373,7 +373,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When Nekomata hits an enemy from behind, she ignores 16% of her target's Physical RES. If the enemy is Stunned, all Nekomata's attacks against them are considered back attacks."
+        "gameText": "When Nekomata hits an enemy from behind, she ignores 16% of her target's Physical DMG RES. If the enemy is Stunned, all Nekomata's attacks against them are considered back attacks."
       },
       {
         "id": "mindscape-2",
@@ -440,7 +440,7 @@
   {
     "characterId": "1031",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-cunning-combo",
@@ -605,7 +605,7 @@
   {
     "characterId": "1041",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-warmup-sparks",
@@ -832,7 +832,7 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "When Soldier 11 uses her EX Special Attack, Chain Attack, or Ultimate, she gains 8 stacks of Charge (max 8 stacks).\nWhen Fire Suppression is triggered, 1 stack of Charge is consumed, causing the current move to ignore 25% of the target's Fire RES."
+        "gameText": "When Soldier 11 uses her EX Special Attack, Chain Attack, or Ultimate, she gains 8 stacks of Charge (max 8 stacks).\nWhen Fire Suppression is triggered, 1 stack of Charge is consumed, causing the current move to ignore 25% of the target's Fire DMG RES."
       },
       {
         "id": "potential-awakening",
@@ -849,7 +849,7 @@
   {
     "characterId": "1051",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-crushing-strike",
@@ -985,7 +985,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "The Adrenaline cost to activate Yidhari's EX Special Attack is reduced by 10. After using EX Special Attack: Frost Coil or EX Special Attack: Glacial Crush, keeping hold of the Basic Attack or Special Attack button consumes 35 Adrenaline to forgo healing and immediately chain into another EX Special Attack: Glacial Crush. The HP restored by this EX Special Attack: Glacial Crush is increased by 100% of the original value. Yidhari's Basic Attacks and EX Special Attacks ignore 20% of targets' Ice RES."
+        "gameText": "The Adrenaline cost to activate Yidhari's EX Special Attack is reduced by 10. After using EX Special Attack: Frost Coil or EX Special Attack: Glacial Crush, keeping hold of the Basic Attack or Special Attack button consumes 35 Adrenaline to forgo healing and immediately chain into another EX Special Attack: Glacial Crush. The HP restored by this EX Special Attack: Glacial Crush is increased by 100% of the original value. Yidhari's Basic Attacks and EX Special Attacks ignore 20% of targets' Ice DMG RES."
       },
       {
         "id": "mindscape-2",
@@ -1042,7 +1042,7 @@
   {
     "characterId": "1061",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-wipeout",
@@ -1153,7 +1153,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "When Corin's EX Special Attack, Chain Attack or Ultimate hits an enemy, the target's Physical RES is reduced by 0.5%, stacking up to 20 times and lasting 5s. The duration of each stack is calculated separately."
+        "gameText": "When Corin's EX Special Attack, Chain Attack or Ultimate hits an enemy, the target's Physical DMG RES is reduced by 0.5%, stacking up to 20 times and lasting 5s. The duration of each stack is calculated separately."
       },
       {
         "id": "mindscape-3",
@@ -1200,7 +1200,7 @@
   {
     "characterId": "1071",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-rampaging-slash",
@@ -1308,6 +1308,13 @@
         "gameText": "Press [Basic Attack button] after a Defensive Assist to activate:\nTosses the shield forward, unleashing a powerful spinning attack on enemies in front, followed by a slash that deals Physical DMG.\nAfter activating the skill, press [Special Attack button] or [EX Special Attack button] to trigger a Retaliation, activating Special Attack: Roaring Thrust or EX Special Attack: Overpowered Shield Bash.\nCharacter is invulnerable while using this skill."
       },
       {
+        "id": "skill-counter-assist-bastion-suppression",
+        "label": "Counter Assist: Bastion Suppression",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When Caesar or the on-field character is about to be hit by certain enemies' Control Skills, press [Switch button] to activate:\nEngages the enemy in a power struggle. Win the struggle to neutralize the enemy's Control Skill and deal Physical DMG.\nCharacter is invulnerable while using this skill.\nAfter using this skill, press [Basic Attack button] to immediately launch Assist Follow-Up: Aiding Blade."
+      },
+      {
         "id": "core-passive",
         "label": "Core Passive: Barrier of Resilience (Core Skill level 7)",
         "kind": "core",
@@ -1329,7 +1336,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When Caesar becomes the active character in combat, she instantly buffs all squad members with a Radiant Aegis shield. This effect can trigger once every 300s. While Radiant Aegis is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute RES reduction."
+        "gameText": "When Caesar becomes the active character in combat, she instantly buffs all squad members with a Radiant Aegis shield. This effect can trigger once every 300s. While Radiant Aegis is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute DMG RES reduction."
       },
       {
         "id": "mindscape-2",
@@ -1386,7 +1393,7 @@
   {
     "characterId": "1081",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-full-firepower",
@@ -1544,7 +1551,7 @@
   {
     "characterId": "1091",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-kazahana",
@@ -1642,7 +1649,7 @@
         "label": "Additional Ability: Bask in Frost",
         "kind": "additional",
         "does": [],
-        "gameText": "When another character in your squad is a Support or Anomaly character, or shares the same Faction:\nBasic Attack: Shimotsuki DMG increases by 60%. When any squad member triggers Disorder, Hoshimi Miyabi obtains 2 points of Fallen Frost and Basic Attack: Shimotsuki during the next Shimotsuki Stance will ignore 30% of the target's Ice RES."
+        "gameText": "When another character in your squad is a Support or Anomaly character, or shares the same Faction:\nBasic Attack: Shimotsuki DMG increases by 60%. When any squad member triggers Disorder, Hoshimi Miyabi obtains 2 points of Fallen Frost and Basic Attack: Shimotsuki during the next Shimotsuki Stance will ignore 30% of the target's Ice DMG RES."
       },
       {
         "id": "mindscape-1",
@@ -1709,7 +1716,7 @@
   {
     "characterId": "1101",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-smash-n-bash",
@@ -1994,7 +2001,7 @@
   {
     "characterId": "1111",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-enthusiastic-drills",
@@ -2180,7 +2187,7 @@
   {
     "characterId": "1121",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-debt-reconciliation",
@@ -2338,7 +2345,7 @@
   {
     "characterId": "1131",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-making-rice-cakes",
@@ -2490,7 +2497,7 @@
           "dupes": 4
         },
         "does": [],
-        "gameText": "If an enemy is hit by Fly the Flag, the target's Ice RES is reduced by 10% for 8s."
+        "gameText": "If an enemy is hit by Fly the Flag, the target's Ice DMG RES is reduced by 10% for 8s."
       },
       {
         "id": "mindscape-5",
@@ -2517,7 +2524,7 @@
   {
     "characterId": "1141",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-moon-hunter",
@@ -2644,7 +2651,7 @@
         "label": "Core Passive: Metallic Paws (Core Skill level 7) (Agent Potential 1+)",
         "kind": "core",
         "does": [],
-        "gameText": "When Lycaon completes charging during a Basic Attack, or activates a Dodge Counter or Dash Attack, the Daze inflicted by the skill increases by 80%.\nWhen EX Special Attack: Thrill of the Hunt, Assist Follow-Up: Vengeful Counterattack, or Assist Follow-Up: Vengeful Counterattack - Glacial Waltz hits an enemy, the target's Ice RES is reduced by 25%, and it increases the DMG to the target from other attributes by 30% for 30s.\nUpon entering the battlefield, Lycaon gains one Encircle Prey activation chance.\nWhen Encircle Prey has available activations, hitting an enemy with Assist Follow-Up: Vengeful Counterattack - Glacial Waltz triggers the Quick Assist of the previous character in the squad. During this skill, when other squad members enter via Quick Assist, Lycaon enters the Encircle Prey state for 8s.\nWhen an elite or boss enemy becomes Stunned, 1 Encircle Prey activation chance is gained. Up to 1 Encircle Prey activation can be stored.\nWhen the Encircle Prey state ends, Lycaon automatically activates Assist Follow-Up: Vengeful Counterattack - Glacial Waltz. If the Encircle Prey state ends early, for every 1s of remaining duration, the Daze dealt by the next Assist Follow-Up: Vengeful Counterattack - Glacial Waltz increases by 6%.\nWhen the currently active character stops attacking or uses a Chain Attack or Ultimate, Lycaon will end the Encircle Prey state early.\nWhen Lycaon manually uses Assist Follow-Up: Vengeful Counterattack - Glacial Waltz, the Encircle Prey state also ends early, but Assist Follow-Up: Vengeful Counterattack - Glacial Waltz will not be automatically triggered.\nWhile the Encircle Prey state is active, Lycaon will activate Basic Attack, Dodge, Dash Attack, and Dodge Counter based on the skills used by the currently active character.\nWhen the currently active character uses a Basic Attack or EX Special Attack, Lycaon will simultaneously perform the 1st through 3rd hits of his Basic Attack.\nWhen the active character performs a Dodge or Dodge Counter, Lycaon will simultaneously perform a Dodge or Dodge Counter. After performing a Dodge Counter while in the Encircle Prey state, Lycaon can immediately follow up with the 3rd hit of his Basic Attack.\nWhile the Encircle Prey state is active, when Lycaon is not the currently active Agent, his attacks only deal DMG and Daze. While Lycaon is the currently active character, the Encircle Prey duration does not decrease.",
+        "gameText": "When Lycaon completes charging during a Basic Attack, or activates a Dodge Counter or Dash Attack, the Daze inflicted by the skill increases by 80%.\nWhen EX Special Attack: Thrill of the Hunt, Assist Follow-Up: Vengeful Counterattack, or Assist Follow-Up: Vengeful Counterattack - Glacial Waltz hits an enemy, the target's Ice DMG RES is reduced by 25%, and it increases the DMG to the target from other attributes by 30% for 30s.\nUpon entering the battlefield, Lycaon gains one Encircle Prey activation chance.\nWhen Encircle Prey has available activations, hitting an enemy with Assist Follow-Up: Vengeful Counterattack - Glacial Waltz triggers the Quick Assist of the previous character in the squad. During this skill, when other squad members enter via Quick Assist, Lycaon enters the Encircle Prey state for 8s.\nWhen an elite or boss enemy becomes Stunned, 1 Encircle Prey activation chance is gained. Up to 1 Encircle Prey activation can be stored.\nWhen the Encircle Prey state ends, Lycaon automatically activates Assist Follow-Up: Vengeful Counterattack - Glacial Waltz. If the Encircle Prey state ends early, for every 1s of remaining duration, the Daze dealt by the next Assist Follow-Up: Vengeful Counterattack - Glacial Waltz increases by 6%.\nWhen the currently active character stops attacking or uses a Chain Attack or Ultimate, Lycaon will end the Encircle Prey state early.\nWhen Lycaon manually uses Assist Follow-Up: Vengeful Counterattack - Glacial Waltz, the Encircle Prey state also ends early, but Assist Follow-Up: Vengeful Counterattack - Glacial Waltz will not be automatically triggered.\nWhile the Encircle Prey state is active, Lycaon will activate Basic Attack, Dodge, Dash Attack, and Dodge Counter based on the skills used by the currently active character.\nWhen the currently active character uses a Basic Attack or EX Special Attack, Lycaon will simultaneously perform the 1st through 3rd hits of his Basic Attack.\nWhen the active character performs a Dodge or Dodge Counter, Lycaon will simultaneously perform a Dodge or Dodge Counter. After performing a Dodge Counter while in the Encircle Prey state, Lycaon can immediately follow up with the 3rd hit of his Basic Attack.\nWhile the Encircle Prey state is active, when Lycaon is not the currently active Agent, his attacks only deal DMG and Daze. While Lycaon is the currently active character, the Encircle Prey duration does not decrease.",
         "unlock": {
           "potential": 1
         }
@@ -2734,7 +2741,7 @@
   {
     "characterId": "1151",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-lady-s-bat",
@@ -2913,7 +2920,7 @@
   {
     "characterId": "1161",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-l-form-thundering-fist",
@@ -2997,7 +3004,7 @@
         "label": "Core Passive: Accelerant (Core Skill level 7)",
         "kind": "core",
         "does": [],
-        "gameText": "Lighter automatically gains Morale over time, at a rate of 2.9 points per second. For each point of Energy consumed by any squad member, Lighter recovers an additional 0.26 Morale, up to a maximum of 100. When Morale reaches 80, the next time Lighter switches into battle he immediately launches a Quick Assist. Once Morale is 80 or higher, executing the 5th hit of his Basic Attack puts Lighter in the Morale Burst state, enhancing the power of the startup light punch, jab combo, and the Finishing Move of the 5th hit of his Basic Attack. When a skill hits an enemy with its power increased, it will continuously consume Morale. With every 10 points of Morale consumed, Lighter's Impact increases by 2%, up to a maximum increase of 20%, and lasting 6s.\nIn the Morale Burst state, Lighter will no longer automatically gain Morale over time. If his Morale is exhausted during a startup light punch or jab combo, he will automatically follow up with a more powerful Finishing Move.\nIn the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice RES and Fire RES are reduced by 15%, lasting 30s.\nIn the Morale Burst state, when the Finishing Move hits an enemy, it applies the Collapse effect on the target, extending its Stunned duration by 3s. The Collapse effect can trigger only once on the same target before they recover from Stun.\nWhen the Finishing Move of the 5th hit of his Basic Attack hits an enemy, when he switches off field, or when his Morale runs out, Lighter will leave the Morale Burst state, keeping any unspent Morale."
+        "gameText": "Lighter automatically gains Morale over time, at a rate of 2.9 points per second. For each point of Energy consumed by any squad member, Lighter recovers an additional 0.26 Morale, up to a maximum of 100. When Morale reaches 80, the next time Lighter switches into battle he immediately launches a Quick Assist. Once Morale is 80 or higher, executing the 5th hit of his Basic Attack puts Lighter in the Morale Burst state, enhancing the power of the startup light punch, jab combo, and the Finishing Move of the 5th hit of his Basic Attack. When a skill hits an enemy with its power increased, it will continuously consume Morale. With every 10 points of Morale consumed, Lighter's Impact increases by 2%, up to a maximum increase of 20%, and lasting 6s.\nIn the Morale Burst state, Lighter will no longer automatically gain Morale over time. If his Morale is exhausted during a startup light punch or jab combo, he will automatically follow up with a more powerful Finishing Move.\nIn the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice DMG RES and Fire DMG RES are reduced by 15%, lasting 30s.\nIn the Morale Burst state, when the Finishing Move hits an enemy, it applies the Collapse effect on the target, extending its Stunned duration by 3s. The Collapse effect can trigger only once on the same target before they recover from Stun.\nWhen the Finishing Move of the 5th hit of his Basic Attack hits an enemy, when he switches off field, or when his Morale runs out, Lighter will leave the Morale Burst state, keeping any unspent Morale."
       },
       {
         "id": "additional-ability",
@@ -3014,7 +3021,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "Among the debuffs imposed by Core Passive: Accelerant, the Collapse effect increases Stun duration by 5s, while further reducing Ice RES and Fire RES by 10%. The more powerful Finishing Move that follows when Lighter's Morale is completely exhausted during a startup light punch or jab combo deals 30% increased DMG."
+        "gameText": "Among the debuffs imposed by Core Passive: Accelerant, the Collapse effect increases Stun duration by 5s, while further reducing Ice DMG RES and Fire DMG RES by 10%. The more powerful Finishing Move that follows when Lighter's Morale is completely exhausted during a startup light punch or jab combo deals 30% increased DMG."
       },
       {
         "id": "mindscape-2",
@@ -3071,7 +3078,7 @@
   {
     "characterId": "1171",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-direct-flame-blend",
@@ -3298,7 +3305,7 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "When Burnice hits an enemy with EX Special Attack: Intense Heat Stirring Method - Double Shot, it triggers an additional special Afterburn effect, dealing 60% of Burnice's ATK as Fire DMG to the target. This effect can trigger once every 0.5s and does not consume Heat. After hitting an enemy with EX Special Attack: Intense Heat Stirring Method - Double Shot, while the move is active, EX Special Attack: Intense Heat Stirring Method - Double Shot, special Afterburn effects, and Burn DMG will ignore 25% of the target's Fire RES. When EX Special Attack: Intense Heat Stirring Method - Double Shot's fire blast hits an enemy, if that enemy is Burned, trigger an additional instance of Burn DMG equal to 1,800% of the original DMG. This effect can trigger once every 20s for each target."
+        "gameText": "When Burnice hits an enemy with EX Special Attack: Intense Heat Stirring Method - Double Shot, it triggers an additional special Afterburn effect, dealing 60% of Burnice's ATK as Fire DMG to the target. This effect can trigger once every 0.5s and does not consume Heat. After hitting an enemy with EX Special Attack: Intense Heat Stirring Method - Double Shot, while the move is active, EX Special Attack: Intense Heat Stirring Method - Double Shot, special Afterburn effects, and Burn DMG will ignore 25% of the target's Fire DMG RES. When EX Special Attack: Intense Heat Stirring Method - Double Shot's fire blast hits an enemy, if that enemy is Burned, trigger an additional instance of Burn DMG equal to 1,800% of the original DMG. This effect can trigger once every 20s for each target."
       },
       {
         "id": "potential-awakening",
@@ -3315,7 +3322,7 @@
   {
     "characterId": "1181",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-high-pressure-spike",
@@ -3537,7 +3544,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "When Grace's thrown grenade hits an enemy during a Basic Attack, Special Attack, or EX Special Attack, the target's Electric RES is reduced by 8.5%, and Electric Anomaly Buildup RES is reduced by 8.5%, lasting for 8s."
+        "gameText": "When Grace's thrown grenade hits an enemy during a Basic Attack, Special Attack, or EX Special Attack, the target's Electric DMG RES is reduced by 8.5%, and Electric Anomaly Buildup RES is reduced by 8.5%, lasting for 8s."
       },
       {
         "id": "mindscape-3",
@@ -3594,7 +3601,7 @@
   {
     "characterId": "1191",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-saw-teeth-trimming",
@@ -3856,14 +3863,14 @@
           "potential": 2
         },
         "does": [],
-        "gameText": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by 4.8% per stack. At 10 stacks, the attack ignores 10% of the target's Ice RES."
+        "gameText": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by 4.8% per stack. At 10 stacks, the attack ignores 10% of the target's Ice DMG RES."
       }
     ]
   },
   {
     "characterId": "1201",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-cloud-piercer",
@@ -4101,7 +4108,7 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "After Ha-Oto no Ya hits Stunned enemies or enemies under Attribute Anomalies, Harumasa will ignore 15% of the target's Electric RES for 12s. Every 12 times an enemy is hit by Ha-Oto no Ya, trigger an extra electromagnetic explosion, dealing 1,500% of Harumasa's ATK to the target as Electric DMG."
+        "gameText": "After Ha-Oto no Ya hits Stunned enemies or enemies under Attribute Anomalies, Harumasa will ignore 15% of the target's Electric DMG RES for 12s. Every 12 times an enemy is hit by Ha-Oto no Ya, trigger an extra electromagnetic explosion, dealing 1,500% of Harumasa's ATK to the target as Electric DMG."
       },
       {
         "id": "potential-awakening",
@@ -4111,14 +4118,14 @@
           "potential": 2
         },
         "does": [],
-        "gameText": "When activating an EX Special Attack, Chain Attack, or Ultimate, increases ATK by 12%. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore 15% of the target's Electric RES for 12s. Repeated triggers reset the duration.\nExtends the duration of Core Passive's Gleaming Edge to 10s."
+        "gameText": "When activating an EX Special Attack, Chain Attack, or Ultimate, increases ATK by 12%. Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore 15% of the target's Electric DMG RES for 12s. Repeated triggers reset the duration.\nExtends the duration of Core Passive's Gleaming Edge to 10s."
       }
     ]
   },
   {
     "characterId": "1211",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-whack-the-dimwit",
@@ -4313,7 +4320,7 @@
   {
     "characterId": "1221",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-tsukuyomi-kagura",
@@ -4471,7 +4478,7 @@
   {
     "characterId": "1241",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-don-t-move",
@@ -4616,7 +4623,7 @@
           "dupes": 4
         },
         "does": [],
-        "gameText": "When Zhu Yuan hits an enemy with Enhanced Shotshells, her Basic Attack: Please Do Not Resist and Dash Attack: Overwhelming Firepower ignore 25% of the target's Ether RES."
+        "gameText": "When Zhu Yuan hits an enemy with Enhanced Shotshells, her Basic Attack: Please Do Not Resist and Dash Attack: Overwhelming Firepower ignore 25% of the target's Ether DMG RES."
       },
       {
         "id": "mindscape-5",
@@ -4643,7 +4650,7 @@
   {
     "characterId": "1251",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-penultimate",
@@ -4822,7 +4829,7 @@
   {
     "characterId": "1261",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-dancing-blades",
@@ -5074,7 +5081,7 @@
   {
     "characterId": "1271",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-lightning-strike",
@@ -5161,6 +5168,13 @@
         "gameText": "Press [Basic Attack button] after a Defensive Assist to activate:\nLaunch a forward thrust attack, followed by two horizontal slashes, dealing Electric DMG.\nWhen the skill hits an enemy, it triggers the Quick Assist of the squad member positioned before Seth.\nAfter activating the move, hold [EX Special Attack button] to transition to EX Special Attack: Thunder Shield Rush - High Voltage and charge faster.\nCharacter is invulnerable while using this skill."
       },
       {
+        "id": "skill-counter-assist-thunderclap-suppressor",
+        "label": "Counter Assist: Thunderclap Suppressor",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When Seth or the on-field character is about to be hit by certain enemies' Control Skills, press [Switch button] to activate:\nEngages the enemy in a power struggle. Win the struggle to neutralize the enemy's Control Skill and deal Electric DMG.\nCharacter is invulnerable while using this skill.\nAfter using this skill, press [Basic Attack button] to immediately launch Assist Follow-Up: Public Security Ruling."
+      },
+      {
         "id": "core-passive",
         "label": "Core Passive: Protector (Core Skill level 7)",
         "kind": "core",
@@ -5239,7 +5253,7 @@
   {
     "characterId": "1281",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-load-up-and-roll-out",
@@ -5411,7 +5425,7 @@
   {
     "characterId": "1291",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-dark-abyss-quartet",
@@ -5549,7 +5563,7 @@
           "dupes": 4
         },
         "does": [],
-        "gameText": "After a Charged Shot hits an enemy, Hugo's attacks against that target will ignore 12% of that target's Ice RES for 15s, repeated triggers reset the duration."
+        "gameText": "After a Charged Shot hits an enemy, Hugo's attacks against that target will ignore 12% of that target's Ice DMG RES for 15s, repeated triggers reset the duration."
       },
       {
         "id": "mindscape-5",
@@ -5576,7 +5590,7 @@
   {
     "characterId": "1301",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-high-pressure-flamethrower",
@@ -5705,7 +5719,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "Orphie & Magus' Special Attack: Corrosive Flash, EX Special Attack: Crimson Vortex, EX Special Attack: Heat Charge, and EX Special Attack: Fiery Eruption ignore 15% of target's Fire RES, and Agents with Zeroed In deal 20% increased DMG."
+        "gameText": "Orphie & Magus' Special Attack: Corrosive Flash, EX Special Attack: Crimson Vortex, EX Special Attack: Heat Charge, and EX Special Attack: Fiery Eruption ignore 15% of target's Fire DMG RES, and Agents with Zeroed In deal 20% increased DMG."
       },
       {
         "id": "mindscape-2",
@@ -5762,7 +5776,7 @@
   {
     "characterId": "1311",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-capriccio",
@@ -5891,7 +5905,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When Astra Yao's attack hits an enemy, the target's All-Attribute RES is reduced by 6%, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration. Upon entering the battlefield, Astra Yao immediately gains 1,000 Decibels. This effect can trigger once every 180s in Investigation Zone Mode. When activating her Ultimate, all squad members gain 1 stack of Song of Protection for 60s. When attacked by an enemy, consume Song of Protection, granting Invulnerability for 1s."
+        "gameText": "When Astra Yao's attack hits an enemy, the target's All-Attribute DMG RES is reduced by 6%, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration. Upon entering the battlefield, Astra Yao immediately gains 1,000 Decibels. This effect can trigger once every 180s in Investigation Zone Mode. When activating her Ultimate, all squad members gain 1 stack of Song of Protection for 60s. When attacked by an enemy, consume Song of Protection, granting Invulnerability for 1s."
       },
       {
         "id": "mindscape-2",
@@ -5948,7 +5962,7 @@
   {
     "characterId": "1321",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-razor-wire",
@@ -6141,7 +6155,7 @@
   {
     "characterId": "1331",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-feathered-strike",
@@ -6162,7 +6176,20 @@
         "label": "Basic Attack: Fluttering Frock - Suspension",
         "kind": "skill",
         "does": [],
-        "gameText": "Press [Basic Attack button] while in the Fluttering Frock state to activate:\nAttack an area ahead, dealing Ether DMG.\nAfter activation, this skill consumes all Flight Feathers, and each one consumed grants 1 Guard Feather.\nCharacter is invulnerable while using this skill.\nWhen switching characters during the Fluttering Frock state, Vivian will automatically perform Basic Attack: Fluttering Frock - Suspension.\nWhile in the Fluttering Frock state, press [Dodge button] to exit the state."
+        "gameText": "Press [Basic Attack button] while in the Fluttering Frock state to activate:\nAttack an area ahead, dealing Ether DMG.\nAfter activation, this skill consumes all Flight Feathers, and each one consumed grants 1 Guard Feather.\nCharacter is invulnerable while using this skill.\nWhen switching characters during the Fluttering Frock state, Vivian will automatically perform Basic Attack: Fluttering Frock - Suspension.\nWhile in the Fluttering Frock state, press [Dodge button] to exit the state.",
+        "replacedAt": {
+          "potential": 1
+        }
+      },
+      {
+        "id": "skill-basic-attack-fluttering-frock-suspension-potential",
+        "label": "Basic Attack: Fluttering Frock - Suspension (Agent Potential 1+)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Press [Basic Attack button] while in the Fluttering Frock state to activate:\nAttack an area ahead, dealing Ether DMG.\nAfter activation, this skill consumes all Flight Feathers to restore Guard Feathers, until Guard Feathers reach its maximum, with each one consumed granting 1 Guard Feather.\nCharacter is invulnerable while using this skill.\nWhen switching characters during the Fluttering Frock state, Vivian will automatically perform Basic Attack: Fluttering Frock - Suspension.\nWhile in the Fluttering Frock state, press [Dodge button] to exit the state.",
+        "unlock": {
+          "potential": 1
+        }
       },
       {
         "id": "skill-basic-attack-featherbloom",
@@ -6214,6 +6241,26 @@
         "gameText": "With enough Energy, press [EX Special Attack button] to activate:\nUnleash a powerful forward attack that deals massive Ether DMG and grants 3 Flight Feathers.\nCharacter is invulnerable while using this skill.\nEnter the Fluttering Frock state after using the skill. Hold [Dodge button] during the skill to enter the Noblewoman state."
       },
       {
+        "id": "skill-ex-special-attack-fluttering-frock-plunge-potential",
+        "label": "EX Special Attack: Fluttering Frock - Plunge (Agent Potential 1+)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Shortly after using EX Special Attack: Violet Requiem or EX Special Attack: Noblewoman - Twirl, with enough Energy, press [EX Special Attack button] to activate:\nLaunch an area attack forward, dealing Ether DMG.\nUpon activating this skill, recover 1 Flight Feather.\nAfter using this skill, consume Flight Feathers to replenish Guard Feathers until Guard Feathers reaches its maximum. Each Flight Feather consumed grants 1 Guard Feather.\nCharacter is invulnerable while using this skill.",
+        "unlock": {
+          "potential": 1
+        }
+      },
+      {
+        "id": "skill-ex-special-attack-noblewoman-twirl-potential",
+        "label": "EX Special Attack: Noblewoman - Twirl (Agent Potential 1+)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Shortly after using EX Special Attack: Fluttering Frock - Plunge, and with enough Energy, press [EX Special Attack button] to activate:\nLaunch a rush attack forward, dealing Ether DMG.\nGain 1 Flight Feather upon activating this skill.\nCharacter is invulnerable while using this skill.\nIf a Perfect Dodge is triggered during the rush, gain 1 additional Flight Feather.\nEnter the Fluttering Frock state after using this skill.",
+        "unlock": {
+          "potential": 1
+        }
+      },
+      {
         "id": "skill-chain-attack-chorus-of-celestial-wings",
         "label": "Chain Attack: Chorus of Celestial Wings",
         "kind": "skill",
@@ -6253,14 +6300,40 @@
         "label": "Core Passive: Dirge of Destiny (Core Skill level 7)",
         "kind": "core",
         "does": [],
-        "gameText": "When Basic Attack: Featherbloom hits a target suffering Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it triggers Abloom: deals an additional instance of DMG equal to 6.15%/3.2%/8%/0.75%/1.08%/0.32% per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen Basic Attack: Fluttering Frock - Suspension or Basic Attack: Featherbloom hits a target suffering any Attribute Anomaly, apply Vivian's Prophecy to the target, causing the target to take Ether DMG equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger the additional DMG of Attribute Anomalies. When the enemy is no longer suffering an Attribute Anomaly, Vivian's Prophecy expires.\nUpon entering the battlefield, Vivian gains 2 Flight Feathers."
+        "gameText": "When Basic Attack: Featherbloom hits a target suffering Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it triggers Abloom: deals an additional instance of DMG equal to 6.15%/3.2%/8%/0.75%/1.08%/0.32% per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen Basic Attack: Fluttering Frock - Suspension or Basic Attack: Featherbloom hits a target suffering any Attribute Anomaly, apply Vivian's Prophecy to the target, causing the target to take Ether DMG equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger the additional DMG of Attribute Anomalies. When the enemy is no longer suffering an Attribute Anomaly, Vivian's Prophecy expires.\nUpon entering the battlefield, Vivian gains 2 Flight Feathers.",
+        "replacedAt": {
+          "potential": 1
+        }
       },
       {
         "id": "additional-ability",
         "label": "Additional Ability: Prophetic Tears",
         "kind": "additional",
         "does": [],
-        "gameText": "When another character in your squad is an Anomaly character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 Guard Feather to launch Basic Attack: Featherbloom on the target. This can trigger once every 0.5s.\nCorruption DMG dealt by all squad members and the Corruption status' Disorder DMG increases by 12%."
+        "gameText": "When another character in your squad is an Anomaly character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 Guard Feather to launch Basic Attack: Featherbloom on the target. This can trigger once every 0.5s.\nCorruption DMG dealt by all squad members and the Corruption status' Disorder DMG increases by 12%.",
+        "replacedAt": {
+          "potential": 1
+        }
+      },
+      {
+        "id": "core-passive-potential",
+        "label": "Core Passive: Dirge of Destiny (Core Skill level 7) (Agent Potential 1+)",
+        "kind": "core",
+        "does": [],
+        "gameText": "When Basic Attack: Featherbloom hits a target suffering Ether, Electric, Fire, Physical, Ice, or Wind Anomaly, it triggers Abloom: deals an additional instance of DMG equal to 6.15%/3.2%/8%/0.75%/1.08%/0.32% per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen Basic Attack: Fluttering Frock - Suspension, EX Special Attack: Fluttering Frock - Plunge, or Basic Attack: Featherbloom hits a target suffering any Attribute Anomaly, it will inflict Vivian's Prophecy, causing the target to take Ether DMG equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. Vivian's Prophecy ends when the target is no longer suffering an Attribute Anomaly.\nUpon entering the battlefield, Vivian gains 2 Flight Feathers.\nWhen obtaining Flight Feather through any method, for every 1 excess Flight Feather, gain 1 stack of Flight Feather - Overflow, stacking up to 3 times. With less than 5 Flight Feathers, consume up to 3 stacks of Flight Feather - Overflow to gain 1 Flight Feather per stack consumed.\nWhen other squad members use EX Special Attack, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 Flight Feather and fewer than 5 Guard Feathers, consume 1 Flight Feather to gain 1Guard Feather. This effect can be triggered once every 1.5s.\nWhen other squad members use Perfect Assist, obtain 1 Flight Feathers. This effect can trigger once every 10s.",
+        "unlock": {
+          "potential": 1
+        }
+      },
+      {
+        "id": "additional-ability-potential",
+        "label": "Additional Ability: Prophetic Tears (Agent Potential 1+)",
+        "kind": "additional",
+        "does": [],
+        "gameText": "When another character in your squad is an Anomaly character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 Guard Feather to launch Basic Attack: Featherbloom on the target. This can trigger once every 0.5s.\nCorruption DMG dealt by all squad members and the Corruption status' Disorder DMG increases by 12%.",
+        "unlock": {
+          "potential": 1
+        }
       },
       {
         "id": "mindscape-1",
@@ -6280,7 +6353,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "Vivian's Ether Anomaly Buildup Rate increases by 25%. The benefits of Abloom from Anomaly Proficiency are raised to 130% of the original value, and 15% of the target's All-Attribute RES is ignored."
+        "gameText": "Vivian's Ether Anomaly Buildup Rate increases by 25%. The benefits of Abloom from Anomaly Proficiency are raised to 130% of the original value, and 15% of the target's All-Attribute DMG RES is ignored."
       },
       {
         "id": "mindscape-3",
@@ -6300,7 +6373,7 @@
           "dupes": 4
         },
         "does": [],
-        "gameText": "Basic Attack: Fluttering Frock - Suspension and Basic Attack: Featherbloom will always CRIT on hit, and they will also increase Vivian's ATK by 12% for 12s. Repeated triggers reset the duration.\nWhen entering the battlefield, Vivian immediately gains 5 Guard Feathers."
+        "gameText": "Basic Attack: Fluttering Frock - Suspension, EX Special Attack: Fluttering Frock - Plunge, and Basic Attack: Featherbloom will always trigger a critical hit on hit, and they will also increase Vivian's ATK by 12% for 12s. Repeated triggers reset the duration. When entering the battlefield, Vivian immediately gains 5 Guard Feathers."
       },
       {
         "id": "mindscape-5",
@@ -6320,14 +6393,24 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "Vivian's Ether DMG increases by 40%. When triggering a Perfect Dodge during Basic Attack: Noblewoman - Waltz's dash, or using EX Special Attack: Violet Requiem, gain 1 additional Flight Feather. Launching Basic Attack: Fluttering Frock - Suspension consumes all Guard Feathers, the downward attack's area of effect increases, and upon hit, triggers a special instance of Abloom. Each additional Guard Feather consumed will increase the proportion of additional Anomaly DMG dealt by that instance of Abloom, consuming a maximum of 5 Guard Feathers to increase the DMG up to a maximum of 5 times the original."
+        "gameText": "Vivian's Ether DMG increases by 40%. When triggering a Perfect Dodge during Basic Attack: Noblewoman - Waltz or EX Special Attack: Noblewoman - Twirl's dash, or using EX Special Attack: Violet Requiem, gain 1 additional Flight Feather. Launching Basic Attack: Fluttering Frock - Suspension or EX Special Attack: Fluttering Frock - Plunge consumes all Guard Feathers to increase the downward attack's area of effect, and upon hit, triggers a special instance of Abloom. Each additional Guard Feather consumed will increase the proportion of additional Anomaly DMG dealt by that instance of Abloom, consuming a maximum of 5 Guard Feathers to increase the DMG up to a maximum of 5 times the original."
+      },
+      {
+        "id": "potential-awakening",
+        "label": "Potential Awakening: Ballad of Stars and Moonlight (Agent Potential 2+, numbers at 6)",
+        "kind": "potential",
+        "unlock": {
+          "potential": 2
+        },
+        "does": [],
+        "gameText": "Basic Attack: Featherbloom's Anomaly Buildup Rate increases by 35%. Each time Basic Attack: Featherbloom is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by 6, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's Abloom DMG ratio increases by 65%. The whole squad's Disorder DMG increases by 15%."
       }
     ]
   },
   {
     "characterId": "1341",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-glacial-judgment",
@@ -6442,7 +6525,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When Zhao switches out of being the active character, all squad members' DMG ignores 15% of the target's All-Attribute RES for 50s."
+        "gameText": "When Zhao switches out of being the active character, all squad members' DMG ignores 15% of the target's All-Attribute DMG RES for 50s."
       },
       {
         "id": "mindscape-2",
@@ -6499,7 +6582,7 @@
   {
     "characterId": "1351",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-swift-strike",
@@ -6671,7 +6754,7 @@
   {
     "characterId": "1361",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-cold-bore-shot",
@@ -6850,7 +6933,7 @@
   {
     "characterId": "1371",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-cirrus-strike",
@@ -7010,7 +7093,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "When an Ultimate or EX Special Attack deals DMG, it ignores 15% of the target's Ether RES. Triggering Ultimate: Qingming Skyshade extends all enemies' Stunned state by 3s. In a single Stun state duration, enemies can only have this effect applied once, and it does not stack with similar effects. Additionally, when using Ultimate: Endless Talisman Suppression, gain one stack of the Condensed Ink effect. After Basic Attack: Qingming Eruption or EX Special Attack: Ashen Ink Becomes Shadows, press the Basic Attack button, or after EX Special Attack: Qingming Eruption - Break, press the Special Attack button to consume one stack of Condensed Ink and launch EX Special Attack: Endless Talisman Suppression - Break, dealing DMG up to 1,200% of Sheer Force. Only one stack of Condensed Ink can be held at a time."
+        "gameText": "When an Ultimate or EX Special Attack deals DMG, it ignores 15% of the target's Ether DMG RES. Triggering Ultimate: Qingming Skyshade extends all enemies' Stunned state by 3s. In a single Stun state duration, enemies can only have this effect applied once, and it does not stack with similar effects. Additionally, when using Ultimate: Endless Talisman Suppression, gain one stack of the Condensed Ink effect. After Basic Attack: Qingming Eruption or EX Special Attack: Ashen Ink Becomes Shadows, press the Basic Attack button, or after EX Special Attack: Qingming Eruption - Break, press the Special Attack button to consume one stack of Condensed Ink and launch EX Special Attack: Endless Talisman Suppression - Break, dealing DMG up to 1,200% of Sheer Force. Only one stack of Condensed Ink can be held at a time."
       },
       {
         "id": "mindscape-3",
@@ -7057,7 +7140,7 @@
   {
     "characterId": "1381",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-penetrating-shock",
@@ -7264,7 +7347,7 @@
           "dupes": 4
         },
         "does": [],
-        "gameText": "When hitting an enemy marked with Silver Star, Soldier 0 - Anby ignores 12% of the target's Electric RES."
+        "gameText": "When hitting an enemy marked with Silver Star, Soldier 0 - Anby ignores 12% of the target's Electric DMG RES."
       },
       {
         "id": "mindscape-5",
@@ -7301,7 +7384,7 @@
   {
     "characterId": "1391",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-tiger-seven-forms-flaming-claw",
@@ -7406,14 +7489,40 @@
         "label": "Core Passive: Fu-rocious Might (Core Skill level 7)",
         "kind": "core",
         "does": [],
-        "gameText": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain Might upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 Might, and Ju Fufu is not the currently active character, Ju Fufu will launch Chain Attack: Suppressing Tiger Cauldron centered around the target enemy. Upon activation, all squad members gain the Tiger's Roar effect: CRIT DMG increases by 20%, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the Tiger's Roar state, character Chain Attack/Ultimate DMG increases by 20%/40%.\nThe Tiger's Roar state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the Tiger's Roar state, Impact increases by 50."
+        "gameText": "When Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain Might upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 Might, and Ju Fufu is not the currently active character, Ju Fufu will launch Chain Attack: Suppressing Tiger Cauldron centered around the target enemy. Upon activation, all squad members gain the Tiger's Roar effect: CRIT DMG increases by 20%, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the Tiger's Roar state, character Chain Attack/Ultimate DMG increases by 20%/40%.\nThe Tiger's Roar state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the Tiger's Roar state, Impact increases by 50.",
+        "replacedAt": {
+          "potential": 1
+        }
       },
       {
         "id": "additional-ability",
         "label": "Additional Ability: Aura of Authority",
         "kind": "additional",
         "does": [],
-        "gameText": "When another character in your squad is an Attack or Rupture character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an Attack or Rupture character uses an Ultimate, that character gains 300 Decibels."
+        "gameText": "When another character in your squad is an Attack or Rupture character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an Attack or Rupture character uses an Ultimate, that character gains 300 Decibels.",
+        "replacedAt": {
+          "potential": 1
+        }
+      },
+      {
+        "id": "core-passive-potential",
+        "label": "Core Passive: Fu-rocious Might (Core Skill level 7) (Agent Potential 1+)",
+        "kind": "core",
+        "does": [],
+        "gameText": "When Ju Fufu's initial ATK exceeds 2,800, every 100 points of initial ATK above this threshold increases her Impact by 3.4, up to a maximum additional increase of 20.\nWhen Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain Might upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 Might, and Ju Fufu is not the currently active character, Ju Fufu will launch Chain Attack: Suppressing Tiger Cauldron centered around the target enemy. Upon activation, all squad members gain the Tiger's Roar effect: CRIT DMG increases by 20%, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the Tiger's Roar state, character Chain Attack/Ultimate DMG increases by 20%/40%.\nThe Tiger's Roar state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the Tiger's Roar state, Impact increases by 50.\nWhen Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s.\nWhen any squad member hits a Stunned Boss enemy with an attack, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s.\nWhen Chain Attack: Suppressing Tiger Cauldron hits a Stunned Boss enemy, 4 Momentum is refunded.",
+        "unlock": {
+          "potential": 1
+        }
+      },
+      {
+        "id": "additional-ability-potential",
+        "label": "Additional Ability: Aura of Authority (Agent Potential 1+)",
+        "kind": "additional",
+        "does": [],
+        "gameText": "When another character in your squad is an Attack or Rupture character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an Attack or Rupture character uses an Ultimate, that character gains 300 Decibels.\nWhen a character in the Tiger's Roar state hits an enemy with an attack, the enemy's Stun DMG Multiplier is increased by 20%. This effect is removed when the Stun ends.",
+        "unlock": {
+          "potential": 1
+        }
       },
       {
         "id": "mindscape-1",
@@ -7474,13 +7583,23 @@
         },
         "does": [],
         "gameText": "Ju Fufu's Chain Attack DMG increases by 30%. Upon consuming Momentum and hitting an enemy in the high-speed spinning state, fire 3 popcorns, each dealing 160% of Fufu's ATK as DMG. This DMG is treated as Chain Attack DMG."
+      },
+      {
+        "id": "potential-awakening",
+        "label": "Potential Awakening: Righteous Soul (Agent Potential 2+, numbers at 6)",
+        "kind": "potential",
+        "unlock": {
+          "potential": 2
+        },
+        "does": [],
+        "gameText": "While in the Tiger's Roar state, the character's Chain Attack and Ultimate final DMG is increased by 10% and 25%, respectively. Daze dealt by Basic Attack: Hu Wei is increased by 50%, and Daze dealt by Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei is increased by 50%."
       }
     ]
   },
   {
     "characterId": "1401",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-celestial-overture",
@@ -7625,7 +7744,7 @@
           "dupes": 4
         },
         "does": [],
-        "gameText": "Alice ignores 10% of the target's Physical RES. Enhanced Basic Attack: Celestial Overture accumulates 25% more Physical Anomaly Buildup."
+        "gameText": "Alice ignores 10% of the target's Physical DMG RES. Enhanced Basic Attack: Celestial Overture accumulates 25% more Physical Anomaly Buildup."
       },
       {
         "id": "mindscape-5",
@@ -7652,7 +7771,7 @@
   {
     "characterId": "1411",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-tanuki-claws",
@@ -7809,7 +7928,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "Yuzuha regains 30 Energy when she enters the battlefield. In Investigation Zone Mode, this effect can trigger at most once every 180s. Enemies in the Sweet Scare state have their All-Attribute RES reduced by 10%. The Attribute Anomaly DMG and Disorder DMG buff from her Additional Ability is increased to 130% of its original value."
+        "gameText": "Yuzuha regains 30 Energy when she enters the battlefield. In Investigation Zone Mode, this effect can trigger at most once every 180s. Enemies in the Sweet Scare state have their All-Attribute DMG RES reduced by 10%. The Attribute Anomaly DMG and Disorder DMG buff from her Additional Ability is increased to 130% of its original value."
       },
       {
         "id": "mindscape-2",
@@ -7866,7 +7985,7 @@
   {
     "characterId": "1421",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-unyielding-strikes",
@@ -8031,7 +8150,7 @@
   {
     "characterId": "1431",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-swiftedge",
@@ -8301,7 +8420,7 @@
   {
     "characterId": "1441",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-blazing-wind-slash",
@@ -8426,7 +8545,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "While in the Molten Edge state, Manato ignores 8% of a target's Fire RES. After being hit by an enemy while using Special Attack: Return to Ashes or Special Attack: Return to Ashes - Sacrifice, press [Basic Attack button] to trigger an Assist Follow-Up."
+        "gameText": "While in the Molten Edge state, Manato ignores 8% of a target's Fire DMG RES. After being hit by an enemy while using Special Attack: Return to Ashes or Special Attack: Return to Ashes - Sacrifice, press [Basic Attack button] to trigger an Assist Follow-Up."
       },
       {
         "id": "mindscape-3",
@@ -8473,7 +8592,7 @@
   {
     "characterId": "1451",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-orbital-combo",
@@ -8574,7 +8693,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When Dreamer's Nursery Rhyme deals additional DMG, ignore 18% of enemy All-Attribute RES and have 5% increased Decibel Generation Rate. Each time Lucia performs a skill upgrade, she gains 1 stack of Echo, stacking up to 4 times. When Dreamer's Nursery Rhyme ends, if Lucia has any Echo stacks, 1 stack is consumed to reapply Dreamer's Nursery Rhyme to all squad members."
+        "gameText": "When Dreamer's Nursery Rhyme deals additional DMG, ignore 18% of enemy All-Attribute DMG RES and have 5% increased Decibel Generation Rate. Each time Lucia performs a skill upgrade, she gains 1 stack of Echo, stacking up to 4 times. When Dreamer's Nursery Rhyme ends, if Lucia has any Echo stacks, 1 stack is consumed to reapply Dreamer's Nursery Rhyme to all squad members."
       },
       {
         "id": "mindscape-2",
@@ -8631,7 +8750,7 @@
   {
     "characterId": "1461",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-chrysanthemum-wheel-dance",
@@ -8743,7 +8862,7 @@
         "label": "Additional Ability: Surprise Strike",
         "kind": "additional",
         "does": [],
-        "gameText": "When another Attack Character is in your squad:\nWhen Seed deals DMG as the active character, restore 2 Energy to the Vanguard. This effect can trigger once every 1s.\nSeed's Basic Attack: Falling Petals - Slaughter, Basic Attack: Falling Petals - Downfall, and Ultimate: Clockwork Garden - Bloom! deal 30% increased DMG and ignore 25% of enemy Electric RES."
+        "gameText": "When another Attack Character is in your squad:\nWhen Seed deals DMG as the active character, restore 2 Energy to the Vanguard. This effect can trigger once every 1s.\nSeed's Basic Attack: Falling Petals - Slaughter, Basic Attack: Falling Petals - Downfall, and Ultimate: Clockwork Garden - Bloom! deal 30% increased DMG and ignore 25% of enemy Electric DMG RES."
       },
       {
         "id": "mindscape-1",
@@ -8810,7 +8929,7 @@
   {
     "characterId": "1471",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-towering-peaks",
@@ -9002,7 +9121,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When Banyue hits an enemy with EX Special Attack: One's Path or EX Special Attack: Earth Shaker, he inflicts the Tremor state. In this state, enemies' Fire RES is reduced by 10%, lasting 30s. When EX Special Attack: Lion's Roar, EX Special Attack: Lion's Roar - Wrath, EX Special Attack: Mountain Tremor, EX Special Attack: Mountain Tremor - Wrath, Basic Attack: Toppling Mountain, and Basic Attack: Crushing Peaks hits an enemy in the Tremor state, the Sheer DMG dealt is increased by 10%. When Basic Attack: Crushing Peaks hits a Stunned enemy, the current Stun duration is extended by 2s. This effect can only trigger once per Stun and does not stack with similar effects."
+        "gameText": "When Banyue hits an enemy with EX Special Attack: One's Path or EX Special Attack: Earth Shaker, he inflicts the Tremor state. In this state, enemies' Fire DMG RES is reduced by 10%, lasting 30s. When EX Special Attack: Lion's Roar, EX Special Attack: Lion's Roar - Wrath, EX Special Attack: Mountain Tremor, EX Special Attack: Mountain Tremor - Wrath, Basic Attack: Toppling Mountain, and Basic Attack: Crushing Peaks hits an enemy in the Tremor state, the Sheer DMG dealt is increased by 10%. When Basic Attack: Crushing Peaks hits a Stunned enemy, the current Stun duration is extended by 2s. This effect can only trigger once per Stun and does not stack with similar effects."
       },
       {
         "id": "mindscape-2",
@@ -9059,7 +9178,7 @@
   {
     "characterId": "1481",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-happy-to-be-of-service",
@@ -9188,7 +9307,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "The amount of Positive Reviews accumulated each second and gained when EX Special Attack: Rock, EX Special Attack: Scissors, or EX Special Attack: Paper! hits an enemy increase by 16%. While the Overwhelmingly Positive effect is active, characters ignore 15% of enemy All-Attribute RES."
+        "gameText": "The amount of Positive Reviews accumulated each second and gained when EX Special Attack: Rock, EX Special Attack: Scissors, or EX Special Attack: Paper! hits an enemy increase by 16%. While the Overwhelmingly Positive effect is active, characters ignore 15% of enemy All-Attribute DMG RES."
       },
       {
         "id": "mindscape-2",
@@ -9245,7 +9364,7 @@
   {
     "characterId": "1491",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-mischief-meteor-hammer",
@@ -9417,7 +9536,7 @@
   {
     "characterId": "1501",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-sweet-melody",
@@ -9596,7 +9715,7 @@
   {
     "characterId": "1511",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-shooting-star-step",
@@ -9704,7 +9823,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When EX Special Attack: The Unbearable Weight of Love or Basic Attack: Adorable Explosive Impact hits an enemy, the enemy's All-Attribute RES decreases by 18% for 40s. Repeated triggers refresh the duration. When entering the battlefield, Nangong Yu's Downbeat is restored to the maximum. In Investigation Zone Mode, this effect can trigger once every 180s."
+        "gameText": "When EX Special Attack: The Unbearable Weight of Love or Basic Attack: Adorable Explosive Impact hits an enemy, the enemy's All-Attribute DMG RES decreases by 18% for 40s. Repeated triggers refresh the duration. When entering the battlefield, Nangong Yu's Downbeat is restored to the maximum. In Investigation Zone Mode, this effect can trigger once every 180s."
       },
       {
         "id": "mindscape-2",
@@ -9761,7 +9880,7 @@
   {
     "characterId": "1521",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-tongue-flick",
@@ -9876,7 +9995,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "The Venom gained upon entering the battlefield increases to 6. The DEF ignore from the Core Passive increases to 140% of its original value, and all squad members ignore 5% of the target's Electric RES. Corrode Bone DMG ignores 10% of the target's Electric RES."
+        "gameText": "The Venom gained upon entering the battlefield increases to 6. The DEF ignore from the Core Passive increases to 140% of its original value, and all squad members ignore 5% of the target's Electric DMG RES. Corrode Bone DMG ignores 10% of the target's Electric DMG RES."
       },
       {
         "id": "mindscape-2",
@@ -9933,7 +10052,7 @@
   {
     "characterId": "1531",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-knight-s-technique",
@@ -10076,7 +10195,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "Core Passive: Knight's Resolve restores an additional 60 Adrenaline upon entering the battlefield. Hitting an enemy with an EX Special Attack causes Starlight - Billy's DMG to ignore 18% Physical RES for 45s. Repeated triggers refresh the duration."
+        "gameText": "Core Passive: Knight's Resolve restores an additional 60 Adrenaline upon entering the battlefield. Hitting an enemy with an EX Special Attack causes Starlight - Billy's DMG to ignore 18% Physical DMG RES for 45s. Repeated triggers refresh the duration."
       },
       {
         "id": "mindscape-2",
@@ -10133,7 +10252,7 @@
   {
     "characterId": "1541",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-sweeping-edge",
@@ -10326,14 +10445,14 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "When Promeia consumes Trial by Cold to trigger Abloom, it triggers an additional special Abloom effect, dealing Attribute Anomaly DMG of the corresponding attribute at a fixed 200% multiplier. 5 Corrosive Chill and 100 Decibels are also restored. This effect can trigger at most once every 15s. In addition, Attribute Anomaly DMG and Disorder DMG dealt by Promeia ignore 15% of enemies' All-Attribute RES."
+        "gameText": "When Promeia consumes Trial by Cold to trigger Abloom, it triggers an additional special Abloom effect, dealing Attribute Anomaly DMG of the corresponding attribute at a fixed 200% multiplier. 5 Corrosive Chill and 100 Decibels are also restored. This effect can trigger at most once every 15s. In addition, Attribute Anomaly DMG and Disorder DMG dealt by Promeia ignore 15% of enemies' All-Attribute DMG RES."
       }
     ]
   },
   {
     "characterId": "1551",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-emberglow",
@@ -10519,14 +10638,14 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "Mindscape Effect Hidden"
+        "gameText": "When any squad members trigger Contamination, Pyrois gains 1 stack of Radiant Edge, up to a maximum of 3 stacks. This effect can trigger once every 0.2s. When the heavy attack from Ultimate: Unbound Swordstorm hits an enemy, gain 3 stacks of Radiant Edge. This effect can trigger once every 20s. During the 4th hit of Basic Attack: Celestial Light or the downward slash of Ultimate: Unbound Swordstorm, if Radiant Edge is available, consume 1 stack of Radiant Edge to enhance the skill, dealing 510% of ATK as additional DMG. When hitting an enemy affected by Contamination, gain 250 Decibels. This effect can trigger at most once every 6s. When Ultimate: Unbound Swordstorm hits an enemy affected by Wind Anomaly, it forcibly triggers one instance of Contamination. When the heavy attack hits an enemy affected by Contamination, it deals 1,000% of ATK as additional DMG. Upon activating Ultimate: Unbound Swordstorm, the Stun duration of all enemies affected by both Stun and Wind Anomaly is increased by 3s. Each enemy can only receive this Stun duration increase from Pyrois once per Stun, and this effect cannot stack with similar effects."
       }
     ]
   },
   {
     "characterId": "1561",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-dancing-fans",
@@ -10641,7 +10760,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "Sweeping Cyclone from Additional Ability: Tea Party Etiquette deals an additional 20% Daze. When Velina triggers Vortex, she ignores 20% of the target's All-Attribute RES. When squad members deal Windswept DMG, 20% of the target's Wind RES is ignored."
+        "gameText": "Sweeping Cyclone from Additional Ability: Tea Party Etiquette deals an additional 20% Daze. When Velina triggers Vortex, she ignores 20% of the target's All-Attribute DMG RES. When squad members deal Windswept DMG, 20% of the target's Wind DMG RES is ignored."
       },
       {
         "id": "mindscape-2",
@@ -10698,7 +10817,7 @@
   {
     "characterId": "1571",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-engineering-insurance",
@@ -10820,7 +10939,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "The duration of the En-Nah Turret's missile bay deployed by EX Special Attack: Explosive Experiment increases to 12s. When an Armor-Piercing Warhead or High-Explosive Warhead from any skill hits an enemy, the target's All-Attribute RES is reduced by 15% for 15s. Repeated triggers reset the duration."
+        "gameText": "The duration of the En-Nah Turret's missile bay deployed by EX Special Attack: Explosive Experiment increases to 12s. When an Armor-Piercing Warhead or High-Explosive Warhead from any skill hits an enemy, the target's All-Attribute DMG RES is reduced by 15% for 15s. Repeated triggers reset the duration."
       },
       {
         "id": "mindscape-2",
@@ -10877,7 +10996,7 @@
   {
     "characterId": "1581",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-leap",
@@ -11013,7 +11132,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "Upon entering the battlefield, Remielle gains 3 special Voidflares. In Investigation Zone mode, this effect can trigger once every 180s. When Remielle triggers Luminize to deal DMG, she ignores 50% of the target's All-Attribute RES. When using Assist: Flower & Feather Dance, she gains 200 Decibels. This effect can trigger once every 18s. While Remielle is in the Phase Flow state, other squad members' Attribute Anomaly DMG increases by 10%."
+        "gameText": "Upon entering the battlefield, Remielle gains 3 special Voidflares. In Investigation Zone mode, this effect can trigger once every 180s. When Remielle triggers Luminize to deal DMG, she ignores 50% of the target's All-Attribute DMG RES. When using Assist: Flower & Feather Dance, she gains 200 Decibels. This effect can trigger once every 18s. While Remielle is in the Phase Flow state, other squad members' Attribute Anomaly DMG increases by 10%."
       },
       {
         "id": "mindscape-2",
@@ -11070,7 +11189,7 @@
   {
     "characterId": "1591",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-frost-tipped-spear",
@@ -11242,22 +11361,21 @@
   {
     "characterId": "1601",
     "source": "nanoka.cc",
-    "version": "3.5.0+20904810",
-    "beta": true,
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-thornbreak",
         "label": "Basic Attack: Thornbreak",
         "kind": "skill",
         "does": [],
-        "gameText": "Press [Basic Attack button] to activate:\nLindverne launches up to 4 attacks forward, dealing Genesis Flare DMG.\nDuring the 4th attack, repeatedly press to continue slashing the enemy.\nWhen the finishing heavy attack of the 4th attack hits an enemy with [term 3000038, not named in the game files], if [term 1000057, not named in the game files] has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable during the 4th attack.\nDuring the 3rd and 4th attacks, Anti-Interrupt Level is increased, and DMG taken is reduced by 40%."
+        "gameText": "Press [Basic Attack button] to activate:\nLindverne launches up to 4 attacks forward, dealing Genesis Flare DMG.\nDuring the 4th attack, repeatedly press to continue slashing the enemy.\nWhen the finishing heavy attack of the 4th attack hits an enemy with [term 3000038, not named in the game files], if [term 1000057, not named in the game files] has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable for a brief period upon performing the 4th attack.\nDuring the 3rd and 4th attacks, Anti-Interrupt Level is increased, and DMG taken is reduced by 40%."
       },
       {
         "id": "skill-basic-attack-flagbearer",
         "label": "Basic Attack: Flagbearer",
         "kind": "skill",
         "does": [],
-        "gameText": "Press [Basic Attack button] to activate:\nEldreda launches up to 4 attacks forward, dealing Genesis Flare DMG.\nWhen the finishing heavy attack of the 4th attack hits an enemy with [term 3000038, not named in the game files], if [term 1000057, not named in the game files] has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nDuring the 3rd and 4th attacks, Anti-Interrupt Level is increased and DMG taken is reduced by 40%."
+        "gameText": "Press [Basic Attack button] to activate:\nEldreda launches up to 4 attacks forward, dealing Genesis Flare DMG.\nWhen the finishing heavy attack of the 4th attack hits an enemy with [term 3000038, not named in the game files], if [term 1000057, not named in the game files] has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable for a brief period upon performing the 4th attack.\nDuring the 3rd and 4th attacks, Anti-Interrupt Level is increased and DMG taken is reduced by 40%."
       },
       {
         "id": "skill-basic-attack-flagbearer-gathering-blades",
@@ -11355,14 +11473,14 @@
         "label": "EX Special Attack: Nightburn - Dawnrise (Modified)",
         "kind": "skill",
         "does": [],
-        "gameText": "With enough Sharpness, after the final attack of Basic Attack: Flagbearer, or after Dodge Counter: Frostflame Edge, Assist Follow-Up: Unwavering Devotion, Ultimate: \"This Wish, Shall Reshape the World\", or EX Special Attack: Kindled Light - Fading Darkness (Modified), press [EX Special Attack button] to activate:\nSwitch Lindverne onto the field and launch a coordinated attack involving all three Sunbringers, dealing Genesis Flare DMG.\nWhen the heavy attack hits an enemy with [term 3000038, not named in the game files], if [term 1000057, not named in the game files] has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill."
+        "gameText": "With enough Sharpness, after the final attack of Basic Attack: Flagbearer, or after Dodge Counter: Frostflame Edge, Assist Follow-Up: Unwavering Devotion, Ultimate: \"This Wish, Shall Reshape the World\", Chain Attack: \"In the Name of Sunbringer\", or EX Special Attack: Kindled Light - Fading Darkness (Modified), press [EX Special Attack button] to activate:\nSwitch Lindverne onto the field and launch a coordinated attack involving all three Sunbringers, dealing Genesis Flare DMG.\nWhen the heavy attack hits an enemy with [term 3000038, not named in the game files], if [term 1000057, not named in the game files] has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-ex-special-attack-nightburn-eternal-darkness-s-demise",
         "label": "EX Special Attack: Nightburn - Eternal Darkness's Demise",
         "kind": "skill",
         "does": [],
-        "gameText": "With [term 1000058, not named in the game files], press [Special Attack button] to activate:\nConsume Chain Teeth to switch in Lindverne and launch a powerful coordinated attack involving all three Sunbringers, dealing massive Genesis Flare DMG.\nAfter using this skill, press [Basic Attack button] to quickly chain into the 4th attack of Basic Attack: Thornbreak.\nCharacter is invulnerable while using this skill."
+        "gameText": "With [term 1000058, not named in the game files], press [EX Special Attack button] to activate:\nConsume Chain Teeth to switch in Lindverne and launch a powerful coordinated attack involving all three Sunbringers, dealing massive Genesis Flare DMG.\nAfter using this skill, press [Basic Attack button] to quickly chain into the 4th attack of Basic Attack: Thornbreak.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-special-attack-kindled-light",
@@ -11383,14 +11501,14 @@
         "label": "EX Special Attack: Kindled Light - Fading Darkness (Modified)",
         "kind": "skill",
         "does": [],
-        "gameText": "With enough Sharpness, after the final attack of Basic Attack: Thornbreak, or after Dodge Counter: Rising Embers, Assist Follow-Up: Unfaltering Zeal, Ultimate: \"Face the Road Ahead, Together\", or EX Special Attack: Nightburn - Dawnrise (Modified), press [EX Special Attack button] to activate:\nSwitch Eldreda onto the field and launch a coordinated attack involving all three Sunbringers, dealing Genesis Flare DMG.\nWhen the heavy attack hits an enemy with [term 3000038, not named in the game files], if [term 1000057, not named in the game files] has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill."
+        "gameText": "With enough Sharpness, after the final attack of Basic Attack: Thornbreak, or after Dodge Counter: Rising Embers, Assist Follow-Up: Unfaltering Zeal, Ultimate: \"Face the Road Ahead, Together\", Chain Attack: \"A Dream for All\", or EX Special Attack: Nightburn - Dawnrise (Modified), press [EX Special Attack button] to activate:\nSwitch Eldreda onto the field and launch a coordinated attack involving all three Sunbringers, dealing Genesis Flare DMG.\nWhen the heavy attack hits an enemy with [term 3000038, not named in the game files], if [term 1000057, not named in the game files] has not reached its maximum and Sunbringer remains the active Agent, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-ex-special-attack-kindled-light-torch-of-eternal-day",
         "label": "EX Special Attack: Kindled Light - Torch of Eternal Day",
         "kind": "skill",
         "does": [],
-        "gameText": "With [term 1000059, not named in the game files], press [Special Attack button] to activate:\nConsume Flag Order to switch in Eldreda and launch a powerful coordinated attack involving all three Sunbringers, dealing massive Genesis Flare DMG. This also removes all [term 1000061, not named in the game files] from enemies to trigger 1 instance of [term 1000062, not named in the game files].\nAfter using this skill, press [Basic Attack button] to chain directly into the 4th attack of a Basic Attack: Flagbearer.\nCharacter is invulnerable while using this skill."
+        "gameText": "With [term 1000059, not named in the game files], press [EX Special Attack button] to activate:\nConsume Flag Order to switch in Eldreda and launch a powerful coordinated attack involving all three Sunbringers, dealing massive Genesis Flare DMG. This also removes all [term 1000061, not named in the game files] from enemies to trigger 1 instance of [term 1000062, not named in the game files].\nAfter using this skill, press [Basic Attack button] to chain directly into the 4th attack of a Basic Attack: Flagbearer.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-chain-attack-a-dream-for-all",
@@ -11418,7 +11536,7 @@
         "label": "Ultimate: \"This Wish, Shall Reshape the World\"",
         "kind": "skill",
         "does": [],
-        "gameText": "With [term 1000060, not named in the game files], press [Ultimate button] to activate:\nEldreda attacks using spatial distortion, then delivers a finishing move, dealing Genesis Flare DMG and removing all [term 1000061, not named in the game files] from enemies to trigger 1 instance of [term 1000062, not named in the game files].\nUpon activating this skill, increase the Stun duration of all Stunned enemies by 1s.\nWhen both Wishcore and Decibels are sufficient, this skill takes priority.\nThis skill is not counted as a heavy attack.\nCharacter is invulnerable while using this skill."
+        "gameText": "With [term 1000060, not named in the game files], press [Ultimate button] to activate:\nEldreda attacks using spatial distortion, then delivers a finishing move, dealing Genesis Flare DMG and removing all [term 1000061, not named in the game files] from enemies to trigger 1 instance of [term 1000062, not named in the game files].\nUpon activating this skill, increase the Stun duration of all Stunned enemies by 1s. This effect can only trigger once per Stun and does not stack with similar effects.\nWhen both Wishcore and Decibels are sufficient, this skill takes priority.\nThis skill is not counted as a heavy attack.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-quick-assist-fearless-aid",
@@ -11432,7 +11550,7 @@
         "label": "Assist Follow-Up: Unfaltering Zeal",
         "kind": "skill",
         "does": [],
-        "gameText": "Press [Basic Attack button] after a Defensive Assist to activate:\nLindverne performs a swift slash forward, then detonates an explosion, dealing Genesis Flare DMG.\nAfter using this skill, press [Basic Attack button] to quickly chain directly into the 4th attack of Basic Attack: Thornbreak.\nDuring the skill, repeatedly press to continue slashing enemies.\nCharacter is invulnerable while using this skill."
+        "gameText": "Press [Basic Attack button] after Dracaene uses a Defensive Assist to activate:\nLindverne performs a swift slash forward, then detonates an explosion, dealing Genesis Flare DMG.\nAfter using this skill, press [Basic Attack button] to quickly chain directly into the 4th attack of Basic Attack: Thornbreak.\nDuring the skill, repeatedly press to continue slashing enemies.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-quick-assist-blade-s-path",
@@ -11446,7 +11564,7 @@
         "label": "Assist Follow-Up: Unwavering Devotion",
         "kind": "skill",
         "does": [],
-        "gameText": "Press [Basic Attack button] after a Defensive Assist to activate:\nEldreda performs a swift slash forward, then detonates an explosion, dealing Genesis Flare DMG.\nAfter using this skill, press [Basic Attack button] to chain directly into the 4th attack of Basic Attack: Flagbearer.\nCharacter is invulnerable while using this skill."
+        "gameText": "Press [Basic Attack button] after Dracaene uses a Defensive Assist to activate:\nEldreda performs a swift slash forward, then detonates an explosion, dealing Genesis Flare DMG.\nAfter using this skill, press [Basic Attack button] to chain directly into the 4th attack of Basic Attack: Flagbearer.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-defensive-assist-vow-of-protection",
@@ -11467,14 +11585,14 @@
         "label": "Assist Follow-Up: Lighthouse in the Sky",
         "kind": "skill",
         "does": [],
-        "gameText": "After performing a Counter Assist, press [Basic Attack button] to activate:\nDracaene deals massive Genesis Flare DMG, directly applying 1 stack of [term 3000038, not named in the game files] to enemies hit.\nAfter using this skill, automatically follow up with Eldreda's or Lindverne's Assist Follow-Up. When a heavy attack from this Assist Follow-Up hits an enemy with Gash, consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill."
+        "gameText": "After performing a Counter Assist, press [Basic Attack button] to activate:\nDracaene deals massive Genesis Flare DMG, directly applying 1 stack of [term 3000038, not named in the game files] to enemies hit.\nAfter using this skill, automatically follow up with Eldreda's or Lindverne's Assist Follow-Up. When a heavy attack from this automatic Assist Follow-Up hits an enemy with Gash, if Sunbringer is the active Agent and does not have max [term 1000057, not named in the game files], consume all Gash stacks on the target, up to a maximum of 3 stacks. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "core-passive",
         "label": "Core Passive: Dream Manifestation = Genesis Reconstruction (Core Skill level 7)",
         "kind": "core",
         "does": [],
-        "gameText": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers [term 3000038, not named in the game files] state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and [term 1000057, not named in the game files] has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nWhen a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the [term 3000015, not named in the game files] bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the Laceration DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.\nUpon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s.\nUpon entering combat, Sunbringer gains the [term 1000063, not named in the game files] effect, increasing CRIT Rate by 40% and ignoring 20% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while another squad member or Dracaene is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades.\nDaze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.\nWhen any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no [term 1000058, not named in the game files], [term 1000059, not named in the game files], or [term 1000060, not named in the game files], 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades.\nWhen another squad member triggers Maim, if Sunbringer is off-field, has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s.\nWhen Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates [term 1000061, not named in the game files], with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of [term 1000062, not named in the game files], directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed."
+        "gameText": "All DMG dealt by Sunbringer's skills is Sharp DMG, and skill DMG Multipliers are based on DEF. Some Sharp DMG builds up Gash. When Gash buildup is full, the enemy suffers [term 3000038, not named in the game files] state. Gash can stack up to 3 times. When certain heavy attacks from Sunbringer's skills hit an enemy affected by Gash, while Sunbringer is the active Agent and [term 1000057, not named in the game files] has not reached its maximum, all Gash stacks on the target are consumed. When an enemy affected by Gash is defeated, all of its Gash stacks are also consumed. For each stack of Gash consumed, trigger 1 instance of [term 3000039, not named in the game files] on the target, dealing additional area Genesis Flare DMG.\nWhen a CRIT is triggered, Sharp DMG doesn't receive the CRIT DMG Bonus and instead uses the [term 3000015, not named in the game files] bonus. If CRIT Rate exceeds 100% and a critical hit has already been triggered, an additional Laceration check is performed based on the excess CRIT Rate. If Laceration is triggered, the Laceration DMG Bonus is applied an additional time. For every 1% of Sunbringer's initial CRIT DMG, her initial CRIT Rate increases by 0.35%.\nUpon entering the battlefield, Sunbringer immediately recovers 60 Sharpness. In Investigation Zone mode, this effect can trigger once every 180s.\nUpon entering combat, Sunbringer gains the [term 1000063, not named in the game files] effect, increasing CRIT Rate by 40% and ignoring 20% of the target's DEF when dealing DMG. The Eternal Day effect lasts 20s, and the duration of Eternal Day stops decreasing while controlling Dracaene or when another squad member is the active Agent. Sunbringer regains the Eternal Day effect upon using any EX Special Attack or Basic Attack: Flagbearer - Gathering Blades.\nDaze dealt by Dracaene's Defensive Assist increases by 50%. Successfully parrying an enemy attack accumulates a small amount of Gash Buildup on the enemy. Gash Buildup Rate from Eldreda's and Lindverne's Assist Follow-Up increases by 15%, and DMG dealt increases by 20%.\nWhen any Agent in the squad triggers Maim, Sunbringer gains 40 Wishfire for each stack of Gash removed, up to a maximum of 160 Wishfire. When Sunbringer has at least 120 Wishfire and has no [term 1000058, not named in the game files], [term 1000059, not named in the game files], or [term 1000060, not named in the game files], 120 Wishfire can be consumed to use Basic Attack: Flagbearer - Gathering Blades.\nWhen another squad member triggers Maim, if Sunbringer has enough Wishfire, and holds no Chain Teeth, Flag Order, or Wishcore, a Quick Assist is triggered. When Sunbringer switches onto the field through this Quick Assist, 120 Wishfire is consumed to immediately activate Basic Attack: Flagbearer - Gathering Blades. This effect can trigger once every 3s.\nWhen Sunbringer hits an enemy and deals DMG with Basic Attack: Flagbearer - Gathering Blades, EX Special Attack: Nightburn - Eternal Darkness's Demise, EX Special Attack: Kindled Light - Torch of Eternal Day, Ultimate: \"Face the Road Ahead, Together\", or Ultimate: \"This Wish, Shall Reshape the World\", the target accumulates [term 1000061, not named in the game files], with the amount of Embermark equal to 60% of the actual DMG dealt by the skill. Embermark can also be accumulated when any Agent in the squad deals Maim DMG, equal to 40% of the actual DMG dealt. When the Finishing Move of Eldreda's EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" hits an enemy, all Embermark is removed to trigger 1 instance of [term 1000062, not named in the game files], directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an EX Special Attack, Chain Attack, or Ultimate: \"Face the Road Ahead, Together\" hits a Boss enemy, if the target's accumulated Embermark is equal to or greater than its remaining HP, the target is executed."
       },
       {
         "id": "additional-ability",
@@ -11501,7 +11619,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "When Sunbringer hits enemies with other skills and deals Sharp DMG, the target also accumulates [term 1000061, not named in the game files] equal to 30% of the actual DMG dealt. When any Agent in the squad triggers [term 3000039, not named in the game files] or Sunbringer causes enemies to accumulate Embermark, the final calculated amount of Embermark increases by 35%. After performing Basic Attack: Flagbearer - Gathering Blades, Sunbringer recovers an additional 200 Decibels. Sunbringer's maximum Decibels increase by 1,000."
+        "gameText": "When Sunbringer hits enemies with other skills and deals Sharp DMG, the target also accumulates [term 1000061, not named in the game files] equal to 30% of the actual DMG dealt. When any Agent in the squad deals [term 3000039, not named in the game files] DMG or Sunbringer causes enemies to accumulate Embermark, the amount of Embermark additionally accumulated increases by 35%. After performing Basic Attack: Flagbearer - Gathering Blades, Sunbringer recovers an additional 200 Decibels. Sunbringer's maximum Decibels increase by 1,000."
       },
       {
         "id": "mindscape-3",
@@ -11521,7 +11639,7 @@
           "dupes": 4
         },
         "does": [],
-        "gameText": "Upon entering the battlefield, Sunbringer immediately gains 1,000 Decibels. This effect can trigger once every 180s in Investigation Zone mode. After Sunbringer performs Basic Attack: Flagbearer - Gathering Blades for the first time after entering the battlefield, the next time EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" causes the target to accumulate [term 1000061, not named in the game files], the bonus to Embermark accumulation from Mindscape: Heir's Rebel Flag increases by an additional 65%. This effect can trigger once every 180s in Investigation Zone mode. DMG dealt by Sunbringer increases by 10%."
+        "gameText": "DMG dealt by Sunbringer increases by 10%. Upon entering the battlefield, Sunbringer immediately gains 1,000 Decibels. This effect can trigger once every 180s in Investigation Zone mode. After Sunbringer performs Basic Attack: Flagbearer - Gathering Blades for the first time, the next time EX Special Attack: Kindled Light - Torch of Eternal Day or Ultimate: \"This Wish, Shall Reshape the World\" causes the target to accumulate [term 1000061, not named in the game files], the bonus to Embermark accumulation from this skill increases by an additional 65%. This effect can instead trigger once every 180s thereafter in Investigation Zone mode."
       },
       {
         "id": "mindscape-5",
@@ -11541,14 +11659,14 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "Upon entering the battlefield, Sunbringer gains 1 additional instance of the [term 1000065, not named in the game files] effect. This effect can trigger once every 180s in Investigation Zone mode. After Sunbringer uses Ultimate: \"This Wish, Shall Reshape the World\" to trigger [term 1000062, not named in the game files], a special EX Special Attack: Kindled Light - Torch of Eternal Day quickly follows without consuming Flag Order. This EX Special Attack: Kindled Light - Torch of Eternal Day deals no actual DMG but directly applies [term 1000061, not named in the game files] to the target equal to 80% of the Embermark accumulated on the target from the preceding Ultimate: \"This Wish, Shall Reshape the World\". All Embermark on the target is then removed, triggering Emberburst once. DMG dealt by skills used by Sunbringer ignores 15% of the target's DEF."
+        "gameText": "DMG dealt by skills used by Sunbringer ignores 15% of the target's DEF. Upon entering the battlefield, Sunbringer gains 1 additional instance of the [term 1000065, not named in the game files] effect. This effect can instead trigger once every 180s in Investigation Zone mode. After Sunbringer uses Ultimate: \"This Wish, Shall Reshape the World\" to trigger [term 1000062, not named in the game files], a special EX Special Attack: Kindled Light - Torch of Eternal Day quickly follows without consuming Flag Order. This EX Special Attack: Kindled Light - Torch of Eternal Day deals no actual DMG but directly applies [term 1000061, not named in the game files] to the target equal to 80% of the Embermark accumulated on the target from the current Ultimate: \"This Wish, Shall Reshape the World\". All Embermark on the target is then removed, triggering Emberburst once."
       }
     ]
   },
   {
     "characterId": "1611",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-bloodforging-four-forms",
@@ -11715,7 +11833,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "The maximum duration of Crimson Inscription is extended by 2s. While Claret is in the Crimson Inscription state, or while using a Chain Attack, Ultimate, Counter Assist, or Assist Follow-Up, attacks ignore 18% of the target's Electric RES."
+        "gameText": "The maximum duration of Crimson Inscription is extended by 2s. While Claret is in the Crimson Inscription state, or while using a Chain Attack, Ultimate, Counter Assist, or Assist Follow-Up, attacks ignore 18% of the target's Electric DMG RES."
       },
       {
         "id": "mindscape-3",
@@ -11762,7 +11880,7 @@
   {
     "characterId": "1621",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-do-stay-a-while",
@@ -11891,7 +12009,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When EX Special Attack: Kindly Rest in Peace hits, it reduces the enemy's All-Attribute RES by 15% for 50s. Repeated triggers reset the duration. CRIT DMG increases by 40%."
+        "gameText": "When EX Special Attack: Kindly Rest in Peace hits, it reduces the enemy's All-Attribute DMG RES by 15% for 50s. Repeated triggers reset the duration. CRIT DMG increases by 40%."
       },
       {
         "id": "mindscape-2",
@@ -11941,14 +12059,14 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "The DMG dealt by attacks ignores 15% of the target's Wind RES. When Special Attack: Forgive Me for Not Seeing You Off detonates Eyes of the Storm to generate a Giant Windstorm, the primary target is inflicted with Afterecho. A Giant Windstorm is generated at the target's location every 3s, for a total of 2 additional Giant Windstorms. Repeated triggers stack the number of additional Giant Windstorm instances generated and refresh the duration of Afterecho. The DMG multiplier of the Giant Windstorm increases to 250% of its original value, and the Daze it inflicts increases by 20%."
+        "gameText": "The DMG dealt by attacks ignores 15% of the target's Wind DMG RES. When Special Attack: Forgive Me for Not Seeing You Off detonates Eyes of the Storm to generate a Giant Windstorm, the primary target is inflicted with Afterecho. A Giant Windstorm is generated at the target's location every 3s, for a total of 2 additional Giant Windstorms. Repeated triggers stack the number of additional Giant Windstorm instances generated and refresh the duration of Afterecho. The DMG multiplier of the Giant Windstorm increases to 250% of its original value, and the Daze it inflicts increases by 20%."
       }
     ]
   },
   {
     "characterId": "1631",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-swift-edge",
@@ -12077,7 +12195,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When Severian uses a Chain Attack, the accumulated Flow increases to 50.\nWhen Severian switches in through Entry Skill: Clear Out, the skill is replaced with a Chain Attack. The entry type is not changed, and it is treated as a non-heavy attack. This effect can trigger once every 60s.\nEach time Severian uses Basic Attack: Azure Wind's Shadowhunt, he gains 1 stack of Windborne.\nWhen Severian's attacks hit a target, they ignore 15% of the target's Wind RES."
+        "gameText": "When Severian uses a Chain Attack, the accumulated Flow increases to 50.\nWhen Severian switches in through Entry Skill: Clear Out, the skill is replaced with a Chain Attack. The entry type is not changed, and it is treated as a non-heavy attack. This effect can trigger once every 60s.\nEach time Severian uses Basic Attack: Azure Wind's Shadowhunt, he gains 1 stack of Windborne.\nWhen Severian's attacks hit a target, they ignore 15% of the target's Wind DMG RES."
       },
       {
         "id": "mindscape-2",
@@ -12134,7 +12252,7 @@
   {
     "characterId": "1641",
     "source": "nanoka.cc",
-    "version": "3.3",
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-sever-life",
@@ -12320,15 +12438,14 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "Phoenix ignores 15% of the targets' All-Attribute RES.\nWhen Phoenix uses EX Special Attack: Dazzling Flare, she gains 1 point of Ascension.\nAbloom effects triggered by Phoenix ignore 40% of enemy DEF."
+        "gameText": "Phoenix ignores 15% of the targets' All-Attribute DMG RES.\nWhen Phoenix uses EX Special Attack: Dazzling Flare, she gains 1 point of Ascension.\nAbloom effects triggered by Phoenix ignores 40% of enemy DEF."
       }
     ]
   },
   {
     "characterId": "1651",
     "source": "nanoka.cc",
-    "version": "3.5.0+20904810",
-    "beta": true,
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-torture",
@@ -12342,7 +12459,7 @@
         "label": "Basic Attack: Discordant Echo",
         "kind": "skill",
         "does": [],
-        "gameText": "When Improvised Performance reaches at least 90 points, consume 90 points of [term 1000044, not named in the game files] and hold [Basic Attack button] to activate:\nDeals massive Electric DMG to enemies in an area ahead.\nWhen the final hit of the attack hits an enemy affected by an Electric Attribute Anomaly, it does not trigger an Attribute Anomaly, but instead extends the duration of the Electric Attribute Anomaly by 3s, up to a maximum of 10s.\nWhen the final hit of the attack hits an enemy affected by an Attribute Anomaly, it triggers a special Disorder effect called Polarity Disorder, dealing DMG equal to 25% of the original Disorder DMG, plus additional DMG equal to (1420 + 115 × Basic Attack level)% of Kafka's Anomaly Proficiency. Polarity Disorder does not remove the target's Attribute Anomaly.\nCharacter is invulnerable while using this skill."
+        "gameText": "When [term 1000044, not named in the game files] reaches at least 90 points, consume 90 points of Improvised Performance and hold [Basic Attack button] to activate:\nDeals massive Electric DMG to enemies in an area ahead.\nWhen the final hit of the attack hits an enemy affected by an Electric Attribute Anomaly, it does not trigger an Attribute Anomaly, but instead extends the duration of the Electric Attribute Anomaly by 3s, up to a maximum of 10s.\nWhen the final hit of the attack hits an enemy affected by an Attribute Anomaly, it triggers a special Disorder effect called Polarity Disorder, dealing DMG equal to 25% of the original Disorder DMG, plus additional DMG equal to (1420 + 115 × Basic Attack level)% of Kafka's Anomaly Proficiency. Polarity Disorder does not remove the target's Attribute Anomaly.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-dodge-shadow-pursuit",
@@ -12370,7 +12487,7 @@
         "label": "Special Attack: Nocturne Hunt",
         "kind": "skill",
         "does": [],
-        "gameText": "Press [Special Attack button] to activate:\nPerform a forward slash, dealing Electric DMG.\nAnti-Interrupt level is increased while using this skill."
+        "gameText": "Press [Special Attack button] to activate:\nPerforms a forward slash, dealing Electric DMG.\nAnti-Interrupt level is increased while using this skill."
       },
       {
         "id": "skill-special-attack-nocturne-hunt-delirium",
@@ -12384,7 +12501,7 @@
         "label": "EX Special Attack: Nocturne Hunt - Recitative",
         "kind": "skill",
         "does": [],
-        "gameText": "While [term 1000045, not named in the game files] is active, press [Basic Attack button] to activate:\nConsumes Energy and launches a forward slash, dealing Electric DMG.\nUp to 3 consecutive rounds of EX Special Attacks can be performed during each activation of Hunter's Overture. Holding the button triggers the final round of EX Special Attack: Nocturne Hunt - Recitative early.\nWhen the final hit of the attack hits an enemy affected by an Attribute Anomaly, it triggers [term 1000050, not named in the game files] once, dealing DMG equal to 15% of the original Disorder DMG, plus additional DMG equal to (1040 + 80 × Special Attack level)% of Kafka's Anomaly Proficiency.\nWhen the final hit of the attack hits an enemy affected by an Electric Attribute Anomaly, it does not trigger an Attribute Anomaly.\nCharacter is invulnerable while using this skill."
+        "gameText": "While in [term 1000045, not named in the game files], press [Basic Attack button] to activate:\nConsumes Energy and launches a forward slash, dealing Electric DMG.\nUp to 3 consecutive rounds of EX Special Attacks can be performed during each activation of Hunter's Overture. Holding the button triggers the final round of EX Special Attack: Nocturne Hunt - Recitative early.\nWhen the final hit of the attack hits an enemy affected by an Attribute Anomaly, it triggers [term 1000050, not named in the game files] once, dealing DMG equal to 15% of the original Disorder DMG, plus additional DMG equal to (1040 + 80 × Special Attack level)% of Kafka's Anomaly Proficiency.\nWhen the final hit of the attack hits an enemy affected by an Electric Attribute Anomaly, it does not trigger an Attribute Anomaly.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-ex-special-attack-nocturne-hunt-aria",
@@ -12405,7 +12522,7 @@
         "label": "Ultimate: Requiem for Yesterday",
         "kind": "skill",
         "does": [],
-        "gameText": "When Decibel Rating is at Maximum, press [Ultimate button] to activate:\nCreate a large explosion in front, dealing massive Electric DMG.\nWhen the final hit of this skill hits an enemy affected by an Attribute Anomaly, it triggers a special Disorder effect called Polarity Disorder. This deals DMG equal to 25% of the original Disorder plus an additional (1420 + 115 × Chain Attack level)% of Kafka's Anomaly Proficiency. Polarity Disorder will not remove the target's Attribute Anomaly.\nCharacter is invulnerable while using this skill."
+        "gameText": "When Decibel Rating is at Maximum, press [Ultimate button] to activate:\nCreate a large area explosion in front, dealing massive Electric DMG.\nWhen the final hit of this skill hits an enemy affected by an Attribute Anomaly, it triggers a special Disorder effect called Polarity Disorder. This deals DMG equal to 25% of the original Disorder plus an additional (1420 + 115 × Chain Attack level)% of Kafka's Anomaly Proficiency. Polarity Disorder will not remove the target's Attribute Anomaly.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-quick-assist-caress",
@@ -12433,7 +12550,7 @@
         "label": "Core Passive: Terminating Sonata (Core Skill level 7)",
         "kind": "core",
         "does": [],
-        "gameText": "Kafka's Anomaly Proficiency increases by 84. Using EX Special Attack: Nocturne Hunt - Recitative or EX Special Attack: Nocturne Hunt - Aria grants 15 Improvised Performance, up to a maximum of 120 points of Improvised Performance.\nWhen an enemy affected by an Attribute Anomaly attacks, Lightning Surge triggers once, dealing DMG equal to 3% of the original Disorder DMG, plus additional DMG equal to 460% of Kafka's Anomaly Proficiency. This effect can trigger once per enemy every 10s.\nAll DMG dealt by Kafka's Lightning Surge is considered Disorder DMG. When Lightning Surge triggers, the DMG dealt is recorded and bounces to nearby enemies up to 3 times, with each bounce dealing Disorder DMG reduced by 50% compared to the previous hit.\nWhen any squad member deals Disorder DMG to an enemy that is not Stunned, the DMG calculation includes an additional 40% special Stun DMG Multiplier.\nIf the target is already Stunned and its Stun DMG Multiplier is no higher than 140%, the Stun DMG Multiplier for this instance of Disorder DMG is treated as 140%."
+        "gameText": "Kafka's Anomaly Proficiency increases by 90. Using EX Special Attack: Nocturne Hunt - Recitative or EX Special Attack: Nocturne Hunt - Aria grants 15 Improvised Performance, up to a maximum of 120 points of Improvised Performance.\nWhen an enemy affected by an Attribute Anomaly attacks, Lightning Surge triggers once, dealing DMG equal to 3% of the original Disorder DMG, plus additional DMG equal to 460% of Kafka's Anomaly Proficiency. This effect can trigger once per enemy every 10s.\nAll DMG dealt by Kafka's Lightning Surge is considered Disorder DMG. When Lightning Surge triggers, the DMG dealt is recorded and bounces to nearby enemies up to 3 times, with each bounce dealing Disorder DMG reduced by 50% compared to the previous hit.\nWhen any squad member deals Disorder DMG to an enemy that is not Stunned, the DMG calculation includes an additional 35% special Stun DMG Multiplier.\nIf the target is already Stunned and its Stun DMG Multiplier is no higher than 135%, the Stun DMG Multiplier for this instance of Disorder DMG is treated as 135%."
       },
       {
         "id": "additional-ability",
@@ -12480,7 +12597,7 @@
           "dupes": 4
         },
         "does": [],
-        "gameText": "When the heavy attack of any squad member's Chain Attack strikes a Stunned enemy affected by an Attribute Anomaly, it triggers Lightning Surge, dealing DMG equal to 60% of the original Disorder DMG. This effect can trigger once per enemy per Stun period."
+        "gameText": "When the heavy attack of any squad member's Chain Attack strikes a Stunned enemy affected by an Attribute Anomaly, Kafka triggers Lightning Surge on the enemy, dealing DMG equal to 60% of the original Disorder DMG. This effect can trigger once per enemy per Stun period."
       },
       {
         "id": "mindscape-5",
@@ -12500,15 +12617,14 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "During each activation of Hunter's Overture, up to 6 consecutive EX Special Attacks can be used.  DMG dealt by EX Special Attack: Nocturne Hunt - Recitative and the Lightning Surge it triggers ignores 30% of the target's DEF. After Kafka uses her Ultimate, the Energy cost of the next 6 uses of EX Special Attack: Nocturne Hunt - Recitative or EX Special Attack: Nocturne Hunt - Aria is reduced to 50% of the original cost. Additionally, the Anomaly Buildup Rate of EX Special Attack: Nocturne Hunt - Recitative is increased by an additional 45%. Triggering this effect again resets the number of remaining uses."
+        "gameText": "During each activation of Hunter's Overture, up to 6 consecutive EX Special Attacks can be used. DMG dealt by EX Special Attack: Nocturne Hunt - Recitative and the Lightning Surge it triggers ignores 30% of the target's DEF. After Kafka uses her Ultimate, the Energy cost of the next 6 uses of EX Special Attack: Nocturne Hunt is reduced to 50% of the original cost. Additionally, the Anomaly Buildup Rate of EX Special Attack: Nocturne Hunt - Recitative is increased by an additional 45%. Triggering this effect again resets the number of remaining uses."
       }
     ]
   },
   {
     "characterId": "1661",
     "source": "nanoka.cc",
-    "version": "3.5.0+20904810",
-    "beta": true,
+    "version": "3.4",
     "skills": [
       {
         "id": "skill-basic-attack-gentle-notes",
@@ -12543,7 +12659,7 @@
         "label": "Special Attack: All Voices Sing With Me",
         "kind": "skill",
         "does": [],
-        "gameText": "Press [Special Attack button] to activate, or automatically activates while remaining on the field when Robin is switched out and is no longer the active Agent after using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid:\nLeaps high into the air before unleashing an energy shockwave around herself, dealing Ether DMG.\nManually activating this skill triggers the next character's Quick Assist.\nIf Robin is switched out and is no longer the active Agent after using this skill, or if the skill activates automatically, Robin enters the [term 1000051, not named in the game files] state for 80s. Repeated triggers reset the duration. All squad members also gain [term 1000056, not named in the game files] equal to 2% of Robin's Max initial HP for 15s.\nWhile Robin is in the Backstage Concerto state, she can only be actively switched in through Entry Skill: Moment of Starglow, Chain Attack: Booming Beat, Counter Assist: Neverending Harmony, or a Chain Parry. She exits the Backstage Concerto state upon switching in.\nWhile Backstage Concerto is active, all squad members gain the [term 1000054, not named in the game files] effect, increasing their DEF. When Robin's initial Max HP exceeds 16,000, every additional 1,000 HP increases DEF by (44 + 3 × Special Attack level), up to a maximum of (440 + 30 × Special Attack level). This effect persists for 15s after Robin exits the Backstage Concerto state. The DEF bonus reaches its maximum when Robin's Max initial HP reaches 26,000.\nAnti-Interrupt Level is increased, and DMG taken is reduced by 40% when this skill is activated manually.\nCharacter is invulnerable when this skill activates automatically."
+        "gameText": "Press [Special Attack button] to activate, or automatically activates while remaining on the field when Robin is switched out and is no longer the active Agent after using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid:\nLeaps high into the air before unleashing an energy blast around herself, dealing Ether DMG.\nManually activating this skill triggers the next character's Quick Assist.\nIf Robin is switched out and is no longer the active Agent after using this skill, or if the skill activates automatically, Robin enters the [term 1000051, not named in the game files] state for 80s. Repeated triggers reset the duration. All squad members also gain [term 1000056, not named in the game files] equal to 2% of Robin's Max initial HP for 15s.\nWhile Robin is in the Backstage Concerto state, she can only be actively switched in through Entry Skill: Moment of Starglow, Chain Attack: Booming Beat, Counter Assist: Neverending Harmony, or a Chain Parry. She exits the Backstage Concerto state upon switching in.\nWhile Backstage Concerto is active, all squad members gain the [term 1000054, not named in the game files] effect, increasing their DEF. When Robin's initial Max HP exceeds 16,000, every additional 1,000 HP increases DEF by (44 + 3 × Special Attack level), up to a maximum of (440 + 30 × Special Attack level). This effect persists for 15s after Robin exits the Backstage Concerto state. The DEF bonus reaches its maximum when Robin's Max initial HP reaches 26,000.\nAnti-Interrupt Level is increased, and DMG taken is reduced by 40% when this skill is activated manually.\nCharacter is invulnerable when this skill activates automatically."
       },
       {
         "id": "skill-special-attack-songs-in-harmony",
@@ -12620,7 +12736,7 @@
         "label": "Core Passive: Polyphonic Resonance (Core Skill level 7)",
         "kind": "core",
         "does": [],
-        "gameText": "When Robin uses certain skills, she grants all squad members varying amounts of [term 1000056, not named in the game files] based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.\nWhenever a squad member gains Harmonic Shield, they enter the [term 1000055, not named in the game files] state, increasing their DMG by 20% for 20s. Repeated triggers reset the duration.\nUsing Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the [term 1000051, not named in the game files] state for 80s, during which she cannot be actively switched in through normal character switching.\nWhile in Backstage Concerto, all squad members gain the [term 1000054, not named in the game files] effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains [term 1000052, not named in the game files]. Up to 160 points of Starglow can be held.\nWhen Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.\nUsing Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants [term 1000053, not named in the game files]. A maximum of 1 Accent Beat can be held.\nWhen entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.\nAfter using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.\nAfter using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.\nWhen this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing [Switch button] to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.\nEach time any squad member triggers Maim, Robin restores a fixed 15 Energy."
+        "gameText": "When Robin uses certain skills, she grants all squad members varying amounts of [term 1000056, not named in the game files] based on her Max initial HP, lasting 15s. Repeatedly gaining Harmonic Shield allows characters to stack Shield and extend the duration of Harmonic Shield, up to a maximum of 60s. The total Shield cannot exceed 12% of Robin's Max initial HP. Each character's Harmonic Shield amount and duration are calculated independently.\nWhenever a squad member gains Harmonic Shield, they enter the [term 1000055, not named in the game files] state, increasing their DMG by 20% for 20s. Repeated triggers reset the duration.\nUsing Special Attack: All Voices Sing With Me triggers a Quick Assist. If Robin is subsequently switched out and is no longer the active Agent, Robin enters the [term 1000051, not named in the game files] state for 80s, during which she cannot be actively switched in through normal character switching.\nWhile in Backstage Concerto, all squad members gain the [term 1000054, not named in the game files] effect, and when another active character in the squad hits an enemy with an attack, Robin performs an Aftershock and gains [term 1000052, not named in the game files]. Up to 160 points of Starglow can be held.\nWhen Starglow reaches at least 120, normal character switching is unlocked. If Robin is in combat, she can then use Entry Skill: Moment of Starglow by switching her in normally, consuming 120 of Starglow and exiting the Backstage Concerto state.\nUsing Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Counter Assist: Neverending Harmony, or a Chain Parry grants 1 [term 1000053, not named in the game files]. A maximum of 1 Accent Beat can be held.\nWhen entering the Backstage Concerto state, if Robin has Accent Beat, she consumes 1 Accent Beat, increasing both the DEF bonus provided by Guardian Aria and its maximum increase by an additional 25%.\nAfter using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered. If Robin is subsequently switched out and is no longer the active Agent, she automatically remains on the field and uses Special Attack: All Voices Sing With Me.\nAfter using an Assist Follow-Up following a successful Chain Parry, Robin automatically uses Special Attack: All Voices Sing With Me if she is not the currently active character.\nWhen this character or the on-field character is about to be hit by certain enemies' Control Skills, pressing [Switch button] to switch to the next character gives Robin lower priority for triggering a Counter Assist. When another squad member uses a Counter Assist and successfully counters an enemy's Control Skill, Robin performs Assist Follow-Up: Perfect Rhythm from off-field.\nEach time any squad member triggers Maim, Robin restores a fixed 15 Energy."
       },
       {
         "id": "additional-ability",

@@ -303,7 +303,9 @@ const all = await getJson<Record<string, unknown>>(`${BASE}/${VERSION}/character
 const ids = Object.keys(all).sort((a, b) => Number(a) - Number(b));
 // Leaks (T39): every character in the newest build that the live game doesn't have yet gets its beta kit text on each run.
 const leaks = notLiveIds(all, live);
-const wanted = new Set([...Object.values(GROUPS).flat(), ...leaks]);
+// Every agent the files have gets kit text, grouped or not: on release day a new agent (Sunbringer, Robin in 3.4)
+// is out before LOGIC-CORE puts it in a sheet group, and an agent without kit text would show nothing.
+const wanted = new Set([...Object.values(GROUPS).flat(), ...leaks, ...ids]);
 const profiles = [];
 const kits = [];
 for (const id of ids) {

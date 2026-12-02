@@ -3053,7 +3053,7 @@
     "effects": [
      {
       "label": "String & Melody (Phase 1)",
-      "text": "CRIT DMG increases by 50%. When the equipper enters combat, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 12.5% of the target's Fire RES, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration."
+      "text": "CRIT DMG increases by 50%. When the equipper enters combat, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 12.5% of the target's Fire DMG RES, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration."
      }
     ]
    }
@@ -4157,7 +4157,7 @@
     "effects": [
      {
       "label": "Jade Soul, Frozen Heart (Phase 1)",
-      "text": "The equipper's DMG ignores 20% of the target's Physical RES. When the equipper activates an Ether Veil, the equipper's DMG increases by 25% and CRIT DMG increases by 25% for 40s. Repeated triggers reset the duration."
+      "text": "The equipper's DMG ignores 20% of the target's Physical DMG RES. When the equipper activates an Ether Veil, the equipper's DMG increases by 25% and CRIT DMG increases by 25% for 40s. Repeated triggers reset the duration."
      }
     ]
    }
@@ -5569,7 +5569,7 @@
     "effects": [
      {
       "label": "The Genius's Follower (Phase 1)",
-      "text": "The equipper's Impact increases by 30, and their DMG ignores 15% of the target's Fire RES. When the equipper is not the active character, Energy Regen increases by 0.4/s. When the equipper deals Fire DMG with an EX Special Attack, all Agents' DMG increases by 12.5% for 30s, stacking up to 2 times. Repeated triggers reset the duration. This effect can trigger once per skill. Only one instance of this effect can exist in the same squad."
+      "text": "The equipper's Impact increases by 30, and their DMG ignore 15% of the target's Fire DMG RES. When the equipper is not the active character, Energy Regen increases by 0.4/s. When the equipper deals Fire DMG with an EX Special Attack, all Agents' DMG increases by 12.5% for 30s, stacking up to 2 times. Repeated triggers reset the duration. This effect can trigger once per skill. Only one instance of this effect can exist in the same squad."
      }
     ]
    }
@@ -5775,7 +5775,110 @@
     "effects": [
      {
       "label": "Knight's Rite (Phase 1)",
-      "text": "When the equipper's Basic Attack or EX Special Attack's heavy attack hits an enemy, they gain 1 stack of Battle Edge, increasing CRIT DMG by 32% for 25s. Battle Edge can stack up to 2 times, and each skill type can provide up to 1 stack. Repeated triggers refresh the duration of all Battle Edge.\nAt 2 stacks of Battle Edge, the equipper gains Bonechill: Their DMG ignores 20% of the target's Ice RES."
+      "text": "When the equipper's Basic Attack or EX Special Attack's heavy attack hits an enemy, they gain 1 stack of Battle Edge, increasing CRIT DMG by 32% for 25s. Battle Edge can stack up to 2 times, and each skill type can provide up to 1 stack. Repeated triggers refresh the duration of all Battle Edge.\nAt 2 stacks of Battle Edge, the equipper gains Bonechill: Their DMG ignores 20% of the target's Ice DMG RES."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "characterId": "1601",
+  "source": "the game's own recommendation (nanoka.cc)",
+  "sets": [
+   {
+    "pieces": 4,
+    "options": [
+     "Monument of the Star"
+    ]
+   },
+   {
+    "pieces": 2,
+    "options": [
+     "Woodpecker Electro",
+     "Thorned Rose"
+    ]
+   }
+  ],
+  "mainStats": {
+   "Disc 4": [
+    "CRIT Rate"
+   ],
+   "Disc 5": [
+    "Fire DMG Bonus"
+   ],
+   "Disc 6": [
+    "DEF %"
+   ]
+  },
+  "subStats": [
+   "CRIT Rate",
+   "DEF %",
+   "CRIT DMG"
+  ],
+  "weapons": [
+   "Dragonfire Mirage"
+  ],
+  "skillsFirst": [
+   [
+    "Core Skill",
+    "Special Attack",
+    "Chain Attack"
+   ],
+   [
+    "Basic Attack",
+    "Assist"
+   ],
+   [
+    "Dodge"
+   ]
+  ],
+  "items": {
+   "Monument of the Star": {
+    "icon": "https://static.nanoka.cc/assets/zzz/SuitMonumentoftheStar.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "DEF +16%"
+     },
+     {
+      "label": "4-piece",
+      "text": "The equipper's CRIT Rate increases by 12%. When the equipper deals Fire Sharp DMG, they ignore 20% of the enemy's DEF."
+     }
+    ]
+   },
+   "Woodpecker Electro": {
+    "icon": "https://static.nanoka.cc/assets/zzz/SuitWoodpeckerElectro.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "CRIT Rate +8%"
+     },
+     {
+      "label": "4-piece",
+      "text": "Landing a critical hit on an enemy with a Basic Attack, Dodge Counter, or EX Special Attack increases the equipper's ATK by 9% for 6s. The buff duration for different skills are calculated separately."
+     }
+    ]
+   },
+   "Thorned Rose": {
+    "icon": "https://static.nanoka.cc/assets/zzz/SuitThornedRose.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "DEF +16%"
+     },
+     {
+      "label": "4-piece",
+      "text": "The equipper's DMG increases by 15%. When the equipper's initial DEF is at least 1,000/1,800, CRIT Rate increases by 8/16%."
+     }
+    ]
+   },
+   "Dragonfire Mirage": {
+    "icon": "https://static.nanoka.cc/assets/zzz/Weapon_S_1601.webp",
+    "rarity": 4,
+    "effects": [
+     {
+      "label": "Scorching Breath (Phase 1)",
+      "text": "CRIT Rate increases by 20%. When the equipper activates an EX Special Attack or enters combat, their Fire DMG increases by 20% and their Fire Sharp DMG increases by 10% for 25s. Repeated triggers reset the duration."
      }
     ]
    }
@@ -5981,7 +6084,7 @@
     "effects": [
      {
       "label": "Sleepless Eternal Night (Phase 1)",
-      "text": "The equipper's CRIT Rate increases by 24%. DMG dealt ignores 15% of the target's Wind RES. When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 16%, and DMG dealt by all other squad members increases by 20%, for 50s. Repeated triggers reset the duration. Only one instance of the DMG increase effect can exist in the same squad."
+      "text": "The equipper's CRIT Rate increases by 24%. DMG dealt ignore 15% of the target's Wind DMG RES. When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 16%, and DMG dealt by all other squad members increases by 20%, for 50s. Repeated triggers reset the duration. Only one instance of the DMG increase effect can exist in the same squad."
      }
     ]
    }
@@ -6084,7 +6187,7 @@
     "effects": [
      {
       "label": "Evil Caught Within (Phase 1)",
-      "text": "The equipper's CRIT Rate increases by 20%. When the equipper's Basic Attack hits an enemy, their ATK increases by 10%, and their DMG ignores 15% of the target's Wind RES for 16s."
+      "text": "The equipper's CRIT Rate increases by 20%. When the equipper's Basic Attack hits an enemy, their ATK increases by 10%, and their DMG ignores 15% of the target's Wind DMG RES for 16s."
      }
     ]
    }
@@ -6194,9 +6297,7 @@
  },
  {
   "characterId": "1651",
-  "source": "the game's own recommendation in beta build 3.4.3+20291004 (nanoka.cc), beta, may change",
-  "beta": true,
-  "version": "3.4.3+20291004",
+  "source": "the game's own recommendation (nanoka.cc)",
   "sets": [
    {
     "pieces": 4,
@@ -6228,9 +6329,22 @@
    "ATK %"
   ],
   "weapons": [
-   "Kafka Test W-Engine"
+   "Requiem Araneae"
   ],
-  "skillsFirst": [],
+  "skillsFirst": [
+   [
+    "Core Skill",
+    "Special Attack"
+   ],
+   [
+    "Basic Attack",
+    "Chain Attack"
+   ],
+   [
+    "Assist",
+    "Dodge"
+   ]
+  ],
   "items": {
    "Freedom Blues": {
     "icon": "https://static.nanoka.cc/assets/zzz/SuitFreedomBlues.webp",
@@ -6271,13 +6385,13 @@
      }
     ]
    },
-   "Kafka Test W-Engine": {
+   "Requiem Araneae": {
     "icon": "https://static.nanoka.cc/assets/zzz/Weapon_S_1651.webp",
     "rarity": 4,
     "effects": [
      {
-      "label": "Kafka Test W-Engine (Phase 1)",
-      "text": "When the equipper's [EX Special Attack] deals Electric DMG, their Anomaly Proficiency increases by 30 for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill. When at 3 stacks, the equipper's DMG increases by 30%, and [Disorder] DMG increases by 20%."
+      "label": "A Thousand Silken Threads (Phase 1)",
+      "text": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by 30 for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by 35%, and Disorder DMG increases by 15%."
      }
     ]
    }
@@ -6285,9 +6399,7 @@
  },
  {
   "characterId": "1661",
-  "source": "the game's own recommendation in beta build 3.4.3+20291004 (nanoka.cc), beta, may change",
-  "beta": true,
-  "version": "3.4.3+20291004",
+  "source": "the game's own recommendation (nanoka.cc)",
   "sets": [
    {
     "pieces": 4,
@@ -6319,9 +6431,22 @@
    "HP"
   ],
   "weapons": [
-   "Robin's Exclusive W-Engine"
+   "Iridescent Starsong"
   ],
-  "skillsFirst": [],
+  "skillsFirst": [
+   [
+    "Core Skill",
+    "Special Attack"
+   ],
+   [
+    "Assist",
+    "Chain Attack"
+   ],
+   [
+    "Basic Attack",
+    "Dodge"
+   ]
+  ],
   "items": {
    "Bunny in Wonderland": {
     "icon": "https://static.nanoka.cc/assets/zzz/SuitBunnyinWonderland.webp",
@@ -6362,13 +6487,13 @@
      }
     ]
    },
-   "Robin's Exclusive W-Engine": {
+   "Iridescent Starsong": {
     "icon": "https://static.nanoka.cc/assets/zzz/Weapon_S_1661.webp",
     "rarity": 4,
     "effects": [
      {
-      "label": "Robin Test Engine (Phase 1)",
-      "text": "When the equipper applies a shield, the whole squad's Laceration DMG is increased by 16% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, the whole squad's DMG is increased by 10% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad."
+      "label": "Grand Nocturne (Phase 1)",
+      "text": "Shield granted by the equipper is increased by 15%. When the equipper grants Shield, the whole squad's Laceration DMG increases by 15% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by 8.5% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad."
      }
     ]
    }

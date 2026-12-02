@@ -456,6 +456,17 @@
   "source": "nanoka.cc"
  },
  {
+  "id": "13024",
+  "name": "Perfect Audience",
+  "rarity": "mid",
+  "role": "support",
+  "effect": {
+   "name": "Ribbons & Revelry",
+   "text": "Increases the equipper's DMG by 15%. When using an EX Special Attack, the whole squad's ATK increases by 6% for 25s. Repeated triggers reset the duration."
+  },
+  "source": "nanoka.cc"
+ },
+ {
   "id": "13101",
   "name": "Demara Battery Mark II",
   "rarity": "mid",
@@ -916,7 +927,7 @@
   "role": "attack",
   "effect": {
    "name": "String & Melody",
-   "text": "CRIT DMG increases by 50%. When the equipper enters combat, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 12.5% of the target's Fire RES, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration."
+   "text": "CRIT DMG increases by 50%. When the equipper enters combat, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 12.5% of the target's Fire DMG RES, stacking up to 2 times and lasting 30s. Repeated triggers reset the duration."
   },
   "source": "nanoka.cc"
  },
@@ -1033,7 +1044,7 @@
   "role": "attack",
   "effect": {
    "name": "Jade Soul, Frozen Heart",
-   "text": "The equipper's DMG ignores 20% of the target's Physical RES. When the equipper activates an Ether Veil, the equipper's DMG increases by 25% and CRIT DMG increases by 25% for 40s. Repeated triggers reset the duration."
+   "text": "The equipper's DMG ignores 20% of the target's Physical DMG RES. When the equipper activates an Ether Veil, the equipper's DMG increases by 25% and CRIT DMG increases by 25% for 40s. Repeated triggers reset the duration."
   },
   "source": "nanoka.cc"
  },
@@ -1175,7 +1186,7 @@
   "role": "attack",
   "effect": {
    "name": "Eclipse Effect",
-   "text": "CRIT Rate increases by 20%. When the equipper is Pyrois, using an Ultimate grants the Eclipse effect. When the Eclipse effect is active, DMG dealt by the equipper ignores 16% of Ether RES, lasting 45s. Repeated triggers reset the duration. When the equipper enters combat, they gain the Eclipse effect."
+   "text": "CRIT Rate increases by 20%. When the equipper is Pyrois, using an Ultimate grants the Eclipse effect. When the Eclipse effect is active, DMG dealt by the equipper ignore 16% of Ether DMG RES, lasting 45s. Repeated triggers reset the duration. When the equipper enters combat, they gain the Eclipse effect."
   },
   "source": "nanoka.cc"
  },
@@ -1201,7 +1212,7 @@
   "role": "stun",
   "effect": {
    "name": "The Genius's Follower",
-   "text": "The equipper's Impact increases by 30, and their DMG ignores 15% of the target's Fire RES. When the equipper is not the active character, Energy Regen increases by 0.4/s. When the equipper deals Fire DMG with an EX Special Attack, all Agents' DMG increases by 12.5% for 30s, stacking up to 2 times. Repeated triggers reset the duration. This effect can trigger once per skill. Only one instance of this effect can exist in the same squad."
+   "text": "The equipper's Impact increases by 30, and their DMG ignore 15% of the target's Fire DMG RES. When the equipper is not the active character, Energy Regen increases by 0.4/s. When the equipper deals Fire DMG with an EX Special Attack, all Agents' DMG increases by 12.5% for 30s, stacking up to 2 times. Repeated triggers reset the duration. This effect can trigger once per skill. Only one instance of this effect can exist in the same squad."
   },
   "source": "nanoka.cc"
  },
@@ -1227,7 +1238,7 @@
   "role": "attack",
   "effect": {
    "name": "Knight's Rite",
-   "text": "When the equipper's Basic Attack or EX Special Attack's heavy attack hits an enemy, they gain 1 stack of Battle Edge, increasing CRIT DMG by 32% for 25s. Battle Edge can stack up to 2 times, and each skill type can provide up to 1 stack. Repeated triggers refresh the duration of all Battle Edge.\nAt 2 stacks of Battle Edge, the equipper gains Bonechill: Their DMG ignores 20% of the target's Ice RES."
+   "text": "When the equipper's Basic Attack or EX Special Attack's heavy attack hits an enemy, they gain 1 stack of Battle Edge, increasing CRIT DMG by 32% for 25s. Battle Edge can stack up to 2 times, and each skill type can provide up to 1 stack. Repeated triggers refresh the duration of all Battle Edge.\nAt 2 stacks of Battle Edge, the equipper gains Bonechill: Their DMG ignores 20% of the target's Ice DMG RES."
   },
   "source": "nanoka.cc"
  },
@@ -1240,7 +1251,7 @@
   "role": "armorer",
   "effect": {
    "name": "Scorching Breath",
-   "text": "CRIT Rate +20%. When the equipper uses an [EX Special Attack], the Character gains the [Enhance] effect for 25s. This effect is also gained immediately when the equipper enters combat, and repeated triggers reset the duration. While [Enhance] is active, the equipper's Fire DMG is increased by 20%, and Fire Sharp DMG is increased by 10%."
+   "text": "CRIT Rate increases by 20%. When the equipper activates an EX Special Attack or enters combat, their Fire DMG increases by 20% and their Fire Sharp DMG increases by 10% for 25s. Repeated triggers reset the duration."
   },
   "source": "nanoka.cc"
  },
@@ -1266,7 +1277,7 @@
   "role": "stun",
   "effect": {
    "name": "Sleepless Eternal Night",
-   "text": "The equipper's CRIT Rate increases by 24%. DMG dealt ignores 15% of the target's Wind RES. When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 16%, and DMG dealt by all other squad members increases by 20%, for 50s. Repeated triggers reset the duration. Only one instance of the DMG increase effect can exist in the same squad."
+   "text": "The equipper's CRIT Rate increases by 24%. DMG dealt ignore 15% of the target's Wind DMG RES. When the equipper uses an EX Special Attack to deal Wind DMG, Daze dealt increases by 16%, and DMG dealt by all other squad members increases by 20%, for 50s. Repeated triggers reset the duration. Only one instance of the DMG increase effect can exist in the same squad."
   },
   "source": "nanoka.cc"
  },
@@ -1279,7 +1290,7 @@
   "role": "attack",
   "effect": {
    "name": "Evil Caught Within",
-   "text": "The equipper's CRIT Rate increases by 20%. When the equipper's Basic Attack hits an enemy, their ATK increases by 10%, and their DMG ignores 15% of the target's Wind RES for 16s."
+   "text": "The equipper's CRIT Rate increases by 20%. When the equipper's Basic Attack hits an enemy, their ATK increases by 10%, and their DMG ignores 15% of the target's Wind DMG RES for 16s."
   },
   "source": "nanoka.cc"
  },
@@ -1298,27 +1309,39 @@
  },
  {
   "id": "14165",
-  "name": "Kafka Test W-Engine",
+  "name": "Requiem Araneae",
   "rarity": "top",
   "icon": "https://static.nanoka.cc/assets/zzz/Weapon_S_1651.webp",
   "madeFor": "1651",
   "role": "anomaly",
   "effect": {
-   "name": "Kafka Test W-Engine",
-   "text": "When the equipper's [EX Special Attack] deals Electric DMG, their Anomaly Proficiency increases by 30 for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill. When at 3 stacks, the equipper's DMG increases by 30%, and [Disorder] DMG increases by 20%."
+   "name": "A Thousand Silken Threads",
+   "text": "When the equipper deals Electric DMG with an EX Special Attack, their Anomaly Proficiency increases by 30 for 30s, stacking up to 3 times. The duration of each stack is calculated separately. This effect can trigger once per skill use. At 3 stacks, DMG dealt by the equipper increases by 30%, and Disorder DMG increases by 15%."
   },
   "source": "nanoka.cc"
  },
  {
   "id": "14166",
-  "name": "Robin's Exclusive W-Engine",
+  "name": "Iridescent Starsong",
   "rarity": "top",
   "icon": "https://static.nanoka.cc/assets/zzz/Weapon_S_1661.webp",
   "madeFor": "1661",
   "role": "defense",
   "effect": {
-   "name": "Robin Test Engine",
-   "text": "When the equipper applies a shield, the whole squad's Laceration DMG is increased by 16% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, the whole squad's DMG is increased by 10% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad."
+   "name": "Grand Nocturne",
+   "text": "Shield granted by the equipper is increased by 15%. When the equipper grants Shield, the whole squad's Laceration DMG increases by 15% for 20s. Repeated triggers extend the duration, up to a maximum of 30s. Only one instance of this effect can exist in the same squad. When the equipper launches an Aftershock, all squad members' DMG increases by 8.5% for 20s, stacking up to 2 times. Repeated triggers refresh the duration. Only one instance of this effect can exist in the same squad."
+  },
+  "source": "nanoka.cc"
+ },
+ {
+  "id": "14167",
+  "name": "Lost Pearl of the Ocean's Heart",
+  "rarity": "top",
+  "madeFor": "1671",
+  "role": "support",
+  "effect": {
+   "name": "Dreamlit Glow",
+   "text": "When the equipper uses an EX Special Attack to deal Wind DMG, they gain 1 stack of an effect: each stack increases DMG dealt by all squad members by 12%, and the equipper's DMG dealt is further increased by 8%, lasting 25s and stacking up to 2 times. Repeated triggers reset the duration. At 2 stacks, all squad members' ATK is increased by 10%, and Wind DMG dealt by the equipper ignores 15% of the target's Wind RES. Only one instance of this effect can exist in the same squad."
   },
   "source": "nanoka.cc"
  }

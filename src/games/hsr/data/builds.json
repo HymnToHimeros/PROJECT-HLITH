@@ -14331,5 +14331,295 @@
     ]
    }
   }
+ },
+ {
+  "characterId": "1514",
+  "source": "the game's own recommendation in beta build 4.7.54 (nanoka.cc), beta, may change",
+  "beta": true,
+  "version": "4.7.54",
+  "sets": [
+   {
+    "pieces": 4,
+    "options": [
+     "The Edacious Heretic",
+     "Musketeer of Wild Wheat"
+    ]
+   },
+   {
+    "pieces": 2,
+    "options": [
+     "Rutilant Arena",
+     "Space Sealing Station",
+     "City of Converging Stars"
+    ]
+   }
+  ],
+  "mainStats": {
+   "Body": [
+    "CRIT Rate",
+    "CRIT DMG"
+   ],
+   "Feet": [
+    "SPD",
+    "ATK %"
+   ],
+   "Planar Sphere": [
+    "Ice DMG Boost",
+    "ATK %"
+   ],
+   "Link Rope": [
+    "Energy Regeneration Rate",
+    "ATK %"
+   ]
+  },
+  "subStats": [
+   "CRIT Rate",
+   "CRIT DMG",
+   "ATK %",
+   "SPD"
+  ],
+  "weapons": [
+   "No Shifts on Rainy Days",
+   "On the Fall of an Aeon",
+   "Brighter Than the Sun"
+  ],
+  "skillsFirst": [],
+  "items": {
+   "The Edacious Heretic": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71061.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases CRIT DMG by 16%."
+     },
+     {
+      "label": "4-piece",
+      "text": "Increases DMG dealt by the wearer's Basic ATK by 36%. When the wearer uses Basic ATK, increases the wearer's ATK by 20%, lasting for 2 turn(s)."
+     }
+    ]
+   },
+   "Musketeer of Wild Wheat": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71001.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases ATK by 12%."
+     },
+     {
+      "label": "4-piece",
+      "text": "The wearer's SPD increases by 6% and DMG dealt by Basic ATK increases by 10%."
+     }
+    ]
+   },
+   "Rutilant Arena": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71022.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, DMG dealt by Basic ATK and Skill increases by 20%."
+     }
+    ]
+   },
+   "Space Sealing Station": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71012.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases the wearer's ATK by 12%. When the wearer's SPD reaches 120 or higher, the wearer's ATK increases by an extra 12%."
+     }
+    ]
+   },
+   "City of Converging Stars": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71055.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack."
+     }
+    ]
+   },
+   "No Shifts on Rainy Days": {
+    "icon": "https://static.nanoka.cc/assets/hsr/lightconemediumicon/23066.webp",
+    "rarity": 5,
+    "effects": [
+     {
+      "label": "Slack Off (Superimposition 1)",
+      "text": "Increases the wearer's CRIT DMG by 24% and Energy Regeneration Rate by 12%. When the wearer uses a Basic ATK, they gain \"Snack,\" lasting for 2 turns. While \"Snack\" is active, the wearer's ATK increases by 20%. At the start of battle or when the wearer uses their Ultimate, they gain \"Iced Drink,\" lasting for 3 turns. While \"Iced Drink\" is active, Basic ATK and Ultimate DMG dealt by the wearer ignores 12% of the target's DEF. When the wearer has both \"Snack\" and \"Iced Drink\" simultaneously, they additionally gain \"Good Mood,\" and Basic ATK and Ultimate DMG dealt additionally ignores 12% of the target's DEF."
+     }
+    ]
+   },
+   "On the Fall of an Aeon": {
+    "icon": "https://static.nanoka.cc/assets/hsr/lightconemediumicon/24000.webp",
+    "rarity": 5,
+    "effects": [
+     {
+      "label": "Moth to Flames (Superimposition 1)",
+      "text": "When the wearer attacks, increases their ATK by 8% in this battle. This effect can stack up to 4 time(s). After the wearer breaks an enemy's Weakness, increases DMG dealt by 12%, lasting for 2 turn(s)."
+     }
+    ]
+   },
+   "Brighter Than the Sun": {
+    "icon": "https://static.nanoka.cc/assets/hsr/lightconemediumicon/23015.webp",
+    "rarity": 5,
+    "effects": [
+     {
+      "label": "Defiant Till Death (Superimposition 1)",
+      "text": "Increases the wearer's CRIT Rate by 18%. When the wearer uses their Basic ATK, they will gain 1 stack of Dragon's Call, lasting for 2 turns. Each stack of Dragon's Call increases the wearer's ATK by 18% and Energy Regeneration Rate by 6.0%. Dragon's Call can be stacked up to 2 times."
+     }
+    ]
+   }
+  }
+ },
+ {
+  "characterId": "1515",
+  "source": "the game's own recommendation in beta build 4.7.54 (nanoka.cc), beta, may change",
+  "beta": true,
+  "version": "4.7.54",
+  "sets": [
+   {
+    "pieces": 4,
+    "options": [
+     "The Edacious Heretic",
+     "Genius of Brilliant Stars",
+     "Eagle of Twilight Line"
+    ]
+   },
+   {
+    "pieces": 2,
+    "options": [
+     "Lushaka, the Sunken Seas",
+     "Sprightly Vonwacq",
+     "Space Sealing Station"
+    ]
+   }
+  ],
+  "mainStats": {
+   "Body": [
+    "ATK %",
+    "CRIT Rate"
+   ],
+   "Feet": [
+    "SPD",
+    "ATK %"
+   ],
+   "Planar Sphere": [
+    "ATK %",
+    "Quantum DMG Boost"
+   ],
+   "Link Rope": [
+    "Energy Regeneration Rate",
+    "ATK %"
+   ]
+  },
+  "subStats": [
+   "CRIT Rate",
+   "CRIT DMG",
+   "ATK %",
+   "SPD"
+  ],
+  "weapons": [
+   "Shine Bright Like Her",
+   "Dance! Dance! Dance!",
+   "If Time Were a Flower"
+  ],
+  "skillsFirst": [],
+  "items": {
+   "The Edacious Heretic": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71061.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases CRIT DMG by 16%."
+     },
+     {
+      "label": "4-piece",
+      "text": "Increases DMG dealt by the wearer's Basic ATK by 36%. When the wearer uses Basic ATK, increases the wearer's ATK by 20%, lasting for 2 turn(s)."
+     }
+    ]
+   },
+   "Genius of Brilliant Stars": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71007.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases Quantum DMG by 10%."
+     },
+     {
+      "label": "4-piece",
+      "text": "When the wearer deals DMG to the target enemy, ignores 10% DEF. If the target enemy has Quantum Weakness, the wearer additionally ignores 10% DEF."
+     }
+    ]
+   },
+   "Eagle of Twilight Line": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71009.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases Wind DMG by 10%."
+     },
+     {
+      "label": "4-piece",
+      "text": "After the wearer uses their Ultimate, their action is Advanced Forward by 25%."
+     }
+    ]
+   },
+   "Lushaka, the Sunken Seas": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71036.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increases the ATK of the first character in the team lineup by 12%."
+     }
+    ]
+   },
+   "Sprightly Vonwacq": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71019.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle."
+     }
+    ]
+   },
+   "Space Sealing Station": {
+    "icon": "https://static.nanoka.cc/assets/hsr/itemfigures/71012.webp",
+    "effects": [
+     {
+      "label": "2-piece",
+      "text": "Increases the wearer's ATK by 12%. When the wearer's SPD reaches 120 or higher, the wearer's ATK increases by an extra 12%."
+     }
+    ]
+   },
+   "Shine Bright Like Her": {
+    "icon": "https://static.nanoka.cc/assets/hsr/lightconemediumicon/23067.webp",
+    "rarity": 5,
+    "effects": [
+     {
+      "label": "Chant (Superimposition 1)",
+      "text": "Increases the wearer's ATK by 36%. After the wearer uses their Ultimate, advances all allies' actions by 24%, and the wearer gains \"Our Melody,\" which increases all allies' CRIT DMG by 40%, lasting for 4 turn(s)."
+     }
+    ]
+   },
+   "Dance! Dance! Dance!": {
+    "icon": "https://static.nanoka.cc/assets/hsr/lightconemediumicon/21018.webp",
+    "rarity": 4,
+    "effects": [
+     {
+      "label": "Cannot Stop It! (Superimposition 1)",
+      "text": "When the wearer uses their Ultimate, all allies' actions are Advanced Forward by 16%."
+     }
+    ]
+   },
+   "If Time Were a Flower": {
+    "icon": "https://static.nanoka.cc/assets/hsr/lightconemediumicon/23038.webp",
+    "rarity": 5,
+    "effects": [
+     {
+      "label": "Aspiration (Superimposition 1)",
+      "text": "Increases the wearer's CRIT DMG by 36%. After the wearer launches Follow-Up ATK, additionally regenerates 12 Energy and gains \"Presage,\" lasting for 2 turn(s). While the wearer has \"Presage,\" all ally targets' CRIT DMG increases by 48%. When entering battle, the wearer regenerates 21 Energy and gains \"Presage,\" lasting for 2 turn(s)."
+     }
+    ]
+   }
+  }
  }
 ]

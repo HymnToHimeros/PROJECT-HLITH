@@ -42,9 +42,13 @@ describe('ZZZ kit text', () => {
       .filter((c) => c.leak || (c.releasedAt && Date.parse(c.releasedAt) > Date.now()))
       .map((c) => c.id)
       .sort();
-    expect(kits.map((k) => k.characterId).sort()).toEqual([...groupA, ...groupB, ...groupC, ...groupD, ...groupE, ...groupF, ...groupG, ...groupH, ...groupI, ...leaks].sort());
-    // The leaks are read from the beta files and say so; Severian (out 11 Nov) is already in the 3.3 release files.
-    expect((kits as { characterId: string; beta?: boolean }[]).filter((k) => k.beta).map((k) => k.characterId).sort()).toEqual(leaks);
+    // Every agent has kit text, grouped or not (on release day a new agent is out before it is in a sheet group).
+    const ids = new Set(kits.map((k) => k.characterId));
+    for (const id of [...groupA, ...groupB, ...groupC, ...groupD, ...groupE, ...groupF, ...groupG, ...groupH, ...groupI, ...leaks]) expect(ids.has(id), id).toBe(true);
+    for (const c of characters as { id: string }[]) expect(ids.has(c.id), c.id).toBe(true);
+    // Beta text only for an agent not out yet. An agent already in the live files but not out (Kafka in 3.4, out 1 Jan)
+    // is read from the live files, so it is not beta even though it is not out.
+    for (const k of (kits as { characterId: string; beta?: boolean }[]).filter((x) => x.beta)) expect(leaks, k.characterId).toContain(k.characterId);
   });
 
   it('released agents are read from the live version, not beta text', () => {
