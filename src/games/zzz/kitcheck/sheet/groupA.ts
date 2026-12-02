@@ -55,7 +55,7 @@ export const starlightBilly: CharacterSheet = {
     {
       id: 'm1-ignore-res',
       piece: 'mindscape-1',
-      quote: "Hitting an enemy with an EX Special Attack causes Starlight - Billy's DMG to ignore 18% Physical RES for 45s.",
+      quote: "Hitting an enemy with an EX Special Attack causes Starlight - Billy's DMG to ignore 18% Physical DMG RES for 45s.",
       tag: 'Ignores 18% Physical RES',
       gives: [{ stat: 'res-ignore', amount: '18% Physical RES' }],
       to: 'self',
@@ -214,7 +214,7 @@ export const dialyn: CharacterSheet = {
     {
       id: 'm1-ignore-res',
       piece: 'mindscape-1',
-      quote: "While the Overwhelmingly Positive effect is active, characters ignore 15% of enemy All-Attribute RES.",
+      quote: "While the Overwhelmingly Positive effect is active, characters ignore 15% of enemy All-Attribute DMG RES.",
       tag: 'Squad: ignore 15% RES',
       on: { another: { specialties: ['attack', 'rupture'] } },
       gives: [{ stat: 'res-ignore', amount: '15% All-Attribute RES' }],
@@ -393,7 +393,7 @@ export const lucia: CharacterSheet = {
     {
       id: 'm1-ignore-res',
       piece: 'mindscape-1',
-      quote: "When Dreamer's Nursery Rhyme deals additional DMG, ignore 18% of enemy All-Attribute RES and have 5% increased Decibel Generation Rate.",
+      quote: "When Dreamer's Nursery Rhyme deals additional DMG, ignore 18% of enemy All-Attribute DMG RES and have 5% increased Decibel Generation Rate.",
       tag: 'Ignore 18% RES (unclear when)',
       gives: [{ stat: 'res-ignore', amount: '18% All-Attribute RES' }],
       to: 'squad',
