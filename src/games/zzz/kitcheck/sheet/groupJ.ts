@@ -10,7 +10,8 @@
  * - Robin's Guardian Aria raises the squad's DEF. The check has no DEF stat, so it is not counted, though an Armorer's
  *   Sharp DMG is based on DEF.
  * - Sunbringer's Quick Assist when a teammate triggers Maim is not counted: the check has no Maim event.
- * - Each of Robin's skills that triggers the next character's Quick Assist is its own chain (decision 42).
+ * - Robin's Quick Assists are two chains: her Core Passive states one rule for four skills (one chain, decision 50),
+ *   and her manual Special Attack is a second.
  */
 import type { CharacterSheet } from '../types';
 
@@ -185,7 +186,7 @@ export const robin: CharacterSheet = {
       quote: "The total Shield cannot exceed 12% of Robin's Max initial HP.",
       tag: 'Squad: Harmonic Shield',
       gives: [{ stat: 'heal', amount: "Shield up to 12% of Robin's Max initial HP" }],
-      scales: { stat: 'max-hp', quote: 'based on her Max initial HP, lasting 15s.' },
+      scales: { stat: 'hp', quote: 'based on her Max initial HP, lasting 15s.' },
       to: 'squad',
       setup: 'Robin uses her Special Attacks, Aftershocks or Entry Skill (each says how much Shield).',
     },
@@ -209,44 +210,15 @@ export const robin: CharacterSheet = {
       setup: 'Use All Voices Sing With Me by hand.',
     },
     {
-      id: 'chain-quick-assist',
-      piece: 'skill-chain-attack-booming-beat',
-      quote: "After using this skill, the next character's Quick Assist is triggered.",
-      tag: 'Quick Assist for the character after her (Chain Attack)',
+      id: 'core-quick-assist',
+      piece: 'core-passive',
+      quote: 'After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist Follow-Up: Shining Aid, a Quick Assist is triggered.',
+      // One stated rule listing four skills is one chain (decision 66); each of those skills' own text repeats it.
+      tag: 'Quick Assist for the character after her (Entry Skill, Ultimate, Chain Attack, Shining Aid)',
       gives: [],
       to: 'next',
       causes: { event: 'quick-assist', whose: 'next' },
-      setup: 'Use her Chain Attack.',
-    },
-    {
-      id: 'ultimate-quick-assist',
-      piece: 'skill-ultimate-stellar-concerto',
-      quote: "After using this skill, the next character's Quick Assist is triggered.",
-      tag: 'Quick Assist for the character after her (Ultimate)',
-      gives: [],
-      to: 'next',
-      causes: { event: 'quick-assist', whose: 'next' },
-      setup: 'Use her Ultimate.',
-    },
-    {
-      id: 'entry-quick-assist',
-      piece: 'skill-entry-skill-moment-of-starglow',
-      quote: "After using this skill, the next character's Quick Assist is triggered.",
-      tag: 'Quick Assist for the character after her (Entry Skill)',
-      gives: [],
-      to: 'next',
-      causes: { event: 'quick-assist', whose: 'next' },
-      setup: 'Use Moment of Starglow (120 Starglow).',
-    },
-    {
-      id: 'follow-up-quick-assist',
-      piece: 'skill-assist-follow-up-shining-aid',
-      quote: "Triggers the next character's Quick Assist upon activation.",
-      tag: 'Quick Assist for the character after her (Assist Follow-Up)',
-      gives: [],
-      to: 'next',
-      causes: { event: 'quick-assist', whose: 'next' },
-      setup: 'Her Assist Follow-Up after a Defensive Assist.',
+      setup: 'Use any of those four skills.',
     },
     {
       id: 'ultimate-sharpness',
@@ -345,6 +317,9 @@ export const robin: CharacterSheet = {
     'skill-dodge-counter-twinkling-rhythm': dmg('Ether'),
     'skill-special-attack-songs-in-harmony': 'Deals Ether DMG and gives Harmonic Shield (counted in her Core Passive); it is an Aftershock.',
     'skill-ex-special-attack-seismic-chorus': 'Deals Ether DMG and gives Harmonic Shield (counted in her Core Passive); it is an Aftershock.',
+    'skill-chain-attack-booming-beat': "Deals Ether DMG; its Quick Assist is counted with her Core Passive's rule.",
+    'skill-entry-skill-moment-of-starglow': "Deals Ether DMG and gives Harmonic Shield (counted in her Core Passive); its Quick Assist is counted with her Core Passive's rule.",
+    'skill-assist-follow-up-shining-aid': "Deals Ether DMG; its Quick Assist is counted with her Core Passive's rule.",
     'skill-quick-assist-last-minute-entrance': dmg('Ether'),
     'skill-defensive-assist-soundwave-reverb': PARRY,
     'skill-counter-assist-neverending-harmony': COUNTER('Ether'),

@@ -251,3 +251,8 @@ team size and order, and the owner's ZZZ method's own counting.
 65. **A leak's sheet that no longer matches its beta kit is not used (mirrors HSR decision 41, T43).** Same rule and
     code path. ZZZ has no leak with a sheet today.
 
+66. **Skills listed together in one stated rule are one chain** (refines decision 42). Robin's Core Passive says
+    "After using Entry Skill: Moment of Starglow, Ultimate: Stellar Concerto, Chain Attack: Booming Beat, or Assist
+    Follow-Up: Shining Aid, a Quick Assist is triggered": one rule, one chain, though each skill's own text repeats it.
+    Her manual Special Attack's Quick Assist is stated on its own, so it is a second chain. Seth's two skills, each
+    with its own rule, stay two chains.
