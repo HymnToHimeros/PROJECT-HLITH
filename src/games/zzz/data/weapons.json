@@ -459,6 +459,7 @@
   "id": "13024",
   "name": "Perfect Audience",
   "rarity": "mid",
+  "beta": true,
   "role": "support",
   "effect": {
    "name": "Ribbons & Revelry",
@@ -1338,6 +1339,7 @@
   "name": "Lost Pearl of the Ocean's Heart",
   "rarity": "top",
   "madeFor": "1671",
+  "beta": true,
   "role": "support",
   "effect": {
    "name": "Dreamlit Glow",

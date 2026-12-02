@@ -13,3 +13,4 @@
 - The 3.4 live text changed many released agents' and W-Engines' kit text,
   so the ZZZ sheets need LOGIC-CORE's re-read (44 sheet tests, 2 weapon
   tests, 1 builds test); that goes on this branch.
+- The 3.5 beta W-Engines (Perfect Audience, Lost Pearl of the Ocean's Heart) have no picture on nanoka yet: weapons.json now marks W-Engines that are only in the beta files with beta: true, and the builds test lets those lack a picture (live ones still need one).

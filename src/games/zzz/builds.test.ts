@@ -38,7 +38,8 @@ describe("ZZZ recommended builds (the game's own recommendation)", () => {
     const { default: weapons } = await import('./data/weapons.json');
     const { default: banners } = await import('./data/banners.json');
     const ids = new Set(weapons.map((w) => w.id));
-    for (const w of weapons) expect(w.icon, w.name).toMatch(/^https:\/\/static\.nanoka\.cc\/assets\/zzz\/.+\.webp$/);
+    // A W-Engine only in the beta files (3.5's) may have no picture yet; a live one always has one.
+    for (const w of weapons as { name: string; icon?: string; beta?: boolean }[]) if (!w.beta || w.icon) expect(w.icon, w.name).toMatch(/^https:\/\/static\.nanoka\.cc\/assets\/zzz\/.+\.webp$/);
     for (const b of banners.filter((x) => x.type === 'w-engine')) for (const f of b.featured) expect(ids.has(f), `${b.title}: ${f}`).toBe(true);
     const chars = new Set(characters.map((c) => c.id));
     for (const w of weapons) if ('madeFor' in w && w.madeFor) expect(chars.has(w.madeFor), w.name).toBe(true);
