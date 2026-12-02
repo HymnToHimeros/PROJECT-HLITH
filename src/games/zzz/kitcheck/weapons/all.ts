@@ -175,7 +175,7 @@ export const WEAPONS_ALL: WeaponSheet[] = [
       {
         id: 'w-eclipse',
         piece: 'effect',
-        quote: 'When the equipper is Pyrois, using an Ultimate grants the Eclipse effect. When the Eclipse effect is active, DMG dealt by the equipper ignores 16% of Ether RES, lasting 45s.',
+        quote: 'When the equipper is Pyrois, using an Ultimate grants the Eclipse effect. When the Eclipse effect is active, DMG dealt by the equipper ignore 16% of Ether DMG RES, lasting 45s.',
         tag: 'Wearer: ignores 16% Ether RES (only Pyrois)',
         gives: [{ stat: 'res-ignore', amount: '16% Ether RES' }],
         to: 'self',
@@ -737,4 +737,20 @@ export const WEAPONS_ALL: WeaponSheet[] = [
     ],
   },
   own('13017', 'Catty Luck', "Raises the wearer's own DEF, which the check has no stat for; nothing for the team."),
+  {
+    weaponId: '13024',
+    name: 'Perfect Audience',
+    entries: [
+      // A Support W-Engine: the wearer's own +15% DMG is left out (see the top of this file).
+      {
+        id: 'w-squad-atk',
+        piece: 'effect',
+        quote: "When using an EX Special Attack, the whole squad's ATK increases by 6% for 25s.",
+        tag: 'Squad: +6% ATK after an EX Special Attack',
+        gives: [{ stat: 'atk', amount: '+6%' }],
+        to: 'squad',
+        setup: 'The wearer uses an EX Special Attack; lasts 25s.',
+      },
+    ],
+  },
 ];

@@ -154,7 +154,7 @@ export const ellen: CharacterSheet = {
     {
       id: 'p-awakening-res',
       piece: 'potential-awakening',
-      quote: "At 10 stacks, the attack ignores 10% of the target's Ice RES.",
+      quote: "At 10 stacks, the attack ignores 10% of the target's Ice DMG RES.",
       tag: 'Ignores 10% Ice RES at 10 Rising Storm stacks',
       on: { another: { specialties: ['stun'], sameAttribute: true, sameFaction: true } },
       gives: [{ stat: 'res-ignore', amount: '10% Ice RES' }],
@@ -300,7 +300,7 @@ export const soukaku: CharacterSheet = {
     {
       id: 'm4-ice-res',
       piece: 'mindscape-4',
-      quote: "If an enemy is hit by Fly the Flag, the target's Ice RES is reduced by 10% for 8s.",
+      quote: "If an enemy is hit by Fly the Flag, the target's Ice DMG RES is reduced by 10% for 8s.",
       tag: 'Enemy: −10% Ice RES',
       gives: [{ stat: 'res-ignore', amount: '10% Ice RES' }],
       to: 'enemy',
@@ -407,7 +407,7 @@ export const zhuYuan: CharacterSheet = {
     {
       id: 'm4-res',
       piece: 'mindscape-4',
-      quote: "When Zhu Yuan hits an enemy with Enhanced Shotshells, her Basic Attack: Please Do Not Resist and Dash Attack: Overwhelming Firepower ignore 25% of the target's Ether RES.",
+      quote: "When Zhu Yuan hits an enemy with Enhanced Shotshells, her Basic Attack: Please Do Not Resist and Dash Attack: Overwhelming Firepower ignore 25% of the target's Ether DMG RES.",
       tag: 'Ignores 25% Ether RES with Shotshells',
       gives: [{ stat: 'res-ignore', amount: '25% Ether RES' }],
       to: 'self',
@@ -822,7 +822,7 @@ export const evelyn: CharacterSheet = {
       id: 'weapon-fire-res',
       piece: 'signature-weapon',
       quote:
-        "When the equipper enters combat, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 12.5% of the target's Fire RES, stacking up to 2 times and lasting 30s.",
+        "When the equipper enters combat, or activates a Chain Attack or Ultimate, they gain 1 stack of Heartstring. Each stack of Heartstring allows the equipper's Chain Attack and Ultimate to ignore 12.5% of the target's Fire DMG RES, stacking up to 2 times and lasting 30s.",
       tag: 'Chain Attack and Ultimate ignore 12.5% Fire RES per stack, up to 2 (W-Engine)',
       gives: [{ stat: 'res-ignore', amount: '12.5% Fire RES per stack, up to 2' }],
       to: 'self',
@@ -945,6 +945,7 @@ export const seth: CharacterSheet = {
     },
   ],
   nothing: {
+    'skill-counter-assist-thunderclap-suppressor': 'Counters an enemy Control Skill and deals Electric DMG; nothing that depends on the squad.',
     'skill-basic-attack-lightning-strike': dmg('Physical and Electric'),
     'skill-dodge-evasion-maneuver': DODGE,
     'skill-dash-attack-thunder-assault': dmg('Physical'),

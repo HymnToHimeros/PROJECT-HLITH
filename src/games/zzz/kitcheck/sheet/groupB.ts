@@ -46,7 +46,7 @@ export const lycaon: CharacterSheet = {
     {
       id: 'p-ice-res-down',
       piece: 'core-passive-potential',
-      quote: "the target's Ice RES is reduced by 25%",
+      quote: "the target's Ice DMG RES is reduced by 25%",
       tag: 'Enemy: −25% Ice RES',
       gives: [{ stat: 'res-ignore', amount: '25% Ice RES' }],
       to: 'enemy',
@@ -157,7 +157,7 @@ export const lighter: CharacterSheet = {
     {
       id: 'ice-fire-res',
       piece: 'core-passive',
-      quote: "In the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice RES and Fire RES are reduced by 15%, lasting 30s.",
+      quote: "In the Morale Burst state, when startup light punches or jab combos hit enemies, the target's Ice DMG RES and Fire DMG RES are reduced by 15%, lasting 30s.",
       tag: 'Enemy: −15% Ice and Fire RES',
       gives: [{ stat: 'res-ignore', amount: '15% Ice and Fire RES' }],
       to: 'enemy',
@@ -188,7 +188,7 @@ export const lighter: CharacterSheet = {
     {
       id: 'm1-collapse',
       piece: 'mindscape-1',
-      quote: 'the Collapse effect increases Stun duration by 5s, while further reducing Ice RES and Fire RES by 10%',
+      quote: 'the Collapse effect increases Stun duration by 5s, while further reducing Ice DMG RES and Fire DMG RES by 10%',
       tag: 'Enemy: −10% more Ice and Fire RES',
       gives: [{ stat: 'res-ignore', amount: '10% Ice and Fire RES' }],
       to: 'enemy',
@@ -374,7 +374,7 @@ export const roxy: CharacterSheet = {
     {
       id: 'm1-res',
       piece: 'mindscape-1',
-      quote: "When EX Special Attack: Kindly Rest in Peace hits, it reduces the enemy's All-Attribute RES by 15% for 50s.",
+      quote: "When EX Special Attack: Kindly Rest in Peace hits, it reduces the enemy's All-Attribute DMG RES by 15% for 50s.",
       tag: 'Enemy: −15% All-Attribute RES',
       gives: [{ stat: 'res-ignore', amount: '15% All-Attribute RES' }],
       to: 'enemy',
@@ -401,7 +401,7 @@ export const roxy: CharacterSheet = {
     {
       id: 'm6-wind-res',
       piece: 'mindscape-6',
-      quote: "The DMG dealt by attacks ignores 15% of the target's Wind RES.",
+      quote: "The DMG dealt by attacks ignores 15% of the target's Wind DMG RES.",
       tag: 'Ignores 15% Wind RES (whose attacks is not said)',
       gives: [{ stat: 'res-ignore', amount: '15% Wind RES' }],
       to: 'self',
@@ -519,7 +519,7 @@ export const hugo: CharacterSheet = {
     {
       id: 'm4-ice-res',
       piece: 'mindscape-4',
-      quote: "After a Charged Shot hits an enemy, Hugo's attacks against that target will ignore 12% of that target's Ice RES for 15s",
+      quote: "After a Charged Shot hits an enemy, Hugo's attacks against that target will ignore 12% of that target's Ice DMG RES for 15s",
       tag: 'Ignores 12% Ice RES',
       gives: [{ stat: 'res-ignore', amount: '12% Ice RES' }],
       to: 'self',
@@ -810,7 +810,7 @@ export const yeShunguang: CharacterSheet = {
     {
       id: 'sig-res-ignore',
       piece: 'signature-weapon',
-      quote: "The equipper's DMG ignores 20% of the target's Physical RES.",
+      quote: "The equipper's DMG ignores 20% of the target's Physical DMG RES.",
       tag: 'Ignores 20% Physical RES',
       gives: [{ stat: 'res-ignore', amount: '20% Physical RES' }],
       to: 'self',
@@ -933,7 +933,7 @@ export const zhao: CharacterSheet = {
     {
       id: 'm1-res',
       piece: 'mindscape-1',
-      quote: "When Zhao switches out of being the active character, all squad members' DMG ignores 15% of the target's All-Attribute RES for 50s.",
+      quote: "When Zhao switches out of being the active character, all squad members' DMG ignores 15% of the target's All-Attribute DMG RES for 50s.",
       tag: 'Squad: ignore 15% RES',
       gives: [{ stat: 'res-ignore', amount: '15% All-Attribute RES' }],
       to: 'squad',
