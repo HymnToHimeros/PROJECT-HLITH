@@ -48,7 +48,7 @@ export const banyue: CharacterSheet = {
     {
       id: 'm1-tremor',
       piece: 'mindscape-1',
-      quote: "In this state, enemies' Fire RES is reduced by 10%, lasting 30s.",
+      quote: "In this state, enemies' Fire DMG RES is reduced by 10%, lasting 30s.",
       tag: 'Enemy: −10% Fire RES',
       gives: [{ stat: 'res-ignore', amount: '10% Fire RES' }],
       to: 'enemy',
@@ -260,7 +260,7 @@ export const norma: CharacterSheet = {
     {
       id: 'm1-res',
       piece: 'mindscape-1',
-      quote: "When an Armor-Piercing Warhead or High-Explosive Warhead from any skill hits an enemy, the target's All-Attribute RES is reduced by 15% for 15s.",
+      quote: "When an Armor-Piercing Warhead or High-Explosive Warhead from any skill hits an enemy, the target's All-Attribute DMG RES is reduced by 15% for 15s.",
       tag: 'Enemy: −15% All-Attribute RES',
       gives: [{ stat: 'res-ignore', amount: '15% All-Attribute RES' }],
       to: 'enemy',
@@ -476,7 +476,7 @@ export const cissia: CharacterSheet = {
     {
       id: 'm1-res',
       piece: 'mindscape-1',
-      quote: "all squad members ignore 5% of the target's Electric RES",
+      quote: "all squad members ignore 5% of the target's Electric DMG RES",
       tag: 'Squad: ignore 5% Electric RES',
       gives: [{ stat: 'res-ignore', amount: '5% Electric RES' }],
       to: 'squad',
@@ -486,7 +486,7 @@ export const cissia: CharacterSheet = {
     {
       id: 'm1-corrode-bone-res',
       piece: 'mindscape-1',
-      quote: "Corrode Bone DMG ignores 10% of the target's Electric RES.",
+      quote: "Corrode Bone DMG ignores 10% of the target's Electric DMG RES.",
       tag: 'Corrode Bone ignores 10% Electric RES',
       gives: [{ stat: 'res-ignore', amount: '10% Electric RES' }],
       to: 'self',
@@ -668,7 +668,7 @@ export const harumasa: CharacterSheet = {
     {
       id: 'm6-res',
       piece: 'mindscape-6',
-      quote: "After Ha-Oto no Ya hits Stunned enemies or enemies under Attribute Anomalies, Harumasa will ignore 15% of the target's Electric RES for 12s.",
+      quote: "After Ha-Oto no Ya hits Stunned enemies or enemies under Attribute Anomalies, Harumasa will ignore 15% of the target's Electric DMG RES for 12s.",
       tag: 'Ignores 15% Electric RES',
       gives: [{ stat: 'res-ignore', amount: '15% Electric RES' }],
       to: 'self',
@@ -695,7 +695,7 @@ export const harumasa: CharacterSheet = {
     {
       id: 'p-awakening-res',
       piece: 'potential-awakening',
-      quote: "Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore 15% of the target's Electric RES for 12s.",
+      quote: "Dash Attack: Hiten no Tsuru - Slash and Chasing Thunder ignore 15% of the target's Electric DMG RES for 12s.",
       tag: 'Slash and Chasing Thunder ignore 15% Electric RES',
       gives: [{ stat: 'res-ignore', amount: '15% Electric RES' }],
       to: 'self',
@@ -949,7 +949,7 @@ export const seed: CharacterSheet = {
     {
       id: 'surprise-strike',
       piece: 'additional-ability',
-      quote: "Seed's Basic Attack: Falling Petals - Slaughter, Basic Attack: Falling Petals - Downfall, and Ultimate: Clockwork Garden - Bloom! deal 30% increased DMG and ignore 25% of enemy Electric RES.",
+      quote: "Seed's Basic Attack: Falling Petals - Slaughter, Basic Attack: Falling Petals - Downfall, and Ultimate: Clockwork Garden - Bloom! deal 30% increased DMG and ignore 25% of enemy Electric DMG RES.",
       tag: '+30% DMG, ignores 25% Electric RES on three skills',
       on: { another: { specialties: ['attack'] } },
       gives: [

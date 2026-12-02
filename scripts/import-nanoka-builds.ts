@@ -276,6 +276,8 @@ interface WeaponOut {
   rarity: 'top' | 'mid' | 'low';
   icon?: string;
   madeFor?: string;
+  /** In the newest (beta) files but not the live game's: may have no picture yet. */
+  beta?: boolean;
   /** The path (HSR) or specialty (ZZZ) whose wearers get its effect, as `role` in characters.json. */
   role?: string;
   /** The weapon's effect at its first refinement, in the game's words (the kit check reads it). */
@@ -290,8 +292,10 @@ const RARITY: Record<number, WeaponOut['rarity']> = { 5: 'top', 4: 'mid', 3: 'lo
 
 /** ZZZ: every W-Engine in the newest files; an S-rank named after an agent ("Weapon_S_<id>") is made for them. */
 async function zzzWeapons(): Promise<WeaponOut[]> {
-  const v = (await getJson<{ zzz: { latest: string } }>(`${BASE}/manifest.json`)).zzz.latest;
+  const m = (await getJson<{ zzz: { latest: string; live: string } }>(`${BASE}/manifest.json`)).zzz;
+  const v = m.latest;
   const list = await getJson<Record<string, { icon: string; rank: number; type: number; en: string }>>(`${BASE}/zzz/${v}/weapon.json`);
+  const live = new Set(Object.keys(await getJson<Record<string, unknown>>(`${BASE}/zzz/${m.live}/weapon.json`)));
   const agents = new Set(Object.keys(await getJson<Record<string, unknown>>(`${BASE}/zzz/${v}/character.json`)));
   const out: WeaponOut[] = [];
   for (const [id, w] of Object.entries(list)) {
@@ -308,7 +312,7 @@ async function zzzWeapons(): Promise<WeaponOut[]> {
     if (t) effect = { name: plain(t.name), text: plain(t.desc) };
     const role = ZZZ_SPECIALTY[w.type];
     if (!role) throw new Error(`zzz weapon ${id}: unknown type ${w.type}`);
-    out.push({ id, name: plain(w.en), rarity, ...(icon ? { icon } : {}), ...(madeFor ? { madeFor } : {}), role, ...(effect ? { effect } : {}), source: 'nanoka.cc' });
+    out.push({ id, name: plain(w.en), rarity, ...(icon ? { icon } : {}), ...(madeFor ? { madeFor } : {}), ...(live.has(id) ? {} : { beta: true }), role, ...(effect ? { effect } : {}), source: 'nanoka.cc' });
   }
   return out;
 }

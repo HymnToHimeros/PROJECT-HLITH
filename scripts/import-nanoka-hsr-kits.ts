@@ -99,10 +99,20 @@ const num = (x: number) => String(Number(x.toPrecision(10)));
 const name = (s: string) => shownName(stripTags(s).trim());
 
 /** Game text with its markup turned into plain words and #n[i] numbers filled in. Exported for the tests. */
-export function plainText(raw: string, params: number[], who: string): string {
+/** Set while reading a character not out yet: beta files can name a number they don't hold (Ellen's Eidolon 2, 4.8 beta). */
+let betaText = false;
+
+/** What a beta text shows for a number its files don't hold: never a guess. */
+export const MISSING_NUMBER = '[number not in the game files yet]';
+
+export function plainText(raw: string, params: number[], who: string, beta = betaText): string {
   let t = stripTags(raw.replace(/\\n/g, '\n'), ['color', 'unbreak', 'u', 'i', 'b', 'icon'])
     .replace(/#(\d+)\[(i|f(\d))\](%?)/g, (_m, n: string, kind: string, digits: string | undefined, pct: string) => {
       const v = params[Number(n) - 1];
+      if (v === undefined && beta) {
+        console.warn(`  ${who}: beta text names number #${n}, which its files don't hold; shown as "${MISSING_NUMBER}"`);
+        return MISSING_NUMBER;
+      }
       if (v === undefined) throw new Error(`${who}: no number #${n} in "${raw.slice(0, 80)}…"`);
       const shown = pct ? v * 100 : v;
       return `${kind === 'i' ? num(Math.round(shown * 1e6) / 1e6) : shown.toFixed(Number(digits))}${pct}`;
@@ -226,6 +236,7 @@ for (const { d } of details)
     for (const r of Object.values(set.ranks)) for (const ref of r.description_refs ?? []) for (const e of ref.entries) raisedByEidolon.add(e.skill_id);
 const kits = [];
 for (const { id, version, released, d } of details) {
+  betaText = !released;
   const kit = kitOf(id, d, version);
   kits.push(released ? kit : { ...kit, beta: true });
 }

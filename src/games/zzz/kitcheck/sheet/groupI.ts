@@ -173,7 +173,7 @@ export const nekomata: CharacterSheet = {
     {
       id: 'm1-res',
       piece: 'mindscape-1',
-      quote: "When Nekomata hits an enemy from behind, she ignores 16% of her target's Physical RES.",
+      quote: "When Nekomata hits an enemy from behind, she ignores 16% of her target's Physical DMG RES.",
       tag: 'Ignores 16% Physical RES from behind',
       gives: [{ stat: 'res-ignore', amount: '16% Physical RES' }],
       to: 'self',
@@ -359,7 +359,7 @@ export const soldier11: CharacterSheet = {
     {
       id: 'm6-fire-res',
       piece: 'mindscape-6',
-      quote: "When Fire Suppression is triggered, 1 stack of Charge is consumed, causing the current move to ignore 25% of the target's Fire RES.",
+      quote: "When Fire Suppression is triggered, 1 stack of Charge is consumed, causing the current move to ignore 25% of the target's Fire DMG RES.",
       tag: 'Ignores 25% Fire RES on Fire Suppression hits',
       gives: [{ stat: 'res-ignore', amount: '25% Fire RES' }],
       to: 'self',
@@ -449,7 +449,7 @@ export const corin: CharacterSheet = {
     {
       id: 'm2-physical-res',
       piece: 'mindscape-2',
-      quote: "When Corin's EX Special Attack, Chain Attack or Ultimate hits an enemy, the target's Physical RES is reduced by 0.5%, stacking up to 20 times and lasting 5s.",
+      quote: "When Corin's EX Special Attack, Chain Attack or Ultimate hits an enemy, the target's Physical DMG RES is reduced by 0.5%, stacking up to 20 times and lasting 5s.",
       tag: 'Enemy: Physical RES up to −10%',
       gives: [{ stat: 'res-ignore', amount: '0.5% Physical RES per stack, up to 20' }],
       to: 'enemy',
@@ -720,7 +720,7 @@ export const severian: CharacterSheet = {
     {
       id: 'm1-wind-res',
       piece: 'mindscape-1',
-      quote: "When Severian's attacks hit a target, they ignore 15% of the target's Wind RES.",
+      quote: "When Severian's attacks hit a target, they ignore 15% of the target's Wind DMG RES.",
       tag: 'Ignores 15% Wind RES',
       gives: [{ stat: 'res-ignore', amount: '15% Wind RES' }],
       to: 'self',
@@ -775,7 +775,7 @@ export const severian: CharacterSheet = {
       id: 'weapon-basic',
       piece: 'signature-weapon',
       quote:
-        "When the equipper's Basic Attack hits an enemy, their ATK increases by 10%, and their DMG ignores 15% of the target's Wind RES for 16s.",
+        "When the equipper's Basic Attack hits an enemy, their ATK increases by 10%, and their DMG ignores 15% of the target's Wind DMG RES for 16s.",
       tag: '+10% ATK, ignores 15% Wind RES after a Basic Attack (W-Engine)',
       gives: [
         { stat: 'atk', amount: '+10%' },
@@ -951,7 +951,7 @@ export const phoenix: CharacterSheet = {
     {
       id: 'm6-res',
       piece: 'mindscape-6',
-      quote: "Phoenix ignores 15% of the targets' All-Attribute RES.",
+      quote: "Phoenix ignores 15% of the targets' All-Attribute DMG RES.",
       tag: 'Ignores 15% All-Attribute RES',
       gives: [{ stat: 'res-ignore', amount: '15% All-Attribute RES' }],
       to: 'self',
@@ -960,7 +960,7 @@ export const phoenix: CharacterSheet = {
     {
       id: 'm6-abloom-def',
       piece: 'mindscape-6',
-      quote: 'Abloom effects triggered by Phoenix ignore 40% of enemy DEF.',
+      quote: 'Abloom effects triggered by Phoenix ignores 40% of enemy DEF.',
       tag: 'Her Abloom ignores 40% DEF',
       gives: [{ stat: 'def-shred', amount: '40%' }],
       to: 'self',

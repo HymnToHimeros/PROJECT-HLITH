@@ -186,7 +186,7 @@ export const soldier0Anby: CharacterSheet = {
     {
       id: 'm4-res',
       piece: 'mindscape-4',
-      quote: "When hitting an enemy marked with Silver Star, Soldier 0 - Anby ignores 12% of the target's Electric RES.",
+      quote: "When hitting an enemy marked with Silver Star, Soldier 0 - Anby ignores 12% of the target's Electric DMG RES.",
       tag: 'Ignores 12% Electric RES on Silver Star enemies',
       gives: [{ stat: 'res-ignore', amount: '12% Electric RES' }],
       to: 'self',
@@ -463,7 +463,7 @@ export const orphieMagus: CharacterSheet = {
       id: 'm1-fire-res',
       piece: 'mindscape-1',
       quote:
-        "Orphie & Magus' Special Attack: Corrosive Flash, EX Special Attack: Crimson Vortex, EX Special Attack: Heat Charge, and EX Special Attack: Fiery Eruption ignore 15% of target's Fire RES",
+        "Orphie & Magus' Special Attack: Corrosive Flash, EX Special Attack: Crimson Vortex, EX Special Attack: Heat Charge, and EX Special Attack: Fiery Eruption ignore 15% of target's Fire DMG RES",
       tag: 'Her lasers ignore 15% Fire RES',
       gives: [{ stat: 'res-ignore', amount: '15% Fire RES' }],
       to: 'self',
@@ -696,6 +696,25 @@ export const pyrois: CharacterSheet = {
       to: 'self',
       setup: "A Perfect Block with EX Special Attack: Sun's Halo gives the shield; lasts 10s.",
     },
+    {
+      id: 'm6-stun-duration',
+      piece: 'mindscape-6',
+      quote: 'Upon activating Ultimate: Unbound Swordstorm, the Stun duration of all enemies affected by both Stun and Wind Anomaly is increased by 3s.',
+      tag: 'Enemy: Stun +3s (Stunned and under Wind Anomaly)',
+      gives: [{ stat: 'stun-duration', amount: '+3s' }],
+      to: 'enemy',
+      reacts: 'ultimate',
+      setup: 'Pyrois uses his Ultimate on an enemy both Stunned and under Wind Anomaly; once per Stun, does not stack with similar effects.',
+    },
+    {
+      id: 'm6-radiant-edge',
+      piece: 'mindscape-6',
+      quote: 'consume 1 stack of Radiant Edge to enhance the skill, dealing 510% of ATK as additional DMG.',
+      tag: 'His own extra hits from Radiant Edge',
+      gives: [{ stat: 'own-damage', amount: '510% of ATK per Radiant Edge; 1,000% on Contamination' }],
+      to: 'self',
+      setup: 'Radiant Edge stacks (from any squad member\'s Contamination, or his Ultimate).',
+    },
   ],
   nothing: {
     'skill-basic-attack-emberglow': dmg('Ether'),
@@ -715,7 +734,6 @@ export const pyrois: CharacterSheet = {
     'skill-assist-follow-up-return-to-daylight': 'Deals Ether DMG and can lead into Celestial Light; nothing for the squad.',
     'mindscape-3': LEVELS,
     'mindscape-5': LEVELS,
-    'mindscape-6': 'The game data hides this text ("Mindscape Effect Hidden"); nothing to read yet.',
   },
 };
 
@@ -834,7 +852,7 @@ export const sigrid: CharacterSheet = {
     {
       id: 'weapon-ice-res',
       piece: 'signature-weapon',
-      quote: "At 2 stacks of Battle Edge, the equipper gains Bonechill: Their DMG ignores 20% of the target's Ice RES.",
+      quote: "At 2 stacks of Battle Edge, the equipper gains Bonechill: Their DMG ignores 20% of the target's Ice DMG RES.",
       tag: 'Ignores 20% Ice RES at 2 stacks (W-Engine)',
       gives: [{ stat: 'res-ignore', amount: '20% Ice RES' }],
       to: 'self',
@@ -924,7 +942,7 @@ export const caesar: CharacterSheet = {
     {
       id: 'm1-res',
       piece: 'mindscape-1',
-      quote: 'While Radiant Aegis is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute RES reduction.',
+      quote: 'While Radiant Aegis is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute DMG RES reduction.',
       tag: 'Enemy: −15% All-Attribute RES near the shield bearer',
       gives: [{ stat: 'res-ignore', amount: '15% All-Attribute RES' }],
       to: 'enemy',
@@ -993,6 +1011,7 @@ export const caesar: CharacterSheet = {
     },
   ],
   nothing: {
+    'skill-counter-assist-bastion-suppression': 'Counters an enemy Control Skill and deals Physical DMG; nothing that depends on the squad.',
     'skill-basic-attack-rampaging-slash': dmg('Physical'),
     'skill-basic-attack-dead-end': 'Deals Physical DMG for an Assist Point; the debuff it can apply is in her Additional Ability.',
     'skill-dodge-adrift': DODGE,

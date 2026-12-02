@@ -420,7 +420,7 @@ export const promeia: CharacterSheet = {
     {
       id: 'm6-res',
       piece: 'mindscape-6',
-      quote: "In addition, Attribute Anomaly DMG and Disorder DMG dealt by Promeia ignore 15% of enemies' All-Attribute RES.",
+      quote: "In addition, Attribute Anomaly DMG and Disorder DMG dealt by Promeia ignore 15% of enemies' All-Attribute DMG RES.",
       tag: 'Her Anomaly and Disorder DMG ignore 15% RES',
       gives: [{ stat: 'res-ignore', amount: '15% All-Attribute RES' }],
       to: 'self',
@@ -616,7 +616,7 @@ export const velina: CharacterSheet = {
     {
       id: 'm1-vortex-res',
       piece: 'mindscape-1',
-      quote: "When Velina triggers Vortex, she ignores 20% of the target's All-Attribute RES.",
+      quote: "When Velina triggers Vortex, she ignores 20% of the target's All-Attribute DMG RES.",
       tag: 'Ignores 20% RES when she triggers Vortex',
       gives: [{ stat: 'res-ignore', amount: '20% All-Attribute RES' }],
       to: 'self',
@@ -625,7 +625,7 @@ export const velina: CharacterSheet = {
     {
       id: 'm1-windswept-res',
       piece: 'mindscape-1',
-      quote: "When squad members deal Windswept DMG, 20% of the target's Wind RES is ignored.",
+      quote: "When squad members deal Windswept DMG, 20% of the target's Wind DMG RES is ignored.",
       tag: 'Squad: Windswept DMG ignores 20% Wind RES',
       gives: [{ stat: 'anomaly-dmg', amount: '20% Wind RES ignored on Windswept DMG' }],
       to: 'squad',
@@ -876,7 +876,7 @@ export const remielle: CharacterSheet = {
     {
       id: 'm1-res',
       piece: 'mindscape-1',
-      quote: "When Remielle triggers Luminize to deal DMG, she ignores 50% of the target's All-Attribute RES.",
+      quote: "When Remielle triggers Luminize to deal DMG, she ignores 50% of the target's All-Attribute DMG RES.",
       tag: 'Luminize ignores 50% RES',
       gives: [{ stat: 'res-ignore', amount: '50% All-Attribute RES' }],
       to: 'self',
@@ -1081,7 +1081,7 @@ export const grace: CharacterSheet = {
       id: 'm2-res',
       piece: 'mindscape-2',
       quote:
-        "When Grace's thrown grenade hits an enemy during a Basic Attack, Special Attack, or EX Special Attack, the target's Electric RES is reduced by 8.5%, and Electric Anomaly Buildup RES is reduced by 8.5%, lasting for 8s.",
+        "When Grace's thrown grenade hits an enemy during a Basic Attack, Special Attack, or EX Special Attack, the target's Electric DMG RES is reduced by 8.5%, and Electric Anomaly Buildup RES is reduced by 8.5%, lasting for 8s.",
       tag: 'Enemy: −8.5% Electric RES and Electric Anomaly Buildup RES',
       gives: [
         { stat: 'res-ignore', amount: '8.5% Electric RES' },
@@ -1321,7 +1321,7 @@ export const nangongYu: CharacterSheet = {
     {
       id: 'm1-res',
       piece: 'mindscape-1',
-      quote: "When EX Special Attack: The Unbearable Weight of Love or Basic Attack: Adorable Explosive Impact hits an enemy, the enemy's All-Attribute RES decreases by 18% for 40s.",
+      quote: "When EX Special Attack: The Unbearable Weight of Love or Basic Attack: Adorable Explosive Impact hits an enemy, the enemy's All-Attribute DMG RES decreases by 18% for 40s.",
       tag: 'Enemy: −18% All-Attribute RES',
       gives: [{ stat: 'res-ignore', amount: '18% All-Attribute RES' }],
       to: 'enemy',
