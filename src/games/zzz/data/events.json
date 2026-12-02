@@ -530,7 +530,7 @@
     "title": "All-New Program",
     "kind": "login",
     "start": "2026-10-21T03:00:00.000Z",
-    "end": "2026-11-30T19:59:00.000Z",
+    "end": "2026-11-30T19:59:59.000Z",
     "reward": 10,
     "currency": "encrypted-master-tape",
     "serverTime": {
@@ -557,7 +557,7 @@
     "title": "Spooky Funhouse Tales",
     "kind": "event",
     "start": "2026-10-22T02:00:00.000Z",
-    "end": "2026-11-29T19:59:00.000Z",
+    "end": "2026-11-29T19:59:59.000Z",
     "reward": 900,
     "currency": "polychrome",
     "serverTime": {
@@ -585,7 +585,7 @@
     "title": "Cyber Miracle Healer, on Duty!",
     "kind": "event",
     "start": "2026-10-28T02:00:00.000Z",
-    "end": "2026-11-15T19:59:00.000Z",
+    "end": "2026-11-15T19:59:59.000Z",
     "reward": 300,
     "currency": "polychrome",
     "serverTime": {
@@ -613,7 +613,7 @@
     "title": "Advanced Bounty: Area Patrol",
     "kind": "bonus",
     "start": "2026-11-03T20:00:00.000Z",
-    "end": "2026-11-08T19:59:00.000Z",
+    "end": "2026-11-08T19:59:59.000Z",
     "reward": 0,
     "currency": "polychrome",
     "serverTime": {
@@ -641,7 +641,7 @@
     "title": "\"En-Nah\" Into Your Lap",
     "kind": "login",
     "start": "2026-11-11T02:00:00.000Z",
-    "end": "2026-11-30T19:59:00.000Z",
+    "end": "2026-11-30T19:59:59.000Z",
     "reward": 10,
     "currency": "boopon",
     "serverTime": {
@@ -656,7 +656,7 @@
     "title": "Trails of the Hobbling Crow",
     "kind": "event",
     "start": "2026-11-11T02:00:00.000Z",
-    "end": "2026-11-29T19:59:00.000Z",
+    "end": "2026-11-29T19:59:59.000Z",
     "reward": 300,
     "currency": "polychrome",
     "serverTime": {
@@ -698,7 +698,7 @@
     "title": "Repair! Drifting Art",
     "kind": "event",
     "start": "2026-11-16T02:00:00.000Z",
-    "end": "2026-11-29T19:59:00.000Z",
+    "end": "2026-11-29T19:59:59.000Z",
     "reward": 300,
     "currency": "polychrome",
     "serverTime": {
@@ -755,7 +755,7 @@
     "title": "Data Bounty: Combat Simulation",
     "kind": "bonus",
     "start": "2026-11-24T20:00:00.000Z",
-    "end": "2026-11-29T19:59:00.000Z",
+    "end": "2026-11-29T19:59:59.000Z",
     "reward": 0,
     "currency": "polychrome",
     "serverTime": {
@@ -771,6 +771,151 @@
     "start": "2026-11-26T20:00:00.000Z",
     "end": "2026-12-10T19:59:59.000Z",
     "reward": 780,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
+    "id": "all-new-program-2026-12-02",
+    "title": "All-New Program",
+    "kind": "login",
+    "start": "2026-12-02T03:00:00.000Z",
+    "end": "2027-01-11T19:59:00.000Z",
+    "reward": 10,
+    "currency": "encrypted-master-tape",
+    "serverTime": {
+      "base": 8,
+      "end": true
+    },
+    "loginDays": 7
+  },
+  {
+    "id": "filmgoer-thank-you-gift-2026-12-02",
+    "title": "Filmgoer Thank-You Gift",
+    "kind": "event",
+    "start": "2026-12-02T03:00:00.000Z",
+    "end": "2027-01-12T21:59:00.000Z",
+    "reward": 0,
+    "currency": "polychrome"
+  },
+  {
+    "id": "lost-in-a-theatrical-dream-2026-12-02",
+    "title": "Lost in a Theatrical Dream",
+    "kind": "event",
+    "start": "2026-12-02T03:00:00.000Z",
+    "end": "2027-01-11T19:59:00.000Z",
+    "reward": null,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "end": true
+    }
+  },
+  {
+    "id": "opening-act-enter-the-knight-2026-12-02",
+    "title": "Opening Act: Enter the Knight",
+    "kind": "event",
+    "start": "2026-12-02T03:00:00.000Z",
+    "end": "2027-01-12T21:59:00.000Z",
+    "reward": null,
+    "currency": "polychrome"
+  },
+  {
+    "id": "potential-hypothesis-thundering-feather-2026-12-02",
+    "title": "Potential Hypothesis: Thundering Feather",
+    "kind": "event",
+    "start": "2026-12-02T03:00:00.000Z",
+    "end": "2027-01-12T21:59:00.000Z",
+    "reward": 40,
+    "currency": "polychrome"
+  },
+  {
+    "id": "special-visitor-2026-12-02",
+    "title": "Special Visitor",
+    "kind": "event",
+    "start": "2026-12-02T03:00:00.000Z",
+    "end": "2027-02-23T21:59:00.000Z",
+    "reward": 0,
+    "currency": "polychrome"
+  },
+  {
+    "id": "the-final-callback-2026-12-02",
+    "title": "The Final Callback",
+    "kind": "event",
+    "start": "2026-12-02T03:00:00.000Z",
+    "end": "2027-01-12T06:59:59.000Z",
+    "reward": 40,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "end": true
+    }
+  },
+  {
+    "id": "deadly-assault-2026-12-04",
+    "title": "Deadly Assault",
+    "kind": "endgame",
+    "start": "2026-12-03T20:00:00.000Z",
+    "end": "2026-12-15T19:59:59.000Z",
+    "reward": 300,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true
+    }
+  },
+  {
+    "id": "speak-your-mind-tea-party-2026-12-09",
+    "title": "Speak Your Mind Tea Party!",
+    "kind": "event",
+    "start": "2026-12-09T02:00:00.000Z",
+    "end": "2027-01-03T19:59:00.000Z",
+    "reward": null,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
+    "id": "unbelievable-heart-2026-12-16",
+    "title": "Unbelievable Heart",
+    "kind": "event",
+    "start": "2026-12-16T02:00:00.000Z",
+    "end": "2027-01-03T19:59:00.000Z",
+    "reward": null,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
+    "id": "operation-maximum-decibels-2026-12-23",
+    "title": "Operation Maximum Decibels",
+    "kind": "event",
+    "start": "2026-12-23T02:00:00.000Z",
+    "end": "2027-01-11T19:59:00.000Z",
+    "reward": null,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
+    "id": "snap-tracking-hot-topics-2027-01-01",
+    "title": "Snap! Tracking Hot Topics!",
+    "kind": "event",
+    "start": "2027-01-01T02:00:00.000Z",
+    "end": "2027-01-11T19:59:00.000Z",
+    "reward": null,
     "currency": "polychrome",
     "serverTime": {
       "base": 8,
