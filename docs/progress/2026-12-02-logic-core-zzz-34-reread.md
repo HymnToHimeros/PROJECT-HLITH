@@ -20,4 +20,7 @@ ZZZ 3.4 is out. SCHEDULER's #264 re-imports the live kits and W-Engines, which t
 - **Seth and Caesar:** new Counter Assists. They counter a Control Skill and deal DMG; nothing for the squad.
 - **Perfect Audience (W-Engine 13024, beta):** squad +6% ATK after the wearer's EX Special Attack. It's a Support W-Engine, so its own +15% DMG is left out.
 
-**Not read (still leaks or beta, per MANAGER):** Sunbringer, Kafka, Robin, Secilia.
+**Not read yet (they show as "not read yet" in teams):**
+- Sunbringer and Robin: released today with live 3.4 kits, but no sheet read yet.
+- Kafka: announced, no sheet.
+- Secilia: still a leak, no sheet.
