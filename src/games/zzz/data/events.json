@@ -882,11 +882,39 @@
     }
   },
   {
+    "id": "advanced-bounty-area-patrol-2026-12-14",
+    "title": "Advanced Bounty: Area Patrol",
+    "kind": "bonus",
+    "start": "2026-12-13T20:00:00.000Z",
+    "end": "2026-12-18T19:59:00.000Z",
+    "reward": 0,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
     "id": "unbelievable-heart-2026-12-16",
-    "title": "Unbelievable Heart",
+    "title": "Unbelievable Heart!",
     "kind": "event",
     "start": "2026-12-16T02:00:00.000Z",
     "end": "2027-01-03T19:59:00.000Z",
+    "reward": null,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
+    "id": "en-nah-into-your-lap-2026-12-23",
+    "title": "\"En-Nah\" Into Your Lap",
+    "kind": "event",
+    "start": "2026-12-23T02:00:00.000Z",
+    "end": "2027-01-11T19:59:00.000Z",
     "reward": null,
     "currency": "polychrome",
     "serverTime": {
@@ -910,12 +938,54 @@
     }
   },
   {
+    "id": "starbound-rendezvous-2026-12-23",
+    "title": "Starbound Rendezvous",
+    "kind": "event",
+    "start": "2026-12-23T02:00:00.000Z",
+    "end": "2027-01-11T19:59:00.000Z",
+    "reward": 240,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
     "id": "snap-tracking-hot-topics-2027-01-01",
     "title": "Snap! Tracking Hot Topics!",
     "kind": "event",
     "start": "2027-01-01T02:00:00.000Z",
     "end": "2027-01-11T19:59:00.000Z",
     "reward": null,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
+    "id": "surprises-are-on-the-way-2027-01-01",
+    "title": "Surprises Are on the Way",
+    "kind": "event",
+    "start": "2027-01-01T02:00:00.000Z",
+    "end": "2027-01-11T19:59:00.000Z",
+    "reward": 1600,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
+    "id": "data-bounty-combat-simulation-2027-01-07",
+    "title": "Data Bounty: Combat Simulation",
+    "kind": "bonus",
+    "start": "2027-01-06T20:00:00.000Z",
+    "end": "2027-01-11T19:59:00.000Z",
+    "reward": 0,
     "currency": "polychrome",
     "serverTime": {
       "base": 8,

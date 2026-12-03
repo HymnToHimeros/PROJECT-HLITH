@@ -1297,6 +1297,20 @@
     }
   },
   {
+    "id": "monumental-revelation-tyranny-2026-12-02",
+    "title": "Monumental Revelation: Tyranny",
+    "kind": "event",
+    "start": "2026-12-02T04:00:00.000Z",
+    "end": "2026-12-08T20:00:00.000Z",
+    "reward": 1200,
+    "currency": "oroberyl",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
     "id": "lucky-carrot-s-games-of-wonder-2026-12-16",
     "title": "Lucky Carrot's Games of Wonder",
     "kind": "event",
