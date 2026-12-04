@@ -13616,7 +13616,7 @@
   {
     "characterId": "1514",
     "source": "nanoka.cc",
-    "version": "4.7.54",
+    "version": "4.7.55",
     "skills": [
       {
         "id": "skill-basic-atk-saw-teeth-trimming",
@@ -13630,7 +13630,7 @@
         "label": "Skill: Blizzard du Jour (Lv. 10)",
         "kind": "skill",
         "does": [],
-        "gameText": "Gains 1 \"Shark's Gotta Bite.\" Inflicts the \"Bite Mark\" state on one designated enemy target, increasing the Basic ATK DMG taken by 20%. Then, deals Ice DMG equal to 400% of Ellen's ATK to that target, while simultaneously dealing Ice DMG equal to 240% of Ellen's ATK to adjacent targets. At the start of an ally target's turn or when they take action, if there are no enemy targets in the \"Bite Mark\" state, Ellen causes the enemy target with the highest current HP to become afflicted with \"Bite Mark.\""
+        "gameText": "Gains 1 \"Shark's Gotta Bite.\" Inflicts the \"Bite Mark\" state on one designated enemy, increasing the Basic ATK DMG taken by 20%. Then, deals Ice DMG equal to 400% of Ellen's ATK to that target, while simultaneously dealing Ice DMG equal to 240% of Ellen's ATK to adjacent targets. At the start of an ally target's turn or when they take action, if there are no enemy targets in the \"Bite Mark\" state, Ellen causes the enemy target with the highest current HP to become afflicted with \"Bite Mark.\""
       },
       {
         "id": "skill-ultimate-welcome-to-the-ice-age",
@@ -13644,14 +13644,14 @@
         "label": "Talent: Better Call Bangboo (Lv. 10)",
         "kind": "skill",
         "does": [],
-        "gameText": "At the start of the battle, summons \"Sharkboo\" with an initial SPD of 200. When \"Sharkboo\" takes action, it launches Follow-Up ATK, dealing Ice DMG equal to 600% of Ellen's ATK to one enemy. \"Sharkboo\" will prioritize attacking targets in the \"Bite Mark\" state.\nEllen has a \"Shark's Gotta Bite\" limit of 6. When an ally character uses a Basic ATK, Skill, or Ultimate to attack, Ellen gains 1 \"Shark's Gotta Bite.\"\n\"Ice Sea Diving\" cannot trigger the effects of \"Better Call Bangboo\" to gain \"Shark's Gotta Bite.\""
+        "gameText": "At the start of the battle, summons \"Sharkboo\" with an initial SPD of 200. When \"Sharkboo\" takes action, they launch Follow-Up ATK, dealing Ice DMG equal to 600% of Ellen's ATK to one enemy. \"Sharkboo\" will prioritize attacking targets in the \"Bite Mark\" state.\nEllen has a \"Shark's Gotta Bite\" limit of 6. When an ally character uses a Basic ATK, Skill, or Ultimate to attack, Ellen gains 1 \"Shark's Gotta Bite.\"\n\"Ice Sea Diving\" cannot trigger the effects of \"Better Call Bangboo\" to gain \"Shark's Gotta Bite.\""
       },
       {
         "id": "skill-talent-zoned-in-on-zero",
         "label": "Talent: Zoned In on Zero (Lv. 10)",
         "kind": "skill",
         "does": [],
-        "gameText": "When Astra Yao is in the team:\nAfter Ellen uses her Ultimate, it dispels Astra Yao's Crowd Control debuffs, and she automatically uses \"Ice Sea Diving\" 1 time, then immediately triggers Astra Yao's \"Minuet Pianissimo,\" and grants Astra Yao 1 extra turn that can be used to insert an Ultimate.\nAfter Astra Yao uses her Ultimate, it dispels Ellen's Crowd Control debuffs, and she automatically uses \"Cadenza Cascade\" 1 time, and immediately triggers Ellen's \"Saw Teeth Trimming.\" This instance of \"Saw Teeth Trimming\" grants Ellen 1 \"Shark's Gotta Bite,\" and after this attack ends, triggers Ellen's \"Ice Sea Diving\" 1 more time.\nWhen attacks triggered by \"Zoned In on Zero\" select a primary target, they prioritize enemy targets afflicted with the \"Bite Mark\" state.\nBasic ATKs triggered by \"Zoned In on Zero\" do not recover Skill Points, \"Ice Sea Diving\" triggered by \"Zoned In on Zero\" does not consume \"Shark's Gotta Bite.\" Additionally deals Ice DMG equal to 200% of Ellen's ATK to one random enemy, prioritizing the primary target of this use of \"Ice Sea Diving\" and its adjacent targets, bouncing 3 time(s) in total."
+        "gameText": "When Astra Yao is in the team:\nAfter Ellen uses her Ultimate, she dispels Astra Yao's Crowd Control debuffs, then triggers \"Zoned In on Zero\" and automatically uses \"Ice Sea Diving\" 1 time. She then immediately triggers Astra Yao's \"Minuet Pianissimo\" and grants Astra Yao 1 extra turn that can be used to insert an Ultimate.\nAfter Astra Yao uses her Ultimate, she dispels Ellen's Crowd Control debuffs, then triggers \"Zoned In on Zero\" and automatically uses \"Cadenza Cascade\" 1 time. She then immediately triggers Ellen's \"Saw Teeth Trimming.\" This use of \"Saw Teeth Trimming\" additionally grants Ellen 1 \"Shark's Gotta Bite.\" After this attack ends, Ellen's \"Ice Sea Diving\" is triggered 1 more time.\n\"Ice Sea Diving\" triggered by \"Zoned In on Zero\" does not consume \"Shark's Gotta Bite\" and additionally deals Ice DMG equal to 200% of Ellen's ATK to one random enemy, prioritizing the primary target of this use of \"Ice Sea Diving\" and its adjacent targets, bouncing 3 time(s) in total."
       },
       {
         "id": "skill-technique-roaming-hunt",
@@ -13706,7 +13706,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "After Ellen uses \"Ice Sea Diving,\" \"Sharkboo\" immediately uses a Follow-Up ATK. When using each attack, \"Sharkboo\" additionally gains [number not in the game files yet] \"Shark's Gotta Bite\" for Ellen, and increases all CRIT DMG dealt by her next \"Ice Sea Diving\" by 40%. This effect does not stack."
+        "gameText": "After Ellen uses \"Ice Sea Diving,\" \"Sharkboo\" immediately uses a Follow-Up ATK. When using each attack, \"Sharkboo\" causes Ellen to additionally gain 1 \"Shark's Gotta Bite,\" and increases all CRIT DMG dealt by her next \"Ice Sea Diving\" by 40%. This effect does not stack."
       },
       {
         "id": "eidolon-3",
@@ -13754,7 +13754,7 @@
   {
     "characterId": "1515",
     "source": "nanoka.cc",
-    "version": "4.7.54",
+    "version": "4.7.55",
     "skills": [
       {
         "id": "skill-basic-atk-pirouette-pianissimo",
@@ -13789,7 +13789,7 @@
         "label": "Talent: Zoned In on Zero (Lv. 10)",
         "kind": "skill",
         "does": [],
-        "gameText": "When Ellen is in the team:\nAfter Astra Yao uses her Ultimate, it dispels Crowd Control debuffs from Ellen, then automatically uses \"Cadenza Cascade\" 1 time, and immediately triggers Ellen's \"Saw Teeth Trimming\", granting Ellen 1 point of \"Shark's Gotta Bite\". After this \"Saw Teeth Trimming\" attack ends, it triggers Ellen's \"Ice Sea Diving\" 1 time.\nAfter Ellen uses her Ultimate, dispels Crowd Control debuffs from Astra Yao, then automatically uses \"Ice Sea Diving\" 1 time, immediately triggers Astra Yao's \"Minuet Pianissimo\", and grants Astra Yao 1 extra turn in which an Ultimate can be inserted.\nWhen attacks triggered by \"Zoned In on Zero\" select a primary target, they prioritize enemy targets afflicted with \"Bite Mark\".\nBasic ATKs triggered by \"Zoned In on Zero\" do not recover Skill Points, and \"Ice Sea Diving\" triggered by \"Zoned In on Zero\" does not consume \"Shark's Gotta Bite\".\nWhen Ellen is not in the team: After Astra Yao uses her Ultimate, additionally regenerates 40 Energy."
+        "gameText": "When Ellen is in the team:\nAfter Astra Yao uses her Ultimate, dispels Crowd Control debuffs on Ellen, then triggers \"Zoned In on Zero,\" automatically uses \"Cadenza Cascade\" 1 time, then immediately triggers Ellen's \"Saw Teeth Trimming,\" additionally granting Ellen 1 point of \"Shark's Gotta Bite.\" After this \"Saw Teeth Trimming\" attack ends, it triggers Ellen's \"Ice Sea Diving\" 1 more time.\nAfter Ellen uses her Ultimate, dispels Crowd Control debuffs on Astra Yao, then triggers \"Zoned In on Zero,\" automatically uses \"Ice Sea Diving\" 1 time, immediately triggers Astra Yao's \"Minuet Pianissimo,\" and grants Astra Yao 1 extra turn in which an Ultimate can be inserted.\nWhen Ellen is not in the team: After Astra Yao uses her Ultimate, additionally regenerates 40 Energy."
       },
       {
         "id": "skill-technique-an-overture-in-reverie",
@@ -13851,7 +13851,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "The Skill increases the ATK of all allies by an amount equal to 12% of Astra Yao's ATK. The DMG Boost effect of Talent \"Syncopation\" also applies to attack types other than Basic ATK."
+        "gameText": "The Skill increases the ATK of all allies by an amount equal to 12% of Astra Yao's ATK. Each \"Syncopation\" additionally increases all allies' CRIT DMG by 4%, up to a max increase of 40%."
       },
       {
         "id": "eidolon-3",
