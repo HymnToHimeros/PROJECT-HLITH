@@ -3,7 +3,7 @@
     "id": "zzz.main-story",
     "category": "story",
     "title": "Phaethon's Story (main story)",
-    "total": 28,
+    "total": 29,
     "reward": null,
     "currency": "polychrome",
     "steps": [
@@ -34,7 +34,8 @@
       "Season 3 Chapter 1: A Sleepwalker's Confession",
       "Season 3 Chapter 2: The Long Goodbye",
       "Season 3 Chapter 3: Their Secret Histories",
-      "Season 3 Chapter 4: Journey to the Sky"
+      "Season 3 Chapter 4: Journey to the Sky",
+      "Season 3 Chapter 5: The Finality of the Day"
     ],
     "note": "Chapters from the Season pages of zenless-zone-zero.fandom.com. Polychrome: no source lists it yet (the wiki episode pages leave rewards empty)."
   }
