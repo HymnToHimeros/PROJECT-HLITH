@@ -15,6 +15,7 @@
  */
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { fixedValue } from './kits/formula.ts';
 import { notLiveIds, shownName } from './kits/names.ts';
 import { stripTags } from '../src/core/text/markup.ts';
 
@@ -146,14 +147,9 @@ function formula(expr: string, mult: number, decimals: number, who: string): str
     const [, a = '0', b = '0', n = '', c = '0'] = offset;
     return `(${num(Number(a) * mult)} + ${num(Number(b) * mult)} × (${need(SKILL_LEVEL, n, 'skill level in a formula', who)} level − ${c}))`;
   }
-  // Only numbers, + and *: a fixed value.
-  if (/^-?[0-9.]+([+*]-?[0-9.]+)*$/.test(expr)) {
-    const value = expr
-      .split('+')
-      .map((term) => term.split('*').reduce((p, x) => p * Number(x), 1))
-      .reduce((a, b) => a + b, 0);
-    return num(Number((value * mult).toFixed(decimals)));
-  }
+  // Only numbers, + − × ÷ and brackets: a fixed value ("(1-0.5)*2", Secilia 3.5 beta).
+  const value = fixedValue(expr);
+  if (value !== undefined) return num(Number((value * mult).toFixed(decimals)));
   throw new Error(`Unrecognised formula "${expr}" for ${who}. Teach formula() in scripts/import-nanoka-kits.ts.`);
 }
 
@@ -229,6 +225,11 @@ function kitOf(id: string, d: Detail, version: string, beta: boolean) {
   const add = (p: Piece) => {
     if (seen.has(p.id)) throw new Error(`${who}: two pieces with the id ${p.id}.`);
     seen.add(p.id);
+    // Beta files can leave a piece's text empty (Hugie's Mindscape 6, 3.5 beta): said so, never guessed.
+    if (beta && !p.gameText.trim()) {
+      console.warn(`  ${who}: ${p.label} has no text in the beta files yet`);
+      p = { ...p, gameText: '[no text in the game files yet]' };
+    }
     pieces.push(p);
   };
   // Agent Potential: [] = always, [0] = base text (replaced from Potential I), [ids…] = the Potential text from the lowest of those levels.

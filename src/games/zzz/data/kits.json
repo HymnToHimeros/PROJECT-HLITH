@@ -12810,7 +12810,7 @@
   {
     "characterId": "1671",
     "source": "nanoka.cc",
-    "version": "3.5.0+20904810",
+    "version": "3.5.1+21067791",
     "beta": true,
     "skills": [
       {
@@ -12825,7 +12825,7 @@
         "label": "Synergy Basic Attack",
         "kind": "skill",
         "does": [],
-        "gameText": "After a Coordinated Attack is triggered, Cecilia enters the field and performs up to 5 Coordinated Basic Attacks, dealing Wind DMG to enemies."
+        "gameText": "After a Coordinated Attack is triggered, Cecilia enters the field and performs up to 5 Synergy Basic Attacks, dealing Wind DMG to enemies."
       },
       {
         "id": "skill-dodge",
@@ -12867,35 +12867,35 @@
         "label": "EX Special Attack 01",
         "kind": "skill",
         "does": [],
-        "gameText": "With enough Energy, press [EX Special Attack button] to activate:\nAttack enemies, dealing Wind DMG, then enter the Prelude State. Each activation of this skill grants 2 Aftershock charges.\nDuring the Prelude State, Cecilia stays off-field and responds to the active character's actions: when the active character triggers a Perfect Dodge, activates an Assist Follow-Up, or lands an attack on an enemy, Cecilia enters the field and unleashes an Follow-Up EX Special Attack.\nEach trigger consumes 1 Aftershock charge. After being triggered by a Perfect Dodge or Assist Follow-Up, the next Aftershock can be triggered after 5s. After being triggered by an attack hit, the interval is 8s.\nWhen this skill is activated, all squad members gain the Brigade Buff effect: CRIT DMG +(18 + 1 × Special Attack level)%, and Cecilia gains an additional (9 + 0.5 × Special Attack level)% CRIT DMG. The Brigade Buff lasts 30s; repeated triggers reset the duration, and the timer pauses while out of combat."
+        "gameText": "With enough Energy, press [EX Special Attack button] to activate:\nAttack enemies, dealing Wind DMG, then enter Prelude State. Each activation of this skill grants 3 Aftershock charges.\nWhile in Prelude State and not in Chorus State, Cecilia stays off-field and responds to the active character's actions: when the active character triggers a Perfect Dodge, activates an Assist Follow-Up, or lands an attack on an enemy, Cecilia enters the field and unleashes an Follow-Up EX Special Attack.\nEach trigger consumes 1 Aftershock charge. After being triggered by a Perfect Dodge or Assist Follow-Up, Aftershock cannot trigger again for 5s. When triggered by an attack hit, the interval is 10s.\nWhen other squad members hit a Stunned Elite or tougher enemy, Cecilia consumes all remaining Aftershock charges, gaining 1 Personal Resources for each charge consumed. This effect can only trigger once each time Prelude State is entered.\nWhen this skill is activated, all squad members gain Brigade Buff: CRIT DMG +(8 + 1 × Special Attack level)%, with Cecilia gaining an additional (8 + 1 × Special Attack level)% CRIT DMG. Brigade Buff lasts 50s; repeated triggers reset the duration, and the timer pauses while out of combat."
       },
       {
         "id": "skill-ex-special-attack-02",
         "label": "EX Special Attack 02",
         "kind": "skill",
         "does": [],
-        "gameText": "When Personal Resources reach the cap, or the next time Cecilia is switched in after any squad member's attack hits an elite or tougher enemy and inflicts Daze, press [EX Special Attack button] to activate:\nWhips up a wind field, dealing Wind DMG and entering Chorus State. The Base duration of Chorus State is 5s. Upon entering, each point of Personal Resources Cecilia has extends this duration by 2.5s.\nDuring Chorus State, whenever a teammate attacks, Cecilia enters the field and launches a Synergy Basic Attack.\nWhen this skill is activated, all squad members gain the Brigade Buff effect; repeated triggers reset the duration."
+        "gameText": "When Personal Resources reach the limit, press [EX Special Attack button] to activate:\nWhips up a wind field that deals Wind DMG, activates Ether Veil, and enters the Chorus State. The Chorus State lasts 18s.\nDuring the Chorus State, whenever an Attack squadmate attacks, Cecilia enters the field and performs a Synergy Basic Attack.\nWhen this skill is activated, all squad members gain the Brigade Buff effect. Repeated triggers reset the duration."
       },
       {
         "id": "skill-follow-up-ex-special-attack",
         "label": "Follow-Up EX Special Attack",
         "kind": "skill",
         "does": [],
-        "gameText": "When the Synergy Trigger Requirement is met, Cecilia enters the field and launches an Aftershock, dealing Wind DMG to enemies and triggering a Quick Assist."
+        "gameText": "When the Synergy Trigger Requirement is met, Cecilia enters the field and launches an Aftershock, dealing Wind DMG to enemies."
       },
       {
         "id": "skill-chain-attack",
         "label": "Chain Attack",
         "kind": "skill",
         "does": [],
-        "gameText": "When a Chain Attack is triggered, select the character to activate: Controls wind blades to unleash consecutive attacks on enemies, dealing Wind DMG.\nUpon activation, Cecilia gains 1 point of Personal Resources."
+        "gameText": "When a Chain Attack is triggered, select the character to activate: Controls wind blades to unleash consecutive attacks on enemies, dealing Wind DMG."
       },
       {
         "id": "skill-ultimate",
         "label": "Ultimate",
         "kind": "skill",
         "does": [],
-        "gameText": "When Decibel Rating is at Maximum, press [Ultimate button] to activate: Manipulate wind blades to launch consecutive attacks on enemies and trigger an explosion, dealing Wind DMG. A Quick Assist is triggered during the skill.\nUpon activation, Cecilia gains 2 Personal Resources. If she is not currently in the Chorus State, she enters the Chorus State."
+        "gameText": "When Decibel Rating is at Maximum, press [Ultimate button] to activate: Control wind blades to unleash a consecutive attack on enemies and trigger an explosion, dealing Wind DMG. A Quick Assist is triggered during the skill.\nUpon activation, Cecilia restores 500 Decibels for each Attack character in the squad."
       },
       {
         "id": "skill-quick-assist",
@@ -12923,74 +12923,282 @@
         "label": "Core Passive (Core Skill level 7)",
         "kind": "core",
         "does": [],
-        "gameText": "Increases ATK of all squad members by 400. When Cecilia's initial CRIT Rate exceeds 50%, every 1% over the threshold further increases ATK of all squad members by 24, up to a maximum of 1,200 additional ATK.\nCecilia gains 2 Personal Resources when using EX Special Attack 01, and 1 Personal Resources when her Follow-Up EX Special Attack hits an enemy.\nDuring Chorus State, when the on-field character's heavy attack hits an enemy, if Cecilia has at least 1 Personal Resources, consume 1 Personal Resources to deal additional Wind DMG equal to 200% of the Agent's ATK to enemies within range. This effect can trigger once every 1s. Each time Personal Resources are consumed, it counts as Cecilia using an EX Special Attack.\nWhen Personal Resources are at max capacity, or while Cecilia is in Chorus State, newly gained Personal Resources are stored temporarily. When Chorus State ends, all currently held Personal Resources are cleared, and the stored Personal Resources are gained."
+        "gameText": "Increases ATK of all squad members by 250. When Cecilia's initial CRIT Rate exceeds 50%, every 1% over the threshold further increases ATK of all squad members by 18, up to a maximum of 900 additional ATK.\nCecilia gains 3 Personal Resources when using EX Special Attack 01, and 1 Personal Resources when her Follow-Up EX Special Attack hits an enemy.\nDuring Chorus State, when the on-field character's heavy attack hits an enemy, if Cecilia has at least 1 Personal Resources, consume 1 Personal Resources to deal Wind DMG equal to 450% of the Agent's ATK to enemies within range. This effect can trigger once every 2s. Each time Personal Resources are consumed, it counts as Cecilia using an EX Special Attack; when Personal Resources are depleted, Chorus State ends."
       },
       {
         "id": "additional-ability",
         "label": "Additional Ability",
         "kind": "additional",
         "does": [],
-        "gameText": "When another character in your squad is an Attack or Stun character, or shares the same Faction:\nWhen Cecilia enters combat as the active character, or is switched in as the active character while in combat, if her Energy is below 60, it is immediately restored to 60. This effect can trigger once every 180s.\nWhen Cecilia's EX Special Attack 02 or EX Special Attack 01 hits an enemy, the target's Stun DMG Multiplier increases by 25% for 40s, and repeated triggers reset the duration."
+        "gameText": "When another character in your squad is an Attack or Stun character, or shares the same Faction:\nWhen Cecilia enters combat as the active character, or is switched in as the active character while in-combat, if her Energy is below 80, it is immediately restored to 80. This effect can trigger once every 180s.\nWhen Cecilia's EX Special Attack 02 or EX Special Attack 01 hits an enemy, the target's Stun DMG Multiplier increases by 20% for 50s, and repeated triggers reset the duration.\nWhen Cecilia's initial CRIT Rate exceeds 50%, every 1% above that threshold grants her an additional 2 Anomaly Mastery, up to a maximum increase of 100.\nWhen any squad member triggers Cleanse, DMG dealt by all squad members increases by 15% for 50s, and repeated triggers reset the duration."
       },
       {
         "id": "mindscape-1",
-        "label": "Mindscape 1: No name yet",
+        "label": "Mindscape 1: Mindscape 01",
         "kind": "mindscape",
         "unlock": {
           "dupes": 1
         },
         "does": [],
-        "gameText": "TestKey_PlaceHolder"
+        "gameText": "When Cecilia enters combat as the active character, or is switched in as the active character while in-combat, the next time she uses EX Special Attack 01, she activates Ether Veil. DMG dealt by all squad members ignores 12% of the enemy's All-Attribute DMG RES."
       },
       {
         "id": "mindscape-2",
-        "label": "Mindscape 2: No name yet",
+        "label": "Mindscape 2: Mindscape 02",
         "kind": "mindscape",
         "unlock": {
           "dupes": 2
         },
         "does": [],
-        "gameText": "TestKey_PlaceHolder"
+        "gameText": "DMG dealt by all squad members increases by 20%, and DMG dealt by Cecilia is further increased by 30%."
       },
       {
         "id": "mindscape-3",
-        "label": "Mindscape 3: No name yet",
+        "label": "Mindscape 3: Mindscape 03",
         "kind": "mindscape",
         "unlock": {
           "dupes": 3
         },
         "does": [],
-        "gameText": "TestKey_PlaceHolder"
+        "gameText": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2"
       },
       {
         "id": "mindscape-4",
-        "label": "Mindscape 4: No name yet",
+        "label": "Mindscape 4: Mindscape 04",
         "kind": "mindscape",
         "unlock": {
           "dupes": 4
         },
         "does": [],
-        "gameText": "TestKey_PlaceHolder"
+        "gameText": "Secilia_Talent_04_Desc_01"
       },
       {
         "id": "mindscape-5",
-        "label": "Mindscape 5: No name yet",
+        "label": "Mindscape 5: Mindscape 05",
         "kind": "mindscape",
         "unlock": {
           "dupes": 5
         },
         "does": [],
-        "gameText": "TestKey_PlaceHolder"
+        "gameText": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2"
       },
       {
         "id": "mindscape-6",
-        "label": "Mindscape 6: No name yet",
+        "label": "Mindscape 6: Mindscape 06",
         "kind": "mindscape",
         "unlock": {
           "dupes": 6
         },
         "does": [],
-        "gameText": "TestKey_PlaceHolder"
+        "gameText": "Secilia_Talent_06_Desc_01"
+      }
+    ]
+  },
+  {
+    "characterId": "1691",
+    "source": "nanoka.cc",
+    "version": "3.5.1+21067791",
+    "beta": true,
+    "skills": [
+      {
+        "id": "skill-basic-attack",
+        "label": "Basic Attack",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Press [Basic Attack button] to activate:\nUnleashes up to three forward attacks that deal Ice DMG. Enters Flying State upon performing the third attack;\nRestores a small amount of HP when the skill hits an enemy;\nWhen Hugie performs a Dodge, Dash Attack, or Dodge Counter during a Basic Attack, the Basic Attack combo count will not be interrupted."
+      },
+      {
+        "id": "skill-dodge",
+        "label": "Dodge",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Press [Dodge button] to activate:\nA quick dash dodge.\nWhen in Flying State, it is replaced with an aerial dodge.\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-dash-attack",
+        "label": "Dash Attack",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When not in Flying State, after a dodge, press [Basic Attack button] to activate:\nLaunches an attack forward, dealing Ice DMG. Keep holding [Basic Attack button] to extend the skill's duration."
+      },
+      {
+        "id": "skill-dodge-counter",
+        "label": "Dodge Counter",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When a Perfect Dodge is triggered via Dodge, press [Basic Attack button] to activate:\nLaunch an attack on the area in front, dealing Ice DMG.\nWhile in the Flying State, this is replaced by an aerial Dodge Counter that attacks the area in front, dealing Ice DMG.\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-special-attack-ground",
+        "label": "Special Attack: Ground",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Press [Special Attack button] to activate:\nThrow a bomb forward to attack, dealing Ice DMG."
+      },
+      {
+        "id": "skill-special-attack-aerial",
+        "label": "Special Attack: Aerial",
+        "kind": "skill",
+        "does": [],
+        "gameText": "While in Flying State, press [Special Attack button] to activate:\nUnleash a Dash Attack forward, dealing Ice DMG and restoring a small amount of HP on hit."
+      },
+      {
+        "id": "skill-special-attack-liftoff",
+        "label": "Special Attack: Liftoff",
+        "kind": "skill",
+        "does": [],
+        "gameText": "If HP is above 30%, after the EX Special Attack: Aerial ALT Attack combo fails and before fully landing, press [Special Attack button] to activate:\nReturn to the Flying State via a paper effigy substitute;\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-ex-special-attack-ground",
+        "label": "EX Special Attack: Ground",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When Adrenaline is sufficient, press [EX Special Attack button] to activate:\nHugie enters the Flying State and launches a forward attack, dealing Ice DMG and restoring HP equal to 30% of her Max HP.\nCharacter is considered to be in the Flying State during this skill;\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-ex-special-attack-aerial",
+        "label": "EX Special Attack: Aerial",
+        "kind": "skill",
+        "does": [],
+        "gameText": "While in Flying State, press [EX Special Attack button] when Adrenaline is sufficient to activate:\nLaunch an aerial attack that deals Ice DMG and restores HP equal to 30% of Max HP;\nCharacter is considered to be in the Flying State during this skill;\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-ex-special-attack-aerial-alt-attack",
+        "label": "EX Special Attack: Aerial ALT Attack",
+        "kind": "skill",
+        "does": [],
+        "gameText": "While in the Flying State with HP above 30%, press [Basic Attack button] to activate:\nConsume HP equal to 10% of Max HP to unleash up to three aerial attacks, dealing Ice DMG.\nPress [Basic Attack button] at the right opportunity, or switch to the off field via [Switch button], to trigger a combo, consuming HP equal to 10% of Max HP to perform the next skill segment. If the combo fails or HP is insufficient, Hugie exits the Flying State upon fully landing.\nPress [Special Attack button] before fully landing to activate Special Attack: Liftoff and quickly return to the air.\nWhile in-combat, activating the first attack or successfully triggering a combo grants 1 point of Combo.\nThe character is considered to be in the Flying State during this skill, and exits the Flying State when the skill ends.\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-ex-special-attack-finishing-move",
+        "label": "EX Special Attack: Finishing Move",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Combo at max: hold [Basic Attack button] to activate:\nConsume all Combo to unleash a ranged attack forward, dealing Ice DMG.\nKeep holding [Basic Attack button] and release at the right moment to automatically trigger EX Special Attack: Finishing Move ALT Attack.\nUpon activating this skill, restore HP equal to 10% of Max HP.\nThe character is considered to be in the Flying State during this skill, and exits the Flying State when the skill ends.\nConsuming Enhanced Combo upgrades this to the enhanced EX Special Attack: Finishing Move.\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-ex-special-attack-finishing-move-alt-attack",
+        "label": "EX Special Attack: Finishing Move ALT Attack",
+        "kind": "skill",
+        "does": [],
+        "gameText": "While EX Special Attack: Finishing Move is active, if HP is above 30%, keep holding [Basic Attack button] and release at the right moment, or switch to the off field via [Switch button], to trigger:\nHugie consumes HP equal to 10% of her Max HP, enters Flying State, and launches a forward AoE attack, dealing Ice DMG;\nUpon activating this skill while in-combat, gain 1 point of Combo;\nCharacter is considered to be in the Flying State during this skill;\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-chain-attack",
+        "label": "Chain Attack",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When a Chain Attack is triggered, select the character to activate:\nHugie enters Flying State, gains 3 Combo points, and performs a Dash Attack that deals Ice DMG;\nCharacter is considered to be in the Flying State during this skill;\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-ultimate",
+        "label": "Ultimate",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When Decibel Rating reaches Maximum, press [Ultimate button] to activate:\nHugie enters the Flying State, refills Combo to 6 points and converts them into Enhanced Combo, and summons paper effigies to trap the target and deal Ice DMG;\nWhen the skill ends, Hugie enters the Burst Phase, which lasts up to 6s. During the Burst Phase, holding or pressing [Basic Attack button] performs combos automatically, ignoring the current HP limit and instantly restoring the HP consumed by combos. Combo points gained from EX Special Attack: Aerial ALT Attack and EX Special Attack: Finishing Move ALT Attack are increased to 2. Releasing [Basic Attack button] automatically chains into Special Attack: Return to Air when the current skill ends;\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-quick-assist",
+        "label": "Quick Assist",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When the active character is launched, press [Switch button] to activate:\nUnleashes an AoE attack forward, dealing Ice DMG.\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-defensive-assist",
+        "label": "Defensive Assist",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When the on-field character is about to be attacked, press [Switch button] to activate:\nParries the enemy's attack, dealing massive Daze.\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-assist-follow-up",
+        "label": "Assist Follow-Up",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Press [Basic Attack button] after a Defensive Assist to activate:\nLaunch an attack on the area in front, dealing Ice DMG.\nCharacter is invulnerable while using this skill."
+      },
+      {
+        "id": "skill-entry-skill",
+        "label": "Entry Skill",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When Hugie is off-field in the Flying State and in-combat, press [Switch button] to switch her from off field to on field and activate:\nUnleash a Dash Attack forward, dealing Ice DMG and restoring a small amount of HP on hit."
+      },
+      {
+        "id": "core-passive",
+        "label": "Core Passive: (Core Skill level 7)",
+        "kind": "core",
+        "does": [],
+        "gameText": "Hugie gains additional Sheer Force based on Max HP, with every 1 point of Max HP increasing Sheer Force by 0.1;\nThe Ice DMG Hugie's skills deal is Sheer DMG, ignoring enemy DEF and using Hugie's Sheer Force stat as the DMG Multiplier, with the DMG dealt increased by 15%;\nHugie gains Combo when using certain skills. When Combo reaches its limit, hold [Basic Attack button] to consume all Combo and activate EX Special Attack: Finishing Move;\nIf Hugie is switched off field while in the Flying State, the Flying State is retained. When pressing [Switch button] to switch Hugie from off field to on field while in combat, Hugie automatically activates Entry Skill, which is considered a Quick Assist. When entering via Defensive Assist, once Defensive Assist ends or Assist Follow-Up is activated, Hugie automatically activates Special Attack: Liftoff at the end of the skill;\nWhen Hugie's HP is at or below 30%, DMG taken is reduced by 50%;\nWhile Hugie is off-field with HP below 55%, Hugie recovers 5% of Max HP per second;\nWhen the third hit of Basic Attack, or a hit from Special Attack: Aerial, Entry Skill, or Dodge Counter, hits an enemy, Hugie restores a small amount of HP. Activating EX Special Attack: Ground, EX Special Attack: Aerial, EX Special Attack: Finishing Move, or EX Special Attack: Finishing Move ALT Attack restores HP."
+      },
+      {
+        "id": "additional-ability",
+        "label": "Additional Ability:",
+        "kind": "additional",
+        "does": [],
+        "gameText": "When another character in your squad is an Support, Stun, or Defense Character:\nIf Hugie's initial HP is above 12,000, every 500 HP above that amount increases Hugie's CRIT Rate by 4%, up to a maximum increase of 60%."
+      },
+      {
+        "id": "mindscape-1",
+        "label": "Mindscape 1: Mindscape 01",
+        "kind": "mindscape",
+        "unlock": {
+          "dupes": 1
+        },
+        "does": [],
+        "gameText": "When Hugie enters the battlefield, she gains 6 Combo points. This effect can trigger once every 180s in Investigation Zone mode; Hugie's attacks ignore 15% of the target's Ice DMG RES."
+      },
+      {
+        "id": "mindscape-2",
+        "label": "Mindscape 2: Mindscape 02",
+        "kind": "mindscape",
+        "unlock": {
+          "dupes": 2
+        },
+        "does": [],
+        "gameText": "Hugie's EX Special Attack DMG increases by 15%.\nThe Adrenaline consumed when Hugie activates EX Special Attack: Ground and EX Special Attack: Aerial is reduced to 50."
+      },
+      {
+        "id": "mindscape-3",
+        "label": "Mindscape 3: Mindscape 03",
+        "kind": "mindscape",
+        "unlock": {
+          "dupes": 3
+        },
+        "does": [],
+        "gameText": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2"
+      },
+      {
+        "id": "mindscape-4",
+        "label": "Mindscape 4: Mindscape 04",
+        "kind": "mindscape",
+        "unlock": {
+          "dupes": 4
+        },
+        "does": [],
+        "gameText": "When Hugie's EX Special Attack: Aerial ALT Attack and EX Special Attack: Finishing Move ALT Attack skills hit an enemy, she recovers 270 Decibels. This effect can trigger once every 20s."
+      },
+      {
+        "id": "mindscape-5",
+        "label": "Mindscape 5: Mindscape 05",
+        "kind": "mindscape",
+        "unlock": {
+          "dupes": 5
+        },
+        "does": [],
+        "gameText": "Basic Attack, Dodge, Assist, Special Attack, and Chain Attack Lv. +2"
+      },
+      {
+        "id": "mindscape-6",
+        "label": "Mindscape 6: Mindscape 06",
+        "kind": "mindscape",
+        "unlock": {
+          "dupes": 6
+        },
+        "does": [],
+        "gameText": "[no text in the game files yet]"
       }
     ]
   }

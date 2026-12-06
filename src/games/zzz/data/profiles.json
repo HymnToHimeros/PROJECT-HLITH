@@ -460,5 +460,12 @@
     "attribute": "windbite",
     "faction": "Angels of Delusion",
     "assistType": "defensive"
+  },
+  {
+    "characterId": "1691",
+    "specialty": "rupture",
+    "attribute": "ice",
+    "faction": "CampRiduTimes",
+    "assistType": "defensive"
   }
 ]
