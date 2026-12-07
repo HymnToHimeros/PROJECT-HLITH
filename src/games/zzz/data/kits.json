@@ -12810,7 +12810,7 @@
   {
     "characterId": "1671",
     "source": "nanoka.cc",
-    "version": "3.5.1+21067791",
+    "version": "3.5.1+21085242",
     "beta": true,
     "skills": [
       {
@@ -12874,7 +12874,7 @@
         "label": "EX Special Attack 02",
         "kind": "skill",
         "does": [],
-        "gameText": "When Personal Resources reach the limit, press [EX Special Attack button] to activate:\nWhips up a wind field that deals Wind DMG, activates Ether Veil, and enters the Chorus State. The Chorus State lasts 18s.\nDuring the Chorus State, whenever an Attack squadmate attacks, Cecilia enters the field and performs a Synergy Basic Attack.\nWhen this skill is activated, all squad members gain the Brigade Buff effect. Repeated triggers reset the duration."
+        "gameText": "When Personal Resources reach the limit, press [EX Special Attack button] to activate:\nWhips up a wind field that deals Wind DMG, activates Ether Veil, and enters the Chorus State. The Chorus State lasts 18s. Before Cecilia activates Ether Veil again, the existing Ether Veil is closed.\nDuring the Chorus State, whenever an Attack squadmate attacks, Cecilia enters the field and performs a Synergy Basic Attack.\nWhen this skill is activated, all squad members gain the Brigade Buff effect. Repeated triggers reset the duration."
       },
       {
         "id": "skill-follow-up-ex-special-attack",
@@ -12923,7 +12923,7 @@
         "label": "Core Passive (Core Skill level 7)",
         "kind": "core",
         "does": [],
-        "gameText": "Increases ATK of all squad members by 250. When Cecilia's initial CRIT Rate exceeds 50%, every 1% over the threshold further increases ATK of all squad members by 18, up to a maximum of 900 additional ATK.\nCecilia gains 3 Personal Resources when using EX Special Attack 01, and 1 Personal Resources when her Follow-Up EX Special Attack hits an enemy.\nDuring Chorus State, when the on-field character's heavy attack hits an enemy, if Cecilia has at least 1 Personal Resources, consume 1 Personal Resources to deal Wind DMG equal to 450% of the Agent's ATK to enemies within range. This effect can trigger once every 2s. Each time Personal Resources are consumed, it counts as Cecilia using an EX Special Attack; when Personal Resources are depleted, Chorus State ends."
+        "gameText": "Increases ATK of all squad members by 200. When Cecilia's initial CRIT Rate exceeds 50%, every 1% over the threshold further increases ATK of all squad members by 20, up to a maximum of 1,000 additional ATK.\nCecilia gains 3 Personal Resources when using EX Special Attack 01, and 1 Personal Resources when using Follow-Up EX Special Attack.\nDuring Chorus State and when the on-field Attack character's heavy attack hits an enemy, if Cecilia has at least 1 Personal Resources, consume 1 Personal Resources to deal Wind DMG equal to 450% of the Agent's ATK to enemies within range. This effect can trigger once every 2s. Each time Personal Resources are consumed, it counts as Cecilia using an EX Special Attack; when Personal Resources are depleted, Chorus State ends."
       },
       {
         "id": "additional-ability",
@@ -12940,7 +12940,7 @@
           "dupes": 1
         },
         "does": [],
-        "gameText": "When Cecilia enters combat as the active character, or is switched in as the active character while in-combat, the next time she uses EX Special Attack 01, she activates Ether Veil. DMG dealt by all squad members ignores 12% of the enemy's All-Attribute DMG RES."
+        "gameText": "While Cecilia's Brigade Buff is active, DMG dealt by all squad members increases by 15%, and DMG dealt by Cecilia is further increased by 15%; the teamwide ATK bonus granted by Core Passive increases by 30%."
       },
       {
         "id": "mindscape-2",
@@ -12950,7 +12950,7 @@
           "dupes": 2
         },
         "does": [],
-        "gameText": "DMG dealt by all squad members increases by 20%, and DMG dealt by Cecilia is further increased by 30%."
+        "gameText": "DMG dealt by all squad members ignores 15% of the enemy's All-Attribute DMG RES."
       },
       {
         "id": "mindscape-3",
@@ -12997,7 +12997,7 @@
   {
     "characterId": "1691",
     "source": "nanoka.cc",
-    "version": "3.5.1+21067791",
+    "version": "3.5.1+21085242",
     "beta": true,
     "skills": [
       {
@@ -13096,7 +13096,7 @@
         "label": "Ultimate",
         "kind": "skill",
         "does": [],
-        "gameText": "When Decibel Rating reaches Maximum, press [Ultimate button] to activate:\nHugie enters the Flying State, refills Combo to 6 points and converts them into Enhanced Combo, and summons paper effigies to trap the target and deal Ice DMG;\nWhen the skill ends, Hugie enters the Burst Phase, which lasts up to 6s. During the Burst Phase, holding or pressing [Basic Attack button] performs combos automatically, ignoring the current HP limit and instantly restoring the HP consumed by combos. Combo points gained from EX Special Attack: Aerial ALT Attack and EX Special Attack: Finishing Move ALT Attack are increased to 2. Releasing [Basic Attack button] automatically chains into Special Attack: Return to Air when the current skill ends;\nCharacter is invulnerable while using this skill."
+        "gameText": "When Decibel Rating reaches Maximum, press [Ultimate button] to activate:\nHugie enters the Flying State, refills Combo to 6 points and converts them into Enhanced Combo, and summons paper effigies to trap the target and deal Ice DMG;\nWhen the skill ends, Hugie enters the Burst Phase, which lasts up to 6s. During the Burst Phase, holding or pressing [Basic Attack button] performs combos automatically, ignoring the current HP limit and instantly restoring the HP consumed by combos. Combo points gained from EX Special Attack: Aerial ALT Attack and EX Special Attack: Finishing Move ALT Attack are increased to 2. Releasing [Basic Attack button] automatically chains into Special Attack: Liftoff when the current skill ends;\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-quick-assist",
