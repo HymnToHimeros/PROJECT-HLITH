@@ -912,16 +912,17 @@
   {
     "id": "en-nah-into-your-lap-2026-12-23",
     "title": "\"En-Nah\" Into Your Lap",
-    "kind": "event",
+    "kind": "login",
     "start": "2026-12-23T02:00:00.000Z",
     "end": "2027-01-11T19:59:00.000Z",
-    "reward": null,
-    "currency": "polychrome",
+    "reward": 10,
+    "currency": "boopon",
     "serverTime": {
       "base": 8,
       "start": true,
       "end": true
-    }
+    },
+    "loginDays": 7
   },
   {
     "id": "operation-maximum-decibels-2026-12-23",
@@ -940,7 +941,7 @@
   {
     "id": "starbound-rendezvous-2026-12-23",
     "title": "Starbound Rendezvous",
-    "kind": "event",
+    "kind": "login",
     "start": "2026-12-23T02:00:00.000Z",
     "end": "2027-01-11T19:59:00.000Z",
     "reward": 240,
@@ -949,7 +950,8 @@
       "base": 8,
       "start": true,
       "end": true
-    }
+    },
+    "loginDays": 7
   },
   {
     "id": "snap-tracking-hot-topics-2027-01-01",
@@ -968,7 +970,7 @@
   {
     "id": "surprises-are-on-the-way-2027-01-01",
     "title": "Surprises Are on the Way",
-    "kind": "event",
+    "kind": "login",
     "start": "2027-01-01T02:00:00.000Z",
     "end": "2027-01-11T19:59:00.000Z",
     "reward": 1600,
@@ -977,7 +979,8 @@
       "base": 8,
       "start": true,
       "end": true
-    }
+    },
+    "loginDays": 7
   },
   {
     "id": "data-bounty-combat-simulation-2027-01-07",
