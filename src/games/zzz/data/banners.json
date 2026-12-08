@@ -412,7 +412,9 @@
     "type": "exclusive",
     "title": "Burning Night Into Day",
     "featured": [
-      "1601"
+      "1601",
+      "1151",
+      "1121"
     ],
     "start": "2026-12-02T03:00:00.000Z",
     "end": "2027-01-12T06:59:59.000Z",
@@ -426,7 +428,9 @@
     "type": "w-engine",
     "title": "Dragonfire Mirage",
     "featured": [
-      "14160"
+      "14160",
+      "13115",
+      "13112"
     ],
     "start": "2026-12-02T03:00:00.000Z",
     "end": "2027-01-12T06:59:59.000Z",
@@ -441,7 +445,9 @@
     "type": "w-engine",
     "title": "Iridescent Starsong",
     "featured": [
-      "14166"
+      "14166",
+      "13115",
+      "13112"
     ],
     "start": "2026-12-02T03:00:00.000Z",
     "end": "2027-01-12T06:59:59.000Z",
@@ -456,7 +462,9 @@
     "type": "exclusive",
     "title": "Radiant Timbre",
     "featured": [
-      "1661"
+      "1661",
+      "1151",
+      "1121"
     ],
     "start": "2026-12-02T03:00:00.000Z",
     "end": "2027-01-12T06:59:59.000Z",
