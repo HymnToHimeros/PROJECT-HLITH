@@ -1311,6 +1311,20 @@
     }
   },
   {
+    "id": "sanity-supply-2026-12-08",
+    "title": "Sanity Supply",
+    "kind": "event",
+    "start": "2026-12-08T20:00:00.000Z",
+    "end": "2026-12-15T19:59:00.000Z",
+    "reward": null,
+    "currency": "oroberyl",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
     "id": "lucky-carrot-s-games-of-wonder-2026-12-16",
     "title": "Lucky Carrot's Games of Wonder",
     "kind": "event",
