@@ -3,7 +3,7 @@
     "id": "hsr.main-story",
     "category": "story",
     "title": "Trailblaze Missions (main story)",
-    "total": 27,
+    "total": 28,
     "reward": 11410,
     "currency": "stellar-jade",
     "steps": [
@@ -33,7 +33,8 @@
       "Planarcadia: In Ravages Does the Whistle Sound",
       "Planarcadia: To Roll the Stars in Astropolis",
       "Planarcadia: Dance With the Beast Before Moonrise",
-      "Planarcadia: Now, Lay Laughter to All Stars"
+      "Planarcadia: Now, Lay Laughter to All Stars",
+      "Planarcadia: Traveler from the Film Reel"
     ],
     "note": "Chapters from honkai-star-rail.fandom.com/wiki/Trailblaze_Mission; Stellar Jade is the sum of the 198 missions' rewards on their wiki pages."
   }

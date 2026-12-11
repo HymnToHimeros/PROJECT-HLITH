@@ -599,5 +599,128 @@
       "start": true,
       "end": true
     }
+  },
+  {
+    "id": "brilliant-fixation-2026-12-23-1-2026-12-23",
+    "type": "light-cone",
+    "title": "Brilliant Fixation/2026-12-23 1",
+    "featured": [
+      "23066",
+      "21013",
+      "21015",
+      "21043"
+    ],
+    "start": "2026-12-23T03:00:00.000Z",
+    "end": "2027-01-31T19:59:59.000Z",
+    "art": "https://static.nanoka.cc/assets/hsr/lightconemaxfigures/23066.webp"
+  },
+  {
+    "id": "brilliant-fixation-2026-12-23-2-2026-12-23",
+    "type": "light-cone",
+    "title": "Brilliant Fixation/2026-12-23 2",
+    "featured": [
+      "23067",
+      "21013",
+      "21015",
+      "21043"
+    ],
+    "start": "2026-12-23T03:00:00.000Z",
+    "end": "2027-01-31T19:59:59.000Z",
+    "art": "https://static.nanoka.cc/assets/hsr/lightconemaxfigures/23067.webp"
+  },
+  {
+    "id": "bygone-reminiscence-2026-12-23",
+    "type": "light-cone",
+    "title": "Bygone Reminiscence",
+    "featured": [
+      "23063",
+      "21013",
+      "21015",
+      "21043"
+    ],
+    "start": "2026-12-23T03:00:00.000Z",
+    "end": "2027-01-13T03:59:59.000Z",
+    "serverTime": {
+      "base": 8,
+      "end": true
+    },
+    "art": "https://static.nanoka.cc/assets/hsr/lightconemaxfigures/23063.webp"
+  },
+  {
+    "id": "let-sleeping-sharks-lie-2026-12-23",
+    "type": "character",
+    "title": "Let Sleeping Sharks Lie",
+    "featured": [
+      "1514",
+      "1105",
+      "1106",
+      "1215"
+    ],
+    "start": "2026-12-23T03:00:00.000Z",
+    "end": "2027-01-31T19:59:59.000Z"
+  },
+  {
+    "id": "summer-chorus-2026-12-23",
+    "type": "character",
+    "title": "Summer Chorus",
+    "featured": [
+      "1512",
+      "1105",
+      "1106",
+      "1215"
+    ],
+    "start": "2026-12-23T03:00:00.000Z",
+    "end": "2027-01-13T03:59:59.000Z",
+    "serverTime": {
+      "base": 8,
+      "end": true
+    }
+  },
+  {
+    "id": "the-greatest-glow-2026-12-23",
+    "type": "character",
+    "title": "The Greatest Glow",
+    "featured": [
+      "1105",
+      "1106",
+      "1215"
+    ],
+    "start": "2026-12-23T03:00:00.000Z",
+    "end": "2027-01-31T19:59:59.000Z"
+  },
+  {
+    "id": "bygone-reminiscence-2027-01-13",
+    "type": "light-cone",
+    "title": "Bygone Reminiscence",
+    "featured": [
+      "23064",
+      "21013",
+      "21015",
+      "21043"
+    ],
+    "start": "2027-01-12T04:00:00.000Z",
+    "end": "2027-01-31T19:59:59.000Z",
+    "serverTime": {
+      "base": 8,
+      "start": true
+    },
+    "art": "https://static.nanoka.cc/assets/hsr/lightconemaxfigures/23064.webp"
+  },
+  {
+    "id": "over-the-gilded-tides-2027-01-13",
+    "type": "character",
+    "title": "Over the Gilded Tides",
+    "featured": [
+      "1513",
+      "1105",
+      "1106",
+      "1215"
+    ],
+    "start": "2027-01-12T04:00:00.000Z",
+    "end": "2027-01-31T19:59:59.000Z",
+    "serverTime": {
+      "base": 8,
+      "start": true
+    }
   }
 ]
