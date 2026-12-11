@@ -571,5 +571,15 @@
       "start": true,
       "end": true
     }
+  },
+  {
+    "id": "gift-of-odyssey-2026-12-23",
+    "title": "Gift of Odyssey",
+    "kind": "login",
+    "start": "2026-12-23T03:00:00.000Z",
+    "end": "2027-01-31T19:59:00.000Z",
+    "reward": 10,
+    "currency": "special-pass",
+    "loginDays": 7
   }
 ]
