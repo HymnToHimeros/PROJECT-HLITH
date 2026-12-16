@@ -103,9 +103,12 @@ describe('every released operator', () => {
       if (!b) continue;
       expect(b.weapons.length, `${c.name} weapons`).toBeGreaterThan(0);
       expect(b.source, `${c.name} weapon source`).toBeTruthy();
-      expect(b.sets.length, `${c.name} set`).toBeGreaterThan(0);
-      expect(b.stepSources?.sets, `${c.name} set source`).toBeTruthy();
-      expect(b.stepWhy?.sets?.length, `${c.name} set why`).toBeGreaterThan(0);
+      // MANAGER's ruling (16 Dec, Mimino): a set that is listed must be sourced and explained; an operator with
+      // no sourced set has none (never a guessed or placeholder set), says why, and the page shows "No data yet".
+      if (b.sets.length) {
+        expect(b.stepSources?.sets, `${c.name} set source`).toBeTruthy();
+        expect(b.stepWhy?.sets?.length, `${c.name} set why`).toBeGreaterThan(0);
+      } else expect(b.stepWhy?.sets?.join(' '), `${c.name}: no set, so it says why`).toBeTruthy();
       expect(b.subStats.length, `${c.name} stats`).toBeGreaterThan(0);
       expect(b.stepSources?.subStats, `${c.name} stats source`).toBeTruthy();
       expect(b.stepWhy?.subStats?.length, `${c.name} stats why`).toBe(b.subStats.length);

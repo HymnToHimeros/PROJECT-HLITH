@@ -900,6 +900,18 @@ describe('Roster screen', () => {
     expect(within(card).getByText('1.')).toBeInTheDocument();
   });
 
+  it('no sourced gear set (Endfield Mimino, MANAGER 16 Dec): the sets step says "No data yet" and why, never a guessed set', async () => {
+    const base = makeGame(false);
+    const why = 'Their kit hasn’t been read into the Kit check yet, so HLITH can’t pick from it.';
+    const builds = [{ characterId: 'c1', source: 'the game', ranked: false, sets: [], mainStats: {}, subStats: [], weapons: ['Spark Cone'], skillsFirst: [], stepWhy: { sets: [why] } }];
+    await show('characters', { ...base, data: { ...base.data, builds: async () => builds } });
+    const card = within(await openPage('Newest Star')).getByRole('region', { name: 'How to build Newest Star' });
+    const step = (await within(card).findByText(/No recommendation yet for relics sets/)).closest('li, section, div') as HTMLElement;
+    expect(within(step).getByText('No data yet')).toBeInTheDocument();
+    expect(within(card).getByText(why)).toBeInTheDocument();
+    expect(within(card).queryByText('Ember Set')).toBeNull();
+  });
+
   it('an unranked build (Endfield) says no "best first", has no numbers, no main stats step, and names each step’s source', async () => {
     const base = makeGame(false);
     const builds = [
