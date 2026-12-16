@@ -14543,9 +14543,421 @@
         }
       ]
     },
+    "chr_0039_mimino": {
+      "source": "endfield.wiki.gg/wiki/Mimino (CC BY-SA 4.0)",
+      "version": "wiki revision 83942",
+      "promotions": [
+        {
+          "atLevel": 20,
+          "items": {
+            "item_char_break_stage_1_2": 8,
+            "item_plant_mushroom_1_1": 3,
+            "item_gold": 1600
+          }
+        },
+        {
+          "atLevel": 40,
+          "items": {
+            "item_char_break_stage_1_2": 25,
+            "item_plant_mushroom_1_2": 5,
+            "item_gold": 6500
+          }
+        },
+        {
+          "atLevel": 60,
+          "items": {
+            "item_char_break_stage_3_4": 24,
+            "item_plant_mushroom_1_3": 5,
+            "item_gold": 18000
+          }
+        },
+        {
+          "atLevel": 80,
+          "items": {
+            "item_char_break_stage_3_4": 36,
+            "item_char_skill_specialize_6": 20,
+            "item_plant_mushroom_2_3": 8,
+            "item_gold": 100000
+          }
+        }
+      ],
+      "tracks": [
+        {
+          "id": "basic-attack",
+          "label": "Basic Attack",
+          "max": 12,
+          "steps": {
+            "2": {
+              "item_char_skill_level_1_6": 6,
+              "item_plant_crylplant_1_1": 1,
+              "item_gold": 1000
+            },
+            "3": {
+              "item_char_skill_level_1_6": 12,
+              "item_plant_crylplant_1_1": 2,
+              "item_gold": 2700
+            },
+            "4": {
+              "item_char_skill_level_1_6": 16,
+              "item_plant_crylplant_1_2": 1,
+              "item_gold": 3200
+            },
+            "5": {
+              "item_char_skill_level_1_6": 21,
+              "item_plant_crylplant_1_2": 1,
+              "item_gold": 4200
+            },
+            "6": {
+              "item_char_skill_level_1_6": 27,
+              "item_plant_crylplant_1_2": 2,
+              "item_gold": 5400
+            },
+            "7": {
+              "item_char_skill_level_7_12": 6,
+              "item_plant_crylplant_1_3": 1,
+              "item_gold": 8200
+            },
+            "8": {
+              "item_char_skill_level_7_12": 8,
+              "item_plant_crylplant_1_3": 1,
+              "item_gold": 10500
+            },
+            "9": {
+              "item_char_skill_level_7_12": 15,
+              "item_plant_crylplant_1_3": 2,
+              "item_gold": 18000
+            },
+            "10": {
+              "item_char_skill_crown": 1,
+              "item_char_skill_level_7_12": 15,
+              "item_char_skill_specialize_3": 6,
+              "item_plant_crylplant_2_3": 3,
+              "item_gold": 24000
+            },
+            "11": {
+              "item_char_skill_crown": 2,
+              "item_char_skill_level_7_12": 24,
+              "item_char_skill_specialize_3": 16,
+              "item_plant_crylplant_2_3": 6,
+              "item_gold": 30000
+            },
+            "12": {
+              "item_char_skill_crown": 3,
+              "item_char_skill_level_7_12": 50,
+              "item_char_skill_specialize_3": 36,
+              "item_plant_crylplant_2_3": 12,
+              "item_gold": 65000
+            }
+          }
+        },
+        {
+          "id": "battle-skill",
+          "label": "Battle Skill",
+          "max": 12,
+          "steps": {
+            "2": {
+              "item_char_skill_level_1_6": 6,
+              "item_plant_crylplant_1_1": 1,
+              "item_gold": 1000
+            },
+            "3": {
+              "item_char_skill_level_1_6": 12,
+              "item_plant_crylplant_1_1": 2,
+              "item_gold": 2700
+            },
+            "4": {
+              "item_char_skill_level_1_6": 16,
+              "item_plant_crylplant_1_2": 1,
+              "item_gold": 3200
+            },
+            "5": {
+              "item_char_skill_level_1_6": 21,
+              "item_plant_crylplant_1_2": 1,
+              "item_gold": 4200
+            },
+            "6": {
+              "item_char_skill_level_1_6": 27,
+              "item_plant_crylplant_1_2": 2,
+              "item_gold": 5400
+            },
+            "7": {
+              "item_char_skill_level_7_12": 6,
+              "item_plant_crylplant_1_3": 1,
+              "item_gold": 8200
+            },
+            "8": {
+              "item_char_skill_level_7_12": 8,
+              "item_plant_crylplant_1_3": 1,
+              "item_gold": 10500
+            },
+            "9": {
+              "item_char_skill_level_7_12": 15,
+              "item_plant_crylplant_1_3": 2,
+              "item_gold": 18000
+            },
+            "10": {
+              "item_char_skill_crown": 1,
+              "item_char_skill_level_7_12": 15,
+              "item_char_skill_specialize_4": 6,
+              "item_plant_crylplant_2_3": 3,
+              "item_gold": 24000
+            },
+            "11": {
+              "item_char_skill_crown": 2,
+              "item_char_skill_level_7_12": 24,
+              "item_char_skill_specialize_4": 16,
+              "item_plant_crylplant_2_3": 6,
+              "item_gold": 30000
+            },
+            "12": {
+              "item_char_skill_crown": 3,
+              "item_char_skill_level_7_12": 50,
+              "item_char_skill_specialize_4": 36,
+              "item_plant_crylplant_2_3": 12,
+              "item_gold": 65000
+            }
+          }
+        },
+        {
+          "id": "combo-skill",
+          "label": "Combo Skill",
+          "max": 12,
+          "steps": {
+            "2": {
+              "item_char_skill_level_1_6": 6,
+              "item_plant_crylplant_1_1": 1,
+              "item_gold": 1000
+            },
+            "3": {
+              "item_char_skill_level_1_6": 12,
+              "item_plant_crylplant_1_1": 2,
+              "item_gold": 2700
+            },
+            "4": {
+              "item_char_skill_level_1_6": 16,
+              "item_plant_crylplant_1_2": 1,
+              "item_gold": 3200
+            },
+            "5": {
+              "item_char_skill_level_1_6": 21,
+              "item_plant_crylplant_1_2": 1,
+              "item_gold": 4200
+            },
+            "6": {
+              "item_char_skill_level_1_6": 27,
+              "item_plant_crylplant_1_2": 2,
+              "item_gold": 5400
+            },
+            "7": {
+              "item_char_skill_level_7_12": 6,
+              "item_plant_crylplant_1_3": 1,
+              "item_gold": 8200
+            },
+            "8": {
+              "item_char_skill_level_7_12": 8,
+              "item_plant_crylplant_1_3": 1,
+              "item_gold": 10500
+            },
+            "9": {
+              "item_char_skill_level_7_12": 15,
+              "item_plant_crylplant_1_3": 2,
+              "item_gold": 18000
+            },
+            "10": {
+              "item_char_skill_crown": 1,
+              "item_char_skill_level_7_12": 15,
+              "item_char_skill_specialize_3": 6,
+              "item_plant_crylplant_2_3": 3,
+              "item_gold": 24000
+            },
+            "11": {
+              "item_char_skill_crown": 2,
+              "item_char_skill_level_7_12": 24,
+              "item_char_skill_specialize_3": 16,
+              "item_plant_crylplant_2_3": 6,
+              "item_gold": 30000
+            },
+            "12": {
+              "item_char_skill_crown": 3,
+              "item_char_skill_level_7_12": 50,
+              "item_char_skill_specialize_3": 36,
+              "item_plant_crylplant_2_3": 12,
+              "item_gold": 65000
+            }
+          }
+        },
+        {
+          "id": "ultimate",
+          "label": "Ultimate",
+          "max": 12,
+          "steps": {
+            "2": {
+              "item_char_skill_level_1_6": 6,
+              "item_plant_crylplant_1_1": 1,
+              "item_gold": 1000
+            },
+            "3": {
+              "item_char_skill_level_1_6": 12,
+              "item_plant_crylplant_1_1": 2,
+              "item_gold": 2700
+            },
+            "4": {
+              "item_char_skill_level_1_6": 16,
+              "item_plant_crylplant_1_2": 1,
+              "item_gold": 3200
+            },
+            "5": {
+              "item_char_skill_level_1_6": 21,
+              "item_plant_crylplant_1_2": 1,
+              "item_gold": 4200
+            },
+            "6": {
+              "item_char_skill_level_1_6": 27,
+              "item_plant_crylplant_1_2": 2,
+              "item_gold": 5400
+            },
+            "7": {
+              "item_char_skill_level_7_12": 6,
+              "item_plant_crylplant_1_3": 1,
+              "item_gold": 8200
+            },
+            "8": {
+              "item_char_skill_level_7_12": 8,
+              "item_plant_crylplant_1_3": 1,
+              "item_gold": 10500
+            },
+            "9": {
+              "item_char_skill_level_7_12": 15,
+              "item_plant_crylplant_1_3": 2,
+              "item_gold": 18000
+            },
+            "10": {
+              "item_char_skill_crown": 1,
+              "item_char_skill_level_7_12": 15,
+              "item_char_skill_specialize_4": 6,
+              "item_plant_crylplant_2_3": 3,
+              "item_gold": 24000
+            },
+            "11": {
+              "item_char_skill_crown": 2,
+              "item_char_skill_level_7_12": 24,
+              "item_char_skill_specialize_4": 16,
+              "item_plant_crylplant_2_3": 6,
+              "item_gold": 30000
+            },
+            "12": {
+              "item_char_skill_crown": 3,
+              "item_char_skill_level_7_12": 50,
+              "item_char_skill_specialize_4": 36,
+              "item_plant_crylplant_2_3": 12,
+              "item_gold": 65000
+            }
+          }
+        },
+        {
+          "id": "attribute",
+          "label": "Attribute Increase",
+          "max": 4,
+          "steps": {
+            "1": {
+              "item_char_skill_level_1_6": 5,
+              "item_gold": 1000
+            },
+            "2": {
+              "item_char_skill_level_1_6": 10,
+              "item_gold": 1800
+            },
+            "3": {
+              "item_char_skill_level_7_12": 10,
+              "item_gold": 6000
+            },
+            "4": {
+              "item_char_skill_level_7_12": 20,
+              "item_gold": 12000
+            }
+          }
+        },
+        {
+          "id": "talent-1",
+          "label": "Talent 1",
+          "max": 2,
+          "steps": {
+            "1": {
+              "item_char_skill_level_1_6": 12,
+              "item_gold": 2400
+            },
+            "2": {
+              "item_char_skill_level_1_6": 40,
+              "item_gold": 8600
+            }
+          }
+        },
+        {
+          "id": "talent-2",
+          "label": "Talent 2",
+          "max": 2,
+          "steps": {
+            "1": {
+              "item_char_skill_level_1_6": 48,
+              "item_gold": 10000
+            },
+            "2": {
+              "item_char_skill_level_7_12": 28,
+              "item_gold": 24000
+            }
+          }
+        },
+        {
+          "id": "outfitting",
+          "label": "Gear Outfitting",
+          "max": 3,
+          "steps": {
+            "1": {
+              "item_gold": 1800
+            },
+            "2": {
+              "item_gold": 6500
+            },
+            "3": {
+              "item_gold": 18000
+            }
+          }
+        },
+        {
+          "id": "base-skill-1",
+          "label": "Base Skill 1",
+          "max": 2,
+          "steps": {
+            "1": {
+              "item_char_skill_level_1_6": 6,
+              "item_gold": 1600
+            },
+            "2": {
+              "item_char_skill_level_7_12": 12,
+              "item_gold": 8000
+            }
+          }
+        },
+        {
+          "id": "base-skill-2",
+          "label": "Base Skill 2",
+          "max": 2,
+          "steps": {
+            "1": {
+              "item_char_skill_level_1_6": 12,
+              "item_gold": 3000
+            },
+            "2": {
+              "item_char_skill_level_7_12": 20,
+              "item_gold": 20000
+            }
+          }
+        }
+      ]
+    },
     "chr_kay": {
       "source": "endfield.wiki.gg/wiki/Kay (CC BY-SA 4.0)",
-      "version": "wiki revision 80861",
+      "version": "wiki revision 81000",
       "promotions": [
         {
           "atLevel": 20,
@@ -14957,7 +15369,7 @@
     }
   },
   "weapons": {
-    "source": "endfield.wiki.gg/wiki/Weapon (CC BY-SA 4.0), wiki revision 63234; each weapon's page",
+    "source": "endfield.wiki.gg/wiki/Weapon (CC BY-SA 4.0), wiki revision 84037; each weapon's page",
     "max": 90,
     "milestones": [
       {
@@ -17291,6 +17703,45 @@
           }
         ]
       },
+      "wpn_star-of-tomorrow": {
+        "source": "endfield.wiki.gg/wiki/Star_of_Tomorrow (CC BY-SA 4.0)",
+        "version": "wiki revision 83906",
+        "tunings": [
+          {
+            "atLevel": 20,
+            "items": {
+              "item_weapon_break_low": 5,
+              "item_plant_spcstone_1_1": 3,
+              "item_gold": 2200
+            }
+          },
+          {
+            "atLevel": 40,
+            "items": {
+              "item_weapon_break_low": 18,
+              "item_plant_spcstone_1_2": 5,
+              "item_gold": 8500
+            }
+          },
+          {
+            "atLevel": 60,
+            "items": {
+              "item_weapon_break_high": 20,
+              "item_plant_spcstone_1_3": 5,
+              "item_gold": 25000
+            }
+          },
+          {
+            "atLevel": 80,
+            "items": {
+              "item_weapon_break_high": 30,
+              "item_char_skill_specialize_6": 16,
+              "item_plant_spcstone_2_3": 8,
+              "item_gold": 90000
+            }
+          }
+        ]
+      },
       "wpn_sword_0005": {
         "source": "endfield.wiki.gg/wiki/Sundering_Steel (CC BY-SA 4.0)",
         "version": "wiki revision 61878",
@@ -17332,7 +17783,7 @@
       },
       "wpn_sword_0006": {
         "source": "endfield.wiki.gg/wiki/Forgeborn_Scathe (CC BY-SA 4.0)",
-        "version": "wiki revision 67091",
+        "version": "wiki revision 83907",
         "tunings": [
           {
             "atLevel": 20,
@@ -17917,7 +18368,7 @@
       },
       "wpn_sword_0021": {
         "source": "endfield.wiki.gg/wiki/Grand_Vision (CC BY-SA 4.0)",
-        "version": "wiki revision 61894",
+        "version": "wiki revision 83908",
         "tunings": [
           {
             "atLevel": 20,
@@ -18168,6 +18619,6 @@
     "item_char_skill_crown": 24
   },
   "conflicts": [
-    "Gear Outfitting I–III: 36 operator pages say T-Creds 1600 / 6500 / 18000; the Operator page says 1800 / 6500 / 18000. Ruling (MANAGER, 2026-10-15): use the operator page (unverified in game; the owner may correct it. Sources: endfield.wiki.gg/wiki/Operator (Gearing, Cost Summary) and each operator page (Operator talent cost))."
+    "Gear Outfitting I–III: 37 operator pages say T-Creds 1600 / 6500 / 18000; the Operator page says 1800 / 6500 / 18000. Ruling (MANAGER, 2026-10-15): use the operator page (unverified in game; the owner may correct it. Sources: endfield.wiki.gg/wiki/Operator (Gearing, Cost Summary) and each operator page (Operator talent cost))."
   ]
 }

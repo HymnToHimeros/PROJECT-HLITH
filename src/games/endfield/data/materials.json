@@ -41,9 +41,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Auronyx.png",
     "sources": [
-      "Rare Mining Sites",
-      "Dijiang Production: Growth Chamber",
-      "Origin Lodespring"
+      "'''Dijiang Production:''' Growth Chamber, grown from Auronyx Seed",
+      "'''Rare Mining Sites:'''"
     ]
   },
   {
@@ -52,10 +51,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Blighted_Jadeleaf.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "Wuling City",
-      "Qingbo Stockade"
+      "'''Dijiang Production:''' Growth Chamber, grown from Blighted Jadeleaf Tuber",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -64,9 +61,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Bloodcap.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "Wuling City"
+      "'''Dijiang Production:''' Growth Chamber, grown from Bloodcap Mycelia",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -86,9 +82,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Chrysodendra.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "Origin Lodespring"
+      "'''Dijiang Production:''' Growth Chamber, grown from Chrysodendra Tuber",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -97,9 +92,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Cosmagaric.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "Wuling City"
+      "'''Dijiang Production:''' Growth Chamber, grown from Cosmagaric Mycelia",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -108,9 +102,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Crimson_Spearleaf.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "North Wuling Exclusion Zone"
+      "'''Dijiang Production:''' Growth Chamber, grown from Crimson Spearleaf Tuber",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -161,10 +154,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/False_Aggela.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "Wuling City",
-      "Qingbo Stockade"
+      "'''Dijiang Production:''' Growth Chamber, grown from False Aggela Tuber",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -184,9 +175,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Igneosite.png",
     "sources": [
-      "Rare Mining Sites",
-      "Dijiang Production: Growth Chamber",
-      "Wuling City"
+      "'''Dijiang Production:''' Growth Chamber, grown from Igneosite Seed",
+      "'''Rare Mining Sites:'''"
     ]
   },
   {
@@ -207,9 +197,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Kalkodendra.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "The Hub"
+      "'''Dijiang Production:''' Growth Chamber, grown from Kalkodendra Tuber",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -218,9 +207,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Kalkonyx.png",
     "sources": [
-      "Rare Mining Sites",
-      "Dijiang Production: Growth Chamber",
-      "The Hub"
+      "'''Dijiang Production:''' Growth Chamber, grown from Kalkonyx Seed",
+      "'''Rare Mining Sites:'''"
     ]
   },
   {
@@ -262,9 +250,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Pink_Bolete.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "The Hub"
+      "'''Dijiang Production:''' Growth Chamber, grown from Pink Bolete Mycelia",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -273,9 +260,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Protocolith.png",
     "sources": [
-      "Rare Mining Sites",
-      "Dijiang Production: Growth Chamber",
-      "North Wuling Exclusion Zone"
+      "'''Dijiang Production:''' Growth Chamber, grown from Protocolith Seed",
+      "'''Rare Mining Sites:'''"
     ]
   },
   {
@@ -346,9 +332,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Red_Bolete.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "Origin Lodespring"
+      "'''Dijiang Production:''' Growth Chamber, grown from Red Bolete Mycelia",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -357,9 +342,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Ruby_Bolete.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "Jingyu Valley"
+      "'''Dijiang Production:''' Growth Chamber, grown from Ruby Bolete Mycelia",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -400,9 +384,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Talos_Cap.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "Yinglung Pass"
+      "'''Dijiang Production:''' Growth Chamber, grown from Talos Cap Mycelia",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -429,9 +412,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Umbronyx.png",
     "sources": [
-      "Rare Mining Sites",
-      "Dijiang Production: Growth Chamber",
-      "Jingyu Valley"
+      "'''Dijiang Production:''' Growth Chamber, grown from Umbronyx Seed",
+      "'''Rare Mining Sites:'''"
     ]
   },
   {
@@ -440,9 +422,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Vitrodendra.png",
     "sources": [
-      "Rare Gathering Sites",
-      "Dijiang Production: Growth Chamber",
-      "Jingyu Valley"
+      "'''Dijiang Production:''' Growth Chamber, grown from Vitrodendra Tuber",
+      "'''Rare Gathering Sites:'''"
     ]
   },
   {
@@ -463,9 +444,8 @@
     "kind": "Rare Materials",
     "icon": "https://endfield.wiki.gg/images/Wulingstone.png",
     "sources": [
-      "Rare Mining Sites",
-      "Dijiang Production: Growth Chamber",
-      "Wuling City"
+      "'''Dijiang Production:''' Growth Chamber, grown from Wulingstone Seed",
+      "'''Rare Mining Sites:'''"
     ]
   }
 ]

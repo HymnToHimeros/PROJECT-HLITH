@@ -1593,6 +1593,36 @@
   }
  },
  {
+  "characterId": "chr_0039_mimino",
+  "source": "the game's recommendation, not ranked: Matching Skills first, then Matching Stats (endfield.wiki.gg/wiki/Mimino, CC BY-SA 4.0, revision 83942)",
+  "ranked": false,
+  "hasMainStats": false,
+  "sets": [],
+  "mainStats": {},
+  "subStats": [],
+  "weapons": [
+   "Star of Tomorrow",
+   "OBJ Velocitous",
+   "Wedge"
+  ],
+  "skillsFirst": [],
+  "version": "wiki revision 83942",
+  "items": {
+   "Star of Tomorrow": {
+    "icon": "https://endfield.wiki.gg/images/Star_of_Tomorrow_icon.png",
+    "effects": []
+   },
+   "OBJ Velocitous": {
+    "icon": "https://endfield.wiki.gg/images/OBJ_Velocitous_icon.png",
+    "effects": []
+   },
+   "Wedge": {
+    "icon": "https://endfield.wiki.gg/images/Wedge_icon.png",
+    "effects": []
+   }
+  }
+ },
+ {
   "characterId": "chr_argent-flow",
   "source": "the game's recommendation, not ranked: Matching Skills first, then Matching Stats (endfield.wiki.gg/wiki/Argent_Flow, CC BY-SA 4.0, revision 80667)",
   "ranked": false,
@@ -1624,7 +1654,7 @@
  },
  {
   "characterId": "chr_kay",
-  "source": "the game's recommendation, not ranked: Matching Skills first, then Matching Stats (endfield.wiki.gg/wiki/Kay, CC BY-SA 4.0, revision 80861)",
+  "source": "the game's recommendation, not ranked: Matching Skills first, then Matching Stats (endfield.wiki.gg/wiki/Kay, CC BY-SA 4.0, revision 81000)",
   "ranked": false,
   "hasMainStats": false,
   "sets": [],
@@ -1636,12 +1666,14 @@
    "Chimeric Justice"
   ],
   "skillsFirst": [],
-  "version": "wiki revision 80861",
+  "version": "wiki revision 81000",
   "items": {
    "Sweet Deal": {
+    "icon": "https://endfield.wiki.gg/images/Sweet_Deal_icon.png",
     "effects": []
    },
    "Raid Comet": {
+    "icon": "https://endfield.wiki.gg/images/Raid_Comet_icon.png",
     "effects": []
    },
    "Chimeric Justice": {

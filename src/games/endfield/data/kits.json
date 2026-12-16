@@ -3738,6 +3738,112 @@
     ]
   },
   {
+    "characterId": "chr_0039_mimino",
+    "source": "endfield.wiki.gg/wiki/Mimino (CC BY-SA 4.0)",
+    "version": "wiki revision 83942",
+    "skills": [
+      {
+        "id": "basic-attack",
+        "label": "Basic Attack: CQB Tactics",
+        "kind": "skill",
+        "does": [],
+        "gameText": "BASIC ATTACK:\nAn attack with up to 5 sequences that deals Physical DMG. As the controlled operator, Final Strike also deals 16 Stagger.\nDIVE ATTACK:\nBasic attack performed in mid-air becomes a dive attack that deals Physical DMG to nearby enemies.\nFINISHER:\nBasic attack performed near a Staggered enemy becomes a finisher attack that deals massive Physical DMG and recovers some SP.\nAt level 12: BATK SEQ 1 Multiplier: 30%; BATK SEQ 2 Multiplier: 44%; BATK SEQ 3 Multiplier: 51%; BATK SEQ 4 Multiplier: 96%; BATK SEQ 5 Multiplier: 106%; Finisher ATK Multiplier: 900%; Dive ATK Multiplier: 180%."
+      },
+      {
+        "id": "battle-skill",
+        "label": "Battle Skill: Counter-Assault Tactic",
+        "kind": "skill",
+        "does": [],
+        "gameText": "SKILL DESCRIPTION: The battle skill has 2 different moves when cast consecutively. Battle Skill MOVE 1 is Zone Marking.\nMOVE 1 - Zone Marking: Costs 100 SP. Mimino throws a Portable Defender that temporarily sticks to the target. Casting this skill returns 50 SP and temporarily changes the battle skill to MOVE 2 - Zone Purging.\nWhen the Portable Defender sticks to a target, casting the combo skill Concentrating Fusillade can enhance and set off the Portable Defender. The enhanced Portable Defender then explodes after a 1.5s delay to create an Armed DEF-Zone and deals massive Physical DMG and applies 1 stack of Vulnerability on enemies in a large area of effect (AOE).\nMOVE 2 - Zone Purging: Costs 50 SP. Mimino detonates the Portable Defender to create a Temp DEF-Zone, and deals Physical DMG and applies 1 stack of Vulnerability on enemies in a small AOE.\nOperators entering a Temp DEF-Zone or Armed DEF-Zone gain Protection and Physical Amp.\nIf the Portable Defender fails to hit an enemy, it will detonate quickly to deal Physical DMG and apply 1 stack of Vulnerability on enemies in a small AOE, and create a Temp DEF-Zone.\nAt level 12: SP Cost: 100; Portable Defender DMG Multiplier: 100%; Portable Defender Stagger: 10; Base Protection: 8%; Base Physical Amp: 7%; Enhanced Portable Defender DMG Multiplier: 200%; Enhanced Portable Defender Protection: 24%; Enhanced Portable Defender Physical Amp: 10%; TEMP DEF-Zone Duration (s): 3; Armed DEF-Zone Duration (s): 10."
+      },
+      {
+        "id": "combo-skill",
+        "label": "Combo Skill: Concentrating Fusillade",
+        "kind": "skill",
+        "does": [],
+        "gameText": "COMBO TRIGGER: When applying Lift, Knock Down, Solidification, or Immobilization on an enemy with a Portable Defender sticking on them.\nSKILL DESCRIPTION: Mimino lays down a continuous barrage with her \"Peacekeeper\" Rotary Guns to deal Physical DMG, then enhances and shoots down the Portable Defender sticking to the enemy.\nAt level 12: Cooldown: 21; DMG Multiplier: 320%; Stagger: 5; Ultimate Energy Gain: 10."
+      },
+      {
+        "id": "ultimate",
+        "label": "Ultimate: Direct LoS Firing",
+        "kind": "skill",
+        "does": [],
+        "gameText": "SKILL DESCRIPTION: Mimino charges forward and applies Force Lift and temporary Physical Susceptibility to targets in front of her. She then lays down a continuous barrage with her \"Peacekeeper\" Rotary Guns to deal Physical DMG. The attribute of Will increases the effect of the said Physical Susceptibility.\nAt level 12: Ultimate Energy Cost: 130; DMG Multiplier: 1320%; Stagger: 15; Base Physical Susceptibility: 10%; Duration (s): 12; Susceptibility Increase per Will: 0.02%; Max Susceptibility from Will: 12%."
+      },
+      {
+        "id": "talent-pre-ops-mobilization",
+        "label": "Talent: Pre-Ops Mobilization (Elite 2)",
+        "kind": "core",
+        "does": [],
+        "gameText": "Entering the Temp DEF-Zone and Armed DEF-Zone grants the controlled operator an additional Stamina Regeneration +25%."
+      },
+      {
+        "id": "talent-expertise-honing",
+        "label": "Talent: Expertise Honing (Elite 3)",
+        "kind": "core",
+        "does": [],
+        "gameText": "Temp DEF-Zone and Armed DEF-Zone grant Protection with +8% bonus. After an operator leaves the Temp DEF-Zone or Armed DEF-Zone, DEF-Zone effects will persist for 1.0s."
+      },
+      {
+        "id": "talent-forged",
+        "label": "Talent: Forged (Elite 4)",
+        "kind": "core",
+        "does": [],
+        "gameText": "Operator Strength +20."
+      },
+      {
+        "id": "potential-1",
+        "label": "Potential 1: Armament Prep",
+        "kind": "potential",
+        "unlock": {
+          "potential": 1
+        },
+        "does": [],
+        "gameText": "Talent Pre-Ops Mobilization improved: Stamina Regeneration is further increased by+5%."
+      },
+      {
+        "id": "potential-2",
+        "label": "Potential 2: Military Training",
+        "kind": "potential",
+        "unlock": {
+          "potential": 2
+        },
+        "does": [],
+        "gameText": "Strength +15, Physical DMG Dealt +8%."
+      },
+      {
+        "id": "potential-3",
+        "label": "Potential 3: Parametric Correction",
+        "kind": "potential",
+        "unlock": {
+          "potential": 3
+        },
+        "does": [],
+        "gameText": "Combo skill Concentrating Fusillade improved: Length of cooldown -2s. Enhanced Portable Defender DMG Multiplier and Armed DEF-Zone Protection effects are increased to 1.25 times the original."
+      },
+      {
+        "id": "potential-4",
+        "label": "Potential 4: Artillery Scheduling",
+        "kind": "potential",
+        "unlock": {
+          "potential": 4
+        },
+        "does": [],
+        "gameText": "Ultimate Direct LoS Firing improved: Ultimate Energy Cost -10%."
+      },
+      {
+        "id": "potential-5",
+        "label": "Potential 5: Continuous Suppression",
+        "kind": "potential",
+        "unlock": {
+          "potential": 5
+        },
+        "does": [],
+        "gameText": "Ultimate Direct LoS Firing improved: DMG Multiplier and Physical Susceptibility effects applied are increased to 1.1 times the original."
+      }
+    ]
+  },
+  {
     "characterId": "chr_kay",
     "source": "endfield.wiki.gg/wiki/Kay (CC BY-SA 4.0)",
     "version": "wiki revision 81000",

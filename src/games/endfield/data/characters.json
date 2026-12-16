@@ -380,6 +380,16 @@
     "source": "endfield.wiki.gg (CC BY-SA)"
   },
   {
+    "id": "chr_0039_mimino",
+    "name": "Mimino",
+    "rarity": "mid",
+    "element": "physical",
+    "role": "supporter",
+    "art": "https://endfield.wiki.gg/images/Mimino_Splash_Art.png",
+    "portrait": "https://endfield.wiki.gg/images/Mimino_icon.png",
+    "source": "endfield.wiki.gg (CC BY-SA)"
+  },
+  {
     "id": "chr_kay",
     "name": "Kay",
     "rarity": "top",
