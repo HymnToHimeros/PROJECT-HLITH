@@ -586,7 +586,7 @@
    }
   ],
   "source": "endfield.wiki.gg/wiki/Forgeborn_Scathe (CC BY-SA 4.0)",
-  "version": "wiki revision 67091"
+  "version": "wiki revision 83907"
  },
  {
   "weapon": "Former Finery",
@@ -718,7 +718,7 @@
    }
   ],
   "source": "endfield.wiki.gg/wiki/Grand_Vision (CC BY-SA 4.0)",
-  "version": "wiki revision 61894"
+  "version": "wiki revision 83908"
  },
  {
   "weapon": "Home Longing",
@@ -1533,13 +1533,13 @@
     "max": "Ultimate Gain Efficiency +37.14%"
    },
    {
-    "name": "Assult: N/A",
-    "rank1": "&#8211;",
-    "max": "&#8211;"
+    "name": "Assault: Total Support",
+    "rank1": "Secondary Attribute +5%. When the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +6.5% for 20.00s. This effect cannot stack.",
+    "max": "Secondary Attribute +14%. When the wielder applies Vulnerability or Arts Infliction on the enemy, the entire team gains Physical DMG and Arts DMG Dealt +18.2% for 20.00s. This effect cannot stack."
    }
   ],
   "source": "endfield.wiki.gg/wiki/Star_of_Tomorrow (CC BY-SA 4.0)",
-  "version": "wiki revision 80864"
+  "version": "wiki revision 83906"
  },
  {
   "weapon": "Suffering's End",

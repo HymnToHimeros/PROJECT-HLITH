@@ -203,6 +203,12 @@
   "source": "endfield.wiki.gg/wiki/Purrchena (CC BY-SA 4.0)",
   "version": "wiki revision 65002"
  },
+ "chr_0039_mimino": {
+  "main": "Strength",
+  "secondary": "Will",
+  "source": "endfield.wiki.gg/wiki/Mimino (CC BY-SA 4.0)",
+  "version": "wiki revision 83942"
+ },
  "chr_argent-flow": {
   "main": "Will",
   "secondary": "Strength",
@@ -213,6 +219,6 @@
   "main": "Strength",
   "secondary": "Agility",
   "source": "endfield.wiki.gg/wiki/Kay (CC BY-SA 4.0)",
-  "version": "wiki revision 80861"
+  "version": "wiki revision 81000"
  }
 }
