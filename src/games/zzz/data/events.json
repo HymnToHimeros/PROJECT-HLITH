@@ -833,7 +833,7 @@
     "kind": "event",
     "start": "2026-12-02T03:00:00.000Z",
     "end": "2027-01-12T21:59:00.000Z",
-    "reward": null,
+    "reward": 120,
     "currency": "polychrome"
   },
   {
@@ -946,6 +946,20 @@
     "currency": "polychrome",
     "serverTime": {
       "base": 8,
+      "end": true
+    }
+  },
+  {
+    "id": "deadly-assault-2026-12-18",
+    "title": "Deadly Assault",
+    "kind": "endgame",
+    "start": "2026-12-17T20:00:00.000Z",
+    "end": "2026-12-31T19:59:59.000Z",
+    "reward": 300,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
       "end": true
     }
   },
