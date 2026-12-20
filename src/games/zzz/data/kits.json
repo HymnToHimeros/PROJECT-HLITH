@@ -12810,7 +12810,7 @@
   {
     "characterId": "1671",
     "source": "nanoka.cc",
-    "version": "3.5.3+21425291",
+    "version": "3.5.3+21449960",
     "beta": true,
     "skills": [
       {
@@ -12930,7 +12930,7 @@
         "label": "Additional Ability",
         "kind": "additional",
         "does": [],
-        "gameText": "When another character in your squad is an Attack character or shares the same Faction:\nWhen Cecilia enters combat and is the current active character, or when you switch to Cecilia while in-combat, if her Energy is below 70, it is immediately restored to 70. This effect can trigger once every 180s;\nWhen Cecilia's EX Special Attack 02 or EX Special Attack 01 hits an enemy, the target's Stun DMG Multiplier is increased by 20% for 50s. Repeated triggers reset the duration;\nWindswept effects applied by all squad members last 10s longer. When there is only 1 Wind character in your squad, it lasts an additional 10s. At this time, if Cecilia's initial CRIT Rate exceeds 50%, each percentage point above that increases her Anomaly Mastery by 1.8, up to a maximum increase of 90.\nWhen there are 2 or more Wind characters in your squad and an enemy is affected by Windswept applied by a squad member, if Cecilia's initial CRIT Rate exceeds 50%, each percentage point above that grants an additional 0.2% increase to the direct Wind DMG the enemy takes and to direct DMG of the attribute that triggered Contamination, up to a maximum additional increase of 10%."
+        "gameText": "When another character in your squad is an Attack character or shares the same Faction:\nWhen Cecilia enters combat and is the current active character, or when you switch to Cecilia while in-combat, if her Energy is below 80, it is immediately restored to 80. This effect can trigger once every 180s;\nWhen Cecilia's EX Special Attack 02 or EX Special Attack 01 hits an enemy, the target's Stun DMG Multiplier is increased by 20% for 50s. Repeated triggers reset the duration;\nWindswept effects applied by all squad members last 10s longer. When there is only 1 Wind character in your squad, it lasts an additional 10s. At this time, if Cecilia's initial CRIT Rate exceeds 50%, each percentage point above that increases her Anomaly Mastery by 1.8, up to a maximum increase of 90.\nWhen there are 2 or more Wind characters in your squad and an enemy is affected by Windswept applied by a squad member, if Cecilia's initial CRIT Rate exceeds 50%, each percentage point above that grants an additional 0.2% increase to the direct Wind DMG the enemy takes and to direct DMG of the attribute that triggered Contamination, up to a maximum additional increase of 10%."
       },
       {
         "id": "mindscape-1",
@@ -12997,7 +12997,7 @@
   {
     "characterId": "1691",
     "source": "nanoka.cc",
-    "version": "3.5.3+21425291",
+    "version": "3.5.3+21449960",
     "beta": true,
     "skills": [
       {
@@ -13005,28 +13005,28 @@
         "label": "Basic Attack",
         "kind": "skill",
         "does": [],
-        "gameText": "Press [Basic Attack button] to activate:\nLaunches up to three forward attacks, dealing Ice DMG. Entering the third attack triggers Flying State.\nWhen the third attack hits an enemy, Hugie restores HP equal to 10% of her Max HP.\nHugie is invulnerable during the third attack.\nWhen Hugie uses Dodge, Dash Attack, or Dodge Counter during Basic Attack, the combo count of Basic Attack will not be interrupted."
+        "gameText": "Press [Basic Attack button] to activate:\nLaunches up to three forward attacks, dealing Ice DMG. Entering the third attack triggers [term 1000068, not named in the game files].\nWhen the third attack hits an enemy, Hugie restores HP equal to 10% of her Max HP.\nHugie is invulnerable during the third attack.\nWhen Hugie uses Dodge, Dash Attack, or Dodge Counter during Basic Attack, the combo count of Basic Attack will not be interrupted."
       },
       {
         "id": "skill-dodge",
         "label": "Dodge",
         "kind": "skill",
         "does": [],
-        "gameText": "Press [Dodge button] to activate:\nQuick dash dodge;\nReplaced by an aerial dodge while in Flying State;\nCharacter is invulnerable while using this skill."
+        "gameText": "Press [Dodge button] to activate:\nQuick dash dodge;\nReplaced by an aerial dodge while in [term 1000068, not named in the game files];\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-dash-attack",
         "label": "Dash Attack",
         "kind": "skill",
         "does": [],
-        "gameText": "When not in Flying State, after a dodge, press [Basic Attack button] to activate:\nLaunches an attack forward, dealing Ice DMG. Hold [Basic Attack button] to extend the skill's duration."
+        "gameText": "When not in [term 1000068, not named in the game files], after a dodge, press [Basic Attack button] to activate:\nLaunches an attack forward, dealing Ice DMG. Hold [Basic Attack button] to extend the skill's duration."
       },
       {
         "id": "skill-dodge-counter",
         "label": "Dodge Counter",
         "kind": "skill",
         "does": [],
-        "gameText": "When you trigger Perfect Dodge via Dodge, press [Basic Attack button] to activate:\nLaunch an attack on the area ahead, dealing Ice DMG.\nWhile in Flying State, this is replaced with an aerial Dodge Counter, launching an attack on the area ahead, dealing Ice DMG.\nCharacter is invulnerable while using this skill."
+        "gameText": "When you trigger Perfect Dodge via Dodge, press [Basic Attack button] to activate:\nLaunch an attack on the area ahead, dealing Ice DMG.\nWhile in [term 1000068, not named in the game files], this is replaced with an aerial Dodge Counter, launching an attack on the area ahead, dealing Ice DMG.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-special-attack-ground",
@@ -13040,70 +13040,70 @@
         "label": "Special Attack: Aerial",
         "kind": "skill",
         "does": [],
-        "gameText": "Tap [Special Attack button] while in Flying State to activate:\nLaunch a Dash Attack forward, dealing Ice DMG. Restores a small amount of HP on hit."
+        "gameText": "Tap [Special Attack button] while in [term 1000068, not named in the game files] to activate:\nLaunch a Dash Attack forward, dealing Ice DMG. Restores a small amount of HP on hit."
       },
       {
         "id": "skill-special-attack-liftoff",
         "label": "Special Attack: Liftoff",
         "kind": "skill",
         "does": [],
-        "gameText": "Automatically activates at the end of EX Special Attack: Aerial ALT Attack:\nReturns to Flying State via a paper doll substitute;\nCharacter is invulnerable while using this skill;\nThis effect can trigger once every 15s."
+        "gameText": "Automatically activates at the end of EX Special Attack: Aerial ALT Attack:\nReturns to [term 1000068, not named in the game files] via a paper doll substitute;\nCharacter is invulnerable while using this skill;\nThis effect can trigger once every 15s."
       },
       {
         "id": "skill-ex-special-attack-ground",
         "label": "EX Special Attack: Ground",
         "kind": "skill",
         "does": [],
-        "gameText": "When Adrenaline is sufficient, press [EX Special Attack button] to activate:\nHugie enters Flying State, gains 1 Combo, launches an attack forward to deal Ice DMG, and restores HP equal to 30% of her Max HP;\nWhen the skill ends, Hugie gains 3 stacks of Heat. Repeatedly press [Basic Attack button], or hold [Basic Attack button] while Combo is below its cap, to consume 1 stack of Heat and automatically continue the combo;\nIf Hugie has at least 1 stack of Heat and her Combo is below its cap, switching her off-field with [Switch button] during EX Special Attack: Aerial ALT Attack consumes 1 stack of Heat to automatically launch the next attack;\nDuring this skill, Hugie is treated as being in Flying State;\nCharacter is invulnerable while using this skill."
+        "gameText": "When Adrenaline is sufficient, press [EX Special Attack button] to activate:\nHugie enters [term 1000068, not named in the game files], gains 1 [term 1000066, not named in the game files], launches an attack forward to deal Ice DMG, and restores HP equal to 30% of her Max HP;\nWhen the skill ends, Hugie gains 3 stacks of [term 1000069, not named in the game files]. Repeatedly press [Basic Attack button], or hold [Basic Attack button] while Combo is below its cap, to consume 1 stack of Heat and automatically continue the combo;\nIf Hugie has at least 1 stack of Heat and her Combo is below its cap, switching her off-field with [Switch button] during EX Special Attack: Aerial ALT Attack consumes 1 stack of Heat to automatically launch the next attack;\nDuring this skill, Hugie is treated as being in Flying State;\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-ex-special-attack-aerial",
         "label": "EX Special Attack: Aerial",
         "kind": "skill",
         "does": [],
-        "gameText": "In Flying State, when Adrenaline is sufficient, press [EX Special Attack button] to launch:\nGain 1 Combo points, launch an aerial attack, deal Ice DMG, and restore HP equal to 30% of Max HP;\nWhen the skill ends, Hugie gains 3 stacks of Heat. Hold or press [Basic Attack button] to consume 1 stack of Heat and automatically continue the combo;\nIf Hugie has at least 1 stack of Heat and her Combo is below its cap, switching her off-field with [Switch button] during EX Special Attack: Aerial ALT Attack consumes 1 stack of Heat to automatically launch the next attack;\nTreated as Flying State during this skill;\nDuring EX Special Attack: Aerial ALT Attack, when Adrenaline is sufficient, pressing [EX Special Attack button] at the right opportunity lets Hugie quickly activate EX Special Attack: Aerial;\nCharacter is invulnerable while using this skill."
+        "gameText": "In [term 1000068, not named in the game files], when Adrenaline is sufficient, press [EX Special Attack button] to launch:\nGain 1 [term 1000066, not named in the game files] points, launch an aerial attack, deal Ice DMG, and restore HP equal to 30% of Max HP;\nWhen the skill ends, Hugie gains 3 stacks of [term 1000069, not named in the game files]. Repeatedly press [Basic Attack button], or hold [Basic Attack button] while Combo is below its cap, to consume 1 stack of Heat and automatically continue the combo;\nIf Hugie has at least 1 stack of Heat and her Combo is below its cap, switching her off-field with [Switch button] during EX Special Attack: Aerial ALT Attack consumes 1 stack of Heat to automatically launch the next attack;\nTreated as Flying State during this skill;\nDuring EX Special Attack: Aerial ALT Attack, when Adrenaline is sufficient, pressing [EX Special Attack button] at the right opportunity lets Hugie quickly activate EX Special Attack: Aerial;\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-ex-special-attack-aerial-alt-attack",
         "label": "EX Special Attack: Aerial ALT Attack",
         "kind": "skill",
         "does": [],
-        "gameText": "While in Flying State with HP above 30%, press [Basic Attack button] to activate:\nConsume HP equal to 10% of own Max HP to launch up to three aerial attacks, dealing Ice DMG.\nPress [Basic Attack button] at the right moment, or switch to off field with [Switch button], to trigger a combo and consume HP equal to 10% of own Max HP to launch the next attack. If the combo fails, Hugie exits Flying State upon fully landing.\nWhile in-combat with HP above 30%, activating the first attack or successfully triggering a combo grants 1 Combo point.\nWhen HP is at or below 30%, activating the first attack will instead activate Special Attack: Aerial.\nCharacter is considered in Flying State during this skill, and exits Flying State when the skill ends.\nCharacter is invulnerable while using this skill."
+        "gameText": "While in [term 1000068, not named in the game files] with HP above 30%, press [Basic Attack button] to activate:\nConsume HP equal to 10% of own Max HP to launch up to three aerial attacks, dealing Ice DMG.\nPress [Basic Attack button] at the right moment, or switch to off field with [Switch button], to trigger a combo and consume HP equal to 10% of own Max HP to launch the next attack. If the combo fails, Hugie exits Flying State upon fully landing.\nWhile in-combat with HP above 30%, activating the first attack or successfully triggering a combo grants 1 [term 1000066, not named in the game files] point.\nWhen HP is at or below 30%, activating the first attack will instead activate Special Attack: Aerial.\nCharacter is considered in Flying State during this skill, and exits Flying State when the skill ends.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-ex-special-attack-finishing-move",
         "label": "EX Special Attack: Finishing Move",
         "kind": "skill",
         "does": [],
-        "gameText": "When Combo reaches its max, hold [Basic Attack button] to activate:\nConsumes all Combo to launch an AoE attack forward, dealing Ice DMG;\nKeep holding [Basic Attack button] and release at just the right moment to consume HP equal to 10% of your Max HP and automatically activate EX Special Attack: Finishing Move ALT Attack. If in-combat, gain 1 Combo;\nUpon activating this skill, restore HP equal to 10% of your Max HP;\nDuring this skill, you are considered in Flying State; exiting Flying State when the skill ends;\nCharacter is invulnerable while using this skill."
+        "gameText": "When [term 1000066, not named in the game files] reaches its max, hold [Basic Attack button] to activate:\nConsumes all Combo to launch an AoE attack forward, dealing Ice DMG;\nKeep holding [Basic Attack button] and release at just the right moment to consume HP equal to 10% of your Max HP and automatically activate EX Special Attack: Finishing Move ALT Attack. If in-combat, gain 1 Combo;\nUpon activating this skill, restore HP equal to 10% of your Max HP;\nDuring this skill, you are considered in [term 1000068, not named in the game files]; exiting Flying State when the skill ends;\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-ex-special-attack-enhanced-finishing-move",
         "label": "EX Special Attack: Enhanced Finishing Move",
         "kind": "skill",
         "does": [],
-        "gameText": "When Enhanced Combo reaches its limit, hold [Basic Attack button] to activate:\nConsumes all Enhanced Combo to unleash a forward area attack, dealing Ice DMG;\nKeep holding [Basic Attack button] and release at the right moment to consume HP equal to 10% of your Max HP and automatically activate EX Special Attack: Finishing Move ALT Attack. If in-combat, gain 1 point of Combo;\nUpon activating this skill, restore HP equal to 10% of your Max HP;\nDuring this skill, you are considered in Flying State. Flying State ends when the skill finishes;\nCharacter is invulnerable while using this skill."
+        "gameText": "When [term 1000067, not named in the game files] reaches its limit, hold [Basic Attack button] to activate:\nConsumes all Enhanced Combo to unleash a forward area attack, dealing Ice DMG;\nKeep holding [Basic Attack button] and release at the right moment to consume HP equal to 10% of your Max HP and automatically activate EX Special Attack: Finishing Move ALT Attack. If in-combat, gain 1 point of [term 1000066, not named in the game files];\nUpon activating this skill, restore HP equal to 10% of your Max HP;\nDuring this skill, you are considered in [term 1000068, not named in the game files]. Flying State ends when the skill finishes;\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-ex-special-attack-finishing-move-alt-attack",
         "label": "EX Special Attack: Finishing Move ALT Attack",
         "kind": "skill",
         "does": [],
-        "gameText": "While using EX Special Attack: Finishing Move or EX Special Attack: Enhanced Finishing Move, if HP is above 30%, hold [Basic Attack button] and release at the opportunity, or switch to off field via [Switch button], to consume HP equal to 10% of Max HP and activate:\nHugie enters Flying State, launching a forward AoE attack that deals Ice DMG;\nDuring this skill, Hugie is considered in Flying State;\nCharacter is invulnerable while using this skill."
+        "gameText": "While using EX Special Attack: Finishing Move or EX Special Attack: Enhanced Finishing Move, if HP is above 30%, hold [Basic Attack button] and release at the opportunity to consume HP equal to 10% of Max HP and activate:\nHugie enters [term 1000068, not named in the game files], launching a forward AoE attack that deals Ice DMG;\nDuring this skill, Hugie is considered in Flying State;\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-chain-attack",
         "label": "Chain Attack",
         "kind": "skill",
         "does": [],
-        "gameText": "When Chain Attack is triggered, select the corresponding Character to activate:\nHugie enters Flying State and unleashes a Dash Attack, dealing Ice DMG;\nTreated as being in Flying State during this skill;\nCharacter is invulnerable while using this skill."
+        "gameText": "When Chain Attack is triggered, select the corresponding Character to activate:\nHugie enters [term 1000068, not named in the game files] and unleashes a Dash Attack, dealing Ice DMG;\nTreated as being in Flying State during this skill;\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-ultimate",
         "label": "Ultimate",
         "kind": "skill",
         "does": [],
-        "gameText": "When Decibel Rating is at Maximum, press [Ultimate button] to activate:\nHugie enters Flying State and summons paper dolls to trap the target, dealing Ice DMG.\nUpon activating this skill, Hugie records the current Combo count and gains 6 points of Enhanced Combo. Consuming Enhanced Combo lets Hugie activate EX Special Attack: Enhanced Finishing Move and refund the previously recorded Combo points.\nWhen the skill ends, Hugie gains 3 stacks of Heat. Hold or press [Basic Attack button] to consume 1 stack of Heat and perform an automatic combo, also gaining 2 stacks of Confirmation. The next 2 uses of EX Special Attack: Aerial ALT Attack or EX Special Attack: Finishing Move ALT Attack grant Combo increased to 3 points, ignore the current HP limit, and do not consume HP.\nCharacter is invulnerable while using this skill."
+        "gameText": "When Decibel Rating is at Maximum, press [Ultimate button] to activate:\nHugie enters [term 1000068, not named in the game files] and summons paper dolls to trap the target, dealing Ice DMG.\nUpon activating this skill, Hugie records the current [term 1000066, not named in the game files] count and gains 6 points of [term 1000067, not named in the game files]. Consuming Enhanced Combo lets Hugie activate EX Special Attack: Enhanced Finishing Move and refund the previously recorded Combo points.\nWhen the skill ends, Hugie gains 3 stacks of [term 1000069, not named in the game files] and 2 stacks of [term 1000070, not named in the game files]. The next 2 uses of EX Special Attack: Aerial ALT Attack or EX Special Attack: Finishing Move ALT Attack grant Combo increased to 3 points, ignore the current HP limit, and do not consume HP.\nCharacter is invulnerable while using this skill."
       },
       {
         "id": "skill-quick-assist",
@@ -13135,14 +13135,14 @@
       },
       {
         "id": "core-passive",
-        "label": "Core Passive: (Core Skill level 7)",
+        "label": "Core Passive (Core Skill level 7)",
         "kind": "core",
         "does": [],
-        "gameText": "Hugie gains additional Sheer Force based on her Max HP, increasing Sheer Force by 0.1 for every 1 point of Max HP;\nAll Ice DMG dealt by Hugie's skills is Sheer DMG, ignoring enemy DEF and using Sheer Force as the skill's DMG Multiplier;\nWhen Hugie's initial HP is higher than 11,500, every 400 points of HP above that increases her CRIT Rate by 2%. When initial Max HP reaches 19,500, the effect reaches its maximum, increasing CRIT Rate by 40%.\nHugie gains Combo when using certain skills. When Combo reaches its cap, hold [Basic Attack button] to consume all Combo and unleash EX Special Attack: Finishing Move;\nIf Hugie fails to continue combos during EX Special Attack: Aerial ALT Attack, she will automatically use Special Attack: Liftoff. This effect can trigger no more than once in 15s;\nWhen Hugie is swapped to the backline in Flying State, Flying State is retained. When you press [Switch button] to switch Hugie from off-field to on-field while in-combat, she will automatically use Entry Skill, which is treated as Quick Assist. If Hugie is off-field in Flying State and enters via Defensive Assist, then after Defensive Assist ends or Assist Follow-Up is used, she will automatically use Special Attack: Liftoff when the skill ends;\nWhen Hugie's HP is at or below 30%, she immediately gains a shield equal to 10% of her Max HP, lasting 60 seconds. This effect can trigger no more than once in 60s; When Hugie is off-field and in-combat, if her HP is below 55%, she restores 5% of her Max HP per second."
+        "gameText": "Hugie gains additional Sheer Force based on her Max HP, increasing Sheer Force by 0.1 for every 1 point of Max HP;\nAll Ice DMG dealt by Hugie's skills is Sheer DMG, ignoring enemy DEF and using Sheer Force as the skill's DMG Multiplier;\nWhen Hugie's initial HP is higher than 11,500, every 400 points of HP above that increases her CRIT Rate by 2%. When initial Max HP reaches 19,500, the effect reaches its maximum, increasing CRIT Rate by 40%.\nHugie gains [term 1000066, not named in the game files] when using certain skills. When Combo reaches its cap, hold [Basic Attack button] to consume all Combo and unleash EX Special Attack: Finishing Move;\nIf Hugie fails to continue combos during EX Special Attack: Aerial ALT Attack, she will automatically use Special Attack: Liftoff. This effect can trigger no more than once in 15s;\nWhen Hugie is swapped to the backline in [term 1000068, not named in the game files], Flying State is retained. When you press [Switch button] to switch Hugie from off-field to on-field while in-combat, she will automatically use Entry Skill, which is treated as Quick Assist. If Hugie is off-field in Flying State and enters via Defensive Assist, then after Defensive Assist ends or Assist Follow-Up is used, she will automatically use Special Attack: Liftoff when the skill ends;\nWhen Hugie's HP is at or below 30%, she immediately gains a shield equal to 10% of her Max HP, lasting 60 seconds. This effect can trigger no more than once in 60s; When Hugie is off-field and in-combat, if her HP is below 55%, she restores 5% of her Max HP per second."
       },
       {
         "id": "additional-ability",
-        "label": "Additional Ability:",
+        "label": "Additional Ability",
         "kind": "additional",
         "does": [],
         "gameText": "When another character in your squad is a Support or Stun character or shares Hugie's Faction:\nHugie's Ice DMG increases by 20%.\nWhen Hugie hits an enemy with EX Special Attack: Aerial ALT Attack, EX Special Attack: Finishing Move ALT Attack, or Entry Skill, she recovers 200 Decibels. This effect can trigger once every 20s."
@@ -13205,7 +13205,7 @@
           "dupes": 6
         },
         "does": [],
-        "gameText": "Hugie's Sheer DMG increases by 10%;\nAll Combo points Hugie gains are converted into Enhanced Combo, and casting EX Special Attack: Finishing Move upgrades it to EX Special Attack: Enhanced Finishing Move."
+        "gameText": "All Combo points Hugie gains are converted into Enhanced Combo, and when she uses EX Special Attack: Finishing Move it is upgraded to EX Special Attack: Enhanced Finishing Move."
       }
     ]
   }

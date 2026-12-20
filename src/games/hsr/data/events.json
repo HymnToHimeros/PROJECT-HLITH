@@ -581,5 +581,19 @@
     "reward": 10,
     "currency": "special-pass",
     "loginDays": 7
+  },
+  {
+    "id": "planar-fissure-2027-01-04",
+    "title": "Planar Fissure",
+    "kind": "bonus",
+    "start": "2027-01-03T20:00:00.000Z",
+    "end": "2027-01-17T19:59:59.000Z",
+    "reward": 0,
+    "currency": "stellar-jade",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
   }
 ]
