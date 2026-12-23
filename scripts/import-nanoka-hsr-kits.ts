@@ -12,7 +12,7 @@
  * skill tree's max level: Basic ATK 6, others 10); Trace and Eidolon numbers are
  * fixed. Markup becomes plain text; anything unrecognised stops the script.
  */
-import { writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { notLiveIds, shownName } from './kits/names.ts';
 import { stripTags } from '../src/core/text/markup.ts';
@@ -20,6 +20,7 @@ import { stripTags } from '../src/core/text/markup.ts';
 const ROOT = resolve(import.meta.dirname, '..');
 const BASE = 'https://static.nanoka.cc/hsr';
 const MANIFEST = 'https://static.nanoka.cc/manifest.json';
+const KITS = resolve(ROOT, 'src/games/hsr/data/kits.json');
 
 const GROUPS: Record<string, string[]> = {
   // Three well-known teams, used as worked examples in docs/logic/hsr-theory.md:
@@ -35,9 +36,9 @@ const GROUPS: Record<string, string[]> = {
   // Nihility.
   E: ['1004', '1005', '1108', '1111', '1210', '1225', '1307', '1321', '1406', '1410', '1507'],
   // Destruction.
-  F: ['1008', '1014', '1107', '1109', '1205', '1212', '1213', '1214', '1221', '1312', '1404', '1408', '1509', '8001', '8002'],
+  F: ['1008', '1014', '1107', '1109', '1205', '1212', '1213', '1214', '1221', '1312', '1404', '1408', '1509', '1514', '8001', '8002'],
   // Harmony.
-  G: ['1009', '1101', '1202', '1207', '1215', '1306', '1313', '1403', '1412'],
+  G: ['1009', '1101', '1202', '1207', '1215', '1306', '1313', '1403', '1412', '1515'],
   // Remembrance.
   H: ['1402', '1407', '1409', '1413', '1415', '1512', '8007', '8008'],
   // Elation.
@@ -223,8 +224,10 @@ const live = await getJson<Record<string, unknown>>(`${BASE}/${manifest.hsr.live
 const latest = await getJson<Record<string, unknown>>(`${BASE}/${manifest.hsr.latest}/character.json`);
 // Leaks (T39): every character in the newest build that the live game doesn't have yet gets its beta kit text on each run.
 const leaks = notLiveIds(latest, live);
+// A leak that comes out keeps its kit text: every character we already hold a kit for is read again (Ellen, Astra Yao, 4.8).
+const held = existsSync(KITS) ? (JSON.parse(readFileSync(KITS, 'utf8')) as { characterId: string }[]).map((k) => k.characterId) : [];
 const details: { id: string; version: string; released: boolean; d: Detail }[] = [];
-for (const id of new Set([...Object.values(GROUPS).flat(), ...leaks])) {
+for (const id of new Set([...Object.values(GROUPS).flat(), ...leaks, ...held.filter((id) => id in live || id in latest)])) {
   const released = id in live;
   if (!released && !(id in latest)) throw new Error(`Group character ${id} is not in nanoka.cc's HSR lists.`);
   const version = released ? manifest.hsr.live : manifest.hsr.latest;
@@ -241,5 +244,5 @@ for (const { id, version, released, d } of details) {
   kits.push(released ? kit : { ...kit, beta: true });
 }
 kits.sort((a, b) => Number(a.characterId) - Number(b.characterId));
-writeFileSync(resolve(ROOT, 'src/games/hsr/data/kits.json'), `${JSON.stringify(kits, null, 2)}\n`);
+writeFileSync(KITS, `${JSON.stringify(kits, null, 2)}\n`);
 console.log(`hsr: kit text for ${kits.length} characters (groups ${Object.keys(GROUPS).join(', ')}; leaks ${leaks.join(', ') || 'none'})`);
