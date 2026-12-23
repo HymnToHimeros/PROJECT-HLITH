@@ -16,6 +16,7 @@ import { groupF } from './sheet/groupF';
 import { groupG } from './sheet/groupG';
 import { groupH } from './sheet/groupH';
 import { groupI } from './sheet/groupI';
+import { groupJ } from './sheet/groupJ';
 import type { CharacterSheet, Element, Path, WeaponSheet } from './types';
 import { WEAPON_SHEETS } from './weapons';
 import { weaponPiece } from './check';
@@ -24,7 +25,7 @@ import { weaponPiece } from './check';
 export const KITS: Kit[] = withSignatureWeapons(kitsJson as Kit[], weapons as Weapon[], 'Light Cone');
 
 /** Every character read so far, group by group. */
-export const SHEETS: CharacterSheet[] = [...groupA, ...groupB, ...groupC, ...groupD, ...groupE, ...groupF, ...groupG, ...groupH, ...groupI];
+export const SHEETS: CharacterSheet[] = [...groupA, ...groupB, ...groupC, ...groupD, ...groupE, ...groupF, ...groupG, ...groupH, ...groupI, ...groupJ];
 
 /** The page's character of a game team (`game-<id>-<n>`). */
 export const pageOf = (team: TeamPreset) => /^game-(\d+)-/.exec(team.id)?.[1];
