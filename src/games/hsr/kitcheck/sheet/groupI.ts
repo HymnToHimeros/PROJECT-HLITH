@@ -658,7 +658,7 @@ export const aeonAha: CharacterSheet = {
     },
     {
       id: 'elation-debt',
-      piece: 'skill-talent-the-true-story-of-aha',
+      piece: 'skill-aeonic-authority-the-true-story-of-aha',
       quote: 'When Aeon ★ Aha or a teammate deals DMG, additionally applies the "Elation Debt" effect onto the enemy target, equal to 25% of their HP loss.',
       tag: 'Enemy: "Elation Debt" from all DMG',
       gives: [{ stat: 'extra-dmg', amount: '25% of HP lost, stored as "Elation Debt" (up to 10% of Max HP)' }],
