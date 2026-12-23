@@ -30,7 +30,7 @@ dealer. A higher count means more connects, not more damage.
 | Who someone is | specialty, attribute, faction | **path, element** |
 | Who carries | the specialty decides | the **kit** decides: only characters whose sheet has damage notes can carry |
 | What limits a buff | attribute, specialty, position | element, path and **damage kind** ("Follow-Up ATK DMG", "Break DMG", "Ultimate DMG", DoT) |
-| Events | Quick Assist, Chain Attack, Ultimate, Ether Veil | Follow-Up ATK, summon/memosprite attack, debuff, DoT, HP loss, Elation Skill, extra turn |
+| Events | Quick Assist, Chain Attack, Ultimate, Ether Veil | Follow-Up ATK, summon/memosprite attack, debuff, DoT, HP loss, Elation Skill, extra turn, Aha Instant (decision 42) |
 | Upgrades | Mindscape 1–6, Agent Potential | **Eidolon 1–6**, the **Enhanced** kit (Traces count as unlocked) |
 | Weak fit | only for Rupture, Armorer, Anomaly | for **every** damage dealer: four slots, each must bring something |
 | Extra | | ~~Sustain check~~ withdrawn: a team does not need a healer or shield (decision 32) |
@@ -71,7 +71,7 @@ dealer. A higher count means more connects, not more damage.
 | 2 | What does it give? | The stat and the kit's own number. |
 | 3 | Who gets it? | self · all allies · teammates (all allies but the owner) · one chosen ally (the player picks the damage dealer) · the enemy (debuffs). |
 | 4 | Any limits? | Element, path, **damage kind**. |
-| 5 | Event? | **Causes**: the kit makes it happen on purpose (Follow-Up ATK, summon or memosprite attack, a debuff, DoT, allies' HP loss, Elation Skill, extra turn). A plain Basic ATK, Skill or Ultimate is never an event. A character is marked as causing each kind at most once (their main source), so one kit can't chain three times for the same thing. **Reacts**: the kit does something when someone makes that event, and says whose: their own only, teammates, or any ally / any unit. |
+| 5 | Event? | **Causes**: the kit makes it happen on purpose (Follow-Up ATK, summon or memosprite attack, a debuff, DoT, allies' HP loss, Elation Skill, extra turn, Aha Instant). A plain Basic ATK, Skill or Ultimate is never an event. A character is marked as causing each kind at most once (their main source), so one kit can't chain three times for the same thing. **Reacts**: the kit does something when someone makes that event, and says whose: their own only, teammates, or any ally / any unit. |
 | 6 | Setup? | What must happen in the fight, or "nothing". |
 | 7 | Level, stacking? | Base, Trace (assumed unlocked), Eidolon 1–6, Enhanced. Two sources of the same named buff count once. Unclear text is "unverified": shown, never counted. |
 

@@ -6,8 +6,9 @@
  * - Elation DMG is damage kind 'elation'; the Elation stat is stat 'elation'.
  * - "Merrymakes Elation DMG" is read as DMG dealt, limited to Elation DMG.
  * - Gaining Punchline or using an Elation Skill is the 'elation-skill' event
- *   (Punchline is the team's shared pool that drives Elation Skills); giving
- *   Aha an extra turn ("Aha Instant") or an ally an extra turn is 'extra-turn'.
+ *   (Punchline is the team's shared pool that drives Elation Skills). Giving
+ *   Aha a turn ("Aha Instant") is 'aha-instant'; giving another ally an extra
+ *   turn is 'extra-turn' (hsr-decisions 42: the two never chain to each other).
  * - "When the Path of Elation ascends" (each Elation character's "Faces of
  *   Elation" trace, HSR 4.7): Aeon ★ Aha's own trace makes it ascend while Aha
  *   holds "Faces of Elation" (after their Ultimate), so those lines need Aha in
@@ -80,7 +81,7 @@ export const sparxie: CharacterSheet = {
       tag: 'Gains Punchline after Aha Instant',
       gives: [],
       to: 'self',
-      reacts: { event: 'extra-turn', from: 'any' },
+      reacts: { event: 'aha-instant', from: 'any' },
       setup: 'An Aha Instant ends.',
     },
     {
@@ -99,7 +100,7 @@ export const sparxie: CharacterSheet = {
       tag: 'Extra turn after Aha Instant',
       gives: [],
       to: 'self',
-      reacts: { event: 'extra-turn', from: 'any' },
+      reacts: { event: 'aha-instant', from: 'any' },
       setup: 'An Aha Instant ends.',
     },
     {
@@ -179,7 +180,7 @@ export const yaoGuang: CharacterSheet = {
       tag: 'Gives Aha an extra turn (Aha Instant)',
       gives: [],
       to: 'allies',
-      causes: 'extra-turn',
+      causes: 'aha-instant',
       setup: 'She uses her Ultimate.',
     },
     {
@@ -745,7 +746,7 @@ export const aeonAha: CharacterSheet = {
       tag: 'First Ultimate: Aha acts at once (Aha Instant)',
       gives: [],
       to: 'allies',
-      causes: 'extra-turn',
+      causes: 'aha-instant',
       setup: "Aha's first Ultimate.",
     },
     {

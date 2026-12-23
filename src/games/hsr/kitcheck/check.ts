@@ -286,6 +286,7 @@ export const EVENT_WORD: Record<GameEventKind, string> = {
   'hp-loss': 'HP loss for allies',
   'elation-skill': 'Elation Skill',
   'extra-turn': 'extra turn',
+  'aha-instant': 'Aha Instant (a turn for Aha)',
   'targets-ally': 'ability aimed at them',
 };
 

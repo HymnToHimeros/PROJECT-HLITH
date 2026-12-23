@@ -360,3 +360,24 @@ describe('HSR: the owner’s Team 1 (Aventurine • Waveflair, Mortenax Blade, A
     expect(x.percent).toBeGreaterThanOrEqual(65);
   });
 });
+
+describe('HSR: an Aha Instant is not any extra turn (hsr-decisions 42)', () => {
+  const e2 = { eidolon: () => 2, enhanced: () => undefined };
+  const runE2 = (...names: string[]) => {
+    const out = check(names.map(id), lib, e2, id(names[0] ?? ''));
+    if (!out.rated) throw new Error(out.why);
+    return out.best;
+  };
+
+  it("Sparxie + Ellen + Astra Yao: Ellen's extra turn for Astra Yao is no Aha Instant, so no chain to Sparxie's E1/E2", () => {
+    const r = runE2('Sparxie', 'Ellen', 'Astra Yao', 'Aventurine');
+    expect(r.lines.some((l) => l.kind === 'chain' && lib.names.get(l.who) === 'Ellen')).toBe(false);
+    const turn = r.lines.find((l) => lib.names.get(l.who) === 'Ellen' && /extra turn/.test(l.tag));
+    expect(turn?.points ?? 0).toBe(0);
+  });
+
+  it("Sparxie + Yao Guang: Aha's extra turn from Yao Guang's Ultimate is an Aha Instant, a real chain", () => {
+    const r = runE2('Sparxie', 'Yao Guang', 'Robin', 'Aventurine');
+    expect(has(r.lines, 'chain', 'Yao Guang', /Aha/)).toBe(true);
+  });
+});
