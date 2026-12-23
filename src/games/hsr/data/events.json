@@ -481,7 +481,7 @@
     "title": "Relic Recon",
     "kind": "event",
     "start": "2026-11-11T03:00:00.000Z",
-    "end": "2026-12-22T19:59:00.000Z",
+    "end": "2026-12-22T19:59:59.000Z",
     "reward": 0,
     "currency": "stellar-jade"
   },
@@ -550,7 +550,7 @@
     "title": "Realm of the Strange",
     "kind": "bonus",
     "start": "2026-12-10T20:00:00.000Z",
-    "end": "2026-12-22T19:59:00.000Z",
+    "end": "2026-12-22T19:59:59.000Z",
     "reward": 0,
     "currency": "stellar-jade",
     "serverTime": {
@@ -573,14 +573,41 @@
     }
   },
   {
+    "id": "en-nah-arcadia-symphony-2026-12-23",
+    "title": "\"En-nah\" Arcadia Symphony!",
+    "kind": "event",
+    "start": "2026-12-23T03:00:00.000Z",
+    "end": "2027-01-31T19:59:00.000Z",
+    "reward": null,
+    "currency": "stellar-jade"
+  },
+  {
     "id": "gift-of-odyssey-2026-12-23",
     "title": "Gift of Odyssey",
     "kind": "login",
     "start": "2026-12-23T03:00:00.000Z",
-    "end": "2027-01-31T19:59:00.000Z",
+    "end": "2027-01-30T19:59:00.000Z",
     "reward": 10,
     "currency": "special-pass",
+    "serverTime": {
+      "base": 8,
+      "end": true
+    },
     "loginDays": 7
+  },
+  {
+    "id": "apocalyptic-shadow-militant-celestial-2026-12-27",
+    "title": "Apocalyptic Shadow: Militant Celestial",
+    "kind": "endgame",
+    "start": "2026-12-27T20:00:00.000Z",
+    "end": "2027-02-07T19:59:00.000Z",
+    "reward": 800,
+    "currency": "stellar-jade",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
   },
   {
     "id": "planar-fissure-2027-01-04",
@@ -589,6 +616,47 @@
     "start": "2027-01-03T20:00:00.000Z",
     "end": "2027-01-17T19:59:59.000Z",
     "reward": 0,
+    "currency": "stellar-jade",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
+    "id": "pure-fiction-painted-mortal-realm-2027-01-10",
+    "title": "Pure Fiction: Painted Mortal Realm",
+    "kind": "endgame",
+    "start": "2027-01-10T20:00:00.000Z",
+    "end": "2027-02-21T19:59:00.000Z",
+    "reward": 800,
+    "currency": "stellar-jade",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
+    "id": "containment-starts-with-a-roll-2027-01-13",
+    "title": "Containment Starts With a Roll",
+    "kind": "event",
+    "start": "2027-01-13T04:00:00.000Z",
+    "end": "2027-01-31T19:59:00.000Z",
+    "reward": null,
+    "currency": "stellar-jade",
+    "serverTime": {
+      "base": 8,
+      "start": true
+    }
+  },
+  {
+    "id": "memory-of-chaos-lotus-of-afterlife-2027-01-24",
+    "title": "Memory of Chaos: Lotus of Afterlife",
+    "kind": "endgame",
+    "start": "2027-01-24T20:00:00.000Z",
+    "end": "2027-03-07T19:59:00.000Z",
+    "reward": 800,
     "currency": "stellar-jade",
     "serverTime": {
       "base": 8,
