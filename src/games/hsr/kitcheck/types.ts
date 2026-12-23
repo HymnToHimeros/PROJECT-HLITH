@@ -123,9 +123,11 @@ export interface Limits {
  * follow-up (a Follow-Up ATK) · summon-attack (a summon's or memosprite's attack) ·
  * debuff (inflicts a debuff on enemies) · dot (inflicts DoT: Burn, Shock, Bleed,
  * Wind Shear) · hp-loss (makes allies lose or consume HP) · elation-skill (an
- * Elation Skill / Punchline) · extra-turn (gives allies an extra turn or "Aha Instant").
+ * Elation Skill / Punchline) · extra-turn (gives an ally an extra turn) · aha-instant (gives Aha a turn: "Aha gains 1
+ * extra turn", "Aha's action advances by 100%"; Aha's turn is the "Aha Instant", hsr-decisions 42). Lines about
+ * "Aha Instant" react to aha-instant only, never to another ally's extra turn.
  */
-export type GameEventKind = 'follow-up' | 'summon-attack' | 'debuff' | 'dot' | 'hp-loss' | 'elation-skill' | 'extra-turn' | 'targets-ally';
+export type GameEventKind = 'follow-up' | 'summon-attack' | 'debuff' | 'dot' | 'hp-loss' | 'elation-skill' | 'extra-turn' | 'aha-instant' | 'targets-ally';
 // 'targets-ally' (T30): an ability aimed at one chosen ally. Never written on entries: every non-Eidolon entry given
 // to a chosen ally makes it (Sunday's, Cerydra's, Dan Heng • Permansor Terrae's Skill on the damage dealer).
 

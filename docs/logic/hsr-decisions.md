@@ -307,3 +307,16 @@ team size and order, and the owner's ZZZ method's own counting.
       summary, and LOGIC-CORE re-reads them.
     - Today the only leak with a sheet is Nihilux (Aeon ★ Aha), and it matches: no score changes.
 
+42. **An Aha Instant is its own event, not any extra turn (MANAGER, 2026-12-23).** Before, one "extra turn" event
+    stood for both, so Ellen giving Astra Yao an extra turn could chain to Sparxie's E1/E2 ("When Aha Instant
+    ends"), which is not real.
+    - **aha-instant**: the kit gives Aha a turn. Aha's turn is the Aha Instant: the Elation Skills are used in it
+      (Aeon ★ Aha: "Always gets used at the end of Aha Instant"). Today: Yao Guang's Ultimate ("Aha immediately gains
+      1 extra turn") and Aeon ★ Aha's E6 ("Aha's action advances by 100%").
+    - **extra-turn**: the kit gives another ally an extra turn. Today: Ellen (Astra Yao, with "Zoned In on Zero"),
+      Pearl (the "Aesthetic Archetype" with 4 Elation characters), Himeko • Nova (Trailblaze Companions; its condition
+      can't be checked, so it is never on).
+    - Lines that name the Aha Instant react to aha-instant only: Sparxie's E1 and E2, and the Light Cone Sneering.
+      No line reacts to extra-turn today; one that does takes only another ally's extra turn.
+    - A new line that gives a turn without saying whose isn't given either event: it stays "not read yet" until read.
+    - Test: Sparxie + Ellen + Astra Yao (E2) has no chain from Ellen; Sparxie + Yao Guang keeps its chain.

@@ -221,7 +221,7 @@ export const WEAPONS_ABUNDANCE_REMEMBRANCE_ELATION: WeaponSheet[] = [
         tag: 'Own +16% Elation during Aha Instant',
         gives: [{ stat: 'elation', amount: '+16%' }],
         to: 'self',
-        reacts: { event: 'extra-turn', from: 'any' },
+        reacts: { event: 'aha-instant', from: 'any' },
         setup: 'An Aha Instant is active.',
       },
     ],
