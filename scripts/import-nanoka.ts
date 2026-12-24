@@ -42,6 +42,7 @@ const HSR_PATH: Record<string, string> = {
   Priest: 'abundance',
   Memory: 'remembrance',
   Elation: 'elation',
+  Finality: 'finality',
 };
 const HSR_ELEMENT: Record<string, string> = {
   Physical: 'physical',
@@ -58,6 +59,7 @@ const HSR_PATH_LABEL: Record<string, string> = {
   harmony: 'Harmony',
   remembrance: 'Remembrance',
   elation: 'Elation',
+  finality: 'Finality',
 };
 
 // ZZZ: specialty and attribute codes. 204/300 confirmed by the agents' level-up

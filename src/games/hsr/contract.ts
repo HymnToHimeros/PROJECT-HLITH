@@ -56,6 +56,7 @@ export const hsr: GameContract = {
     { id: 'abundance', label: 'Abundance' },
     { id: 'remembrance', label: 'Remembrance' },
     { id: 'elation', label: 'Elation' },
+    { id: 'finality', label: 'Finality' },
   ],
   dupes: { prefix: 'E', name: 'Eidolon', max: 6 },
   potential: { name: 'Enhanced', max: 1 },
