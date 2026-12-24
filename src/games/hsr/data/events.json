@@ -596,6 +596,15 @@
     "loginDays": 7
   },
   {
+    "id": "intersecting-melodies-2026-12-23",
+    "title": "Intersecting Melodies",
+    "kind": "event",
+    "start": "2026-12-23T03:00:00.000Z",
+    "end": "2027-03-16T22:00:00.000Z",
+    "reward": 0,
+    "currency": "stellar-jade"
+  },
+  {
     "id": "apocalyptic-shadow-militant-celestial-2026-12-27",
     "title": "Apocalyptic Shadow: Militant Celestial",
     "kind": "endgame",

@@ -1001,6 +1001,32 @@
     "releasedAt": "2026-12-23T10:00:00.000Z"
   },
   {
+    "id": "1601",
+    "name": "Firefly • Afterflare",
+    "rarity": "top",
+    "element": "fire",
+    "role": "finality",
+    "art": "https://static.nanoka.cc/assets/hsr/avatardrawcard/1601.webp",
+    "portrait": "https://static.nanoka.cc/assets/hsr/avatarshopicon/1601.webp",
+    "source": "nanoka.cc",
+    "leak": {
+      "source": "nanoka.cc, game files of build 4.8.51 (live is 4.8)"
+    }
+  },
+  {
+    "id": "1602",
+    "name": "Watchmaker (Hearthlorn)",
+    "rarity": "top",
+    "element": "physical",
+    "role": "harmony",
+    "art": "https://static.nanoka.cc/assets/hsr/avatardrawcard/1602.webp",
+    "portrait": "https://static.nanoka.cc/assets/hsr/avatarshopicon/1602.webp",
+    "source": "nanoka.cc",
+    "leak": {
+      "source": "nanoka.cc, game files of build 4.8.51 (live is 4.8)"
+    }
+  },
+  {
     "id": "8001",
     "name": "Trailblazer · Destruction (Caelus)",
     "rarity": "top",
@@ -1109,5 +1135,31 @@
     "portrait": "https://static.nanoka.cc/assets/hsr/avataricon/avatar/8010.webp",
     "source": "nanoka.cc",
     "releasedAt": "2026-04-22T09:00:00.000Z"
+  },
+  {
+    "id": "8011",
+    "name": "Trailblazer · Finality (Caelus)",
+    "rarity": "top",
+    "element": "wind",
+    "role": "finality",
+    "art": "https://static.nanoka.cc/assets/hsr/avatardrawcard/8011.webp",
+    "portrait": "https://static.nanoka.cc/assets/hsr/avatarshopicon/8011.webp",
+    "source": "nanoka.cc",
+    "leak": {
+      "source": "nanoka.cc, game files of build 4.8.51 (live is 4.8)"
+    }
+  },
+  {
+    "id": "8012",
+    "name": "Trailblazer · Finality (Stelle)",
+    "rarity": "top",
+    "element": "wind",
+    "role": "finality",
+    "art": "https://static.nanoka.cc/assets/hsr/avatardrawcard/8012.webp",
+    "portrait": "https://static.nanoka.cc/assets/hsr/avatarshopicon/8012.webp",
+    "source": "nanoka.cc",
+    "leak": {
+      "source": "nanoka.cc, game files of build 4.8.51 (live is 4.8)"
+    }
   }
 ]

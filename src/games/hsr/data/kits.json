@@ -13895,6 +13895,303 @@
     ]
   },
   {
+    "characterId": "1601",
+    "source": "nanoka.cc",
+    "version": "4.8.51",
+    "skills": [
+      {
+        "id": "skill-basic-atk-a-cloudburst-of-blades",
+        "label": "Basic ATK: A Cloudburst of Blades (Lv. 6)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Deals Firefly • Afterflare's 100% Fire Contra-Break DMG to one designated enemy."
+      },
+      {
+        "id": "skill-skill-galaxy-lit-at-fingertips",
+        "label": "Skill: Galaxy Lit at Fingertips (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Deals 50% Firefly • Afterflare's Fire Contra-Break DMG to all enemies, then deals 5 instance(s) of DMG. Each instance reduces the Toughness of one random enemy by 5 and deals Firefly • Afterflare's 50.0% Fire Contra-Break DMG to them."
+      },
+      {
+        "id": "skill-ultimate-brave-souls-soar-with-me",
+        "label": "Ultimate: Brave Souls, Soar With Me (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Finality: Contra-Break: Unlocks this ability.\nDeals Firefly • Afterflare's 320% Fire Contra-Break DMG to all enemies, then deals 6 instance(s) of DMG. Each instance reduces the Toughness of the enemy target with the highest current HP by 5 and deals Firefly • Afterflare's 160.0% Fire Contra-Break DMG to them."
+      },
+      {
+        "id": "skill-talent-even-flame-fears-this-ardor",
+        "label": "Talent: Even Flame Fears This Ardor (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Finality: Contra-Break: Firefly • Afterflare's Skill is enhanced and she cannot use Basic ATK. Firefly • Afterflare's SPD increases by 60, CRIT Rate increases by 20.0%, and she gains \"Emberglow\" equal to 8.0% of allies' attack Toughness Reduction, up to a max of 20 point(s) of \"Emberglow\" during each action. When \"Emberglow\" reaches 100 point(s), her Ultimate can be activated. Firefly • Afterflare cannot gain \"Emberglow\" while using her Ultimate."
+      },
+      {
+        "id": "skill-talent-a-vow-that-never-fades",
+        "label": "Talent: A Vow That Never Fades (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When Firefly • Afterflare or Trailblazer: Finality uses their Ultimate, Firefly • Afterflare gains 1 \"Starwish.\"\nFinality: Contra-Break: When \"Starwish\" reaches 2 point(s), Firefly • Afterflare and Trailblazer: Finality launch a Joint Follow-Up ATK, consuming 2 \"Starwish\" to deal Firefly • Afterflare's 350.0% Fire Contra-Break DMG and Trailblazer: Finality's 250.0% Wind Contra-Break DMG to all enemies."
+      },
+      {
+        "id": "skill-technique-night-drapes-her-cool-on-me",
+        "label": "Technique: Night Drapes Her Cool on Me",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Enters the \"Revive\" state. Use again to exit this state. Using this Technique does not consume Technique Points. When Technique Points reach 0, exits this state and cannot use this Technique.\nIn the \"Revive\" state, enemies within a certain area cannot move. After normal enemies enter a certain area, consumes 1 Technique Point to immediately defeat them without entering battle.\nIf entering battle in the \"Revive\" state, deals Firefly • Afterflare's 20% Fire Contra-Break DMG to all enemies at the start of each wave."
+      },
+      {
+        "id": "skill-skill-until-i-become-light",
+        "label": "Skill: Until I Become Light (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Finality: Contra-Break: Unlocks this ability.\nDeals Firefly • Afterflare's 160% Fire Contra-Break DMG to all enemies, then deals 5 instance(s) of DMG. Each instance reduces the Toughness of the enemy target with the highest current HP by 5 and deals Firefly • Afterflare's 160% Fire Contra-Break DMG to them."
+      },
+      {
+        "id": "skill-finality-skill-glow-across-dusk-and-dawn",
+        "label": "Finality Skill: Glow Across Dusk and Dawn (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Activates Finality Chorus. During this time, all allies' Break Effect increases by 30.0%, and all enemies gain infinite stacks of Contra-Toughness. When an enemy target's Weakness is Broken or Contra-Break is triggered, they enter the \"Dreamward\" state.\nTargets in the \"Dreamward\" state have their recoverable Max Toughness reduced by 50% and SPD reduced by 20%. The \"Dreamward\" state is removed when Finality Chorus ends or when the enemy target changes phases."
+      },
+      {
+        "id": "skill-innate-trace-finality-s-chronocosm-noctilucence",
+        "label": "Innate Trace: Finality's Chronocosm: Noctilucence",
+        "kind": "skill",
+        "does": [],
+        "gameText": "During Finality Chorus, Firefly • Afterflare enters the Finality: Contra-Break state, Break DMG dealt by all allies is upgraded to Contra-Break DMG, and applies Contra-Toughness to all enemies.\nWhile Firefly • Afterflare is on the field, all allies' base Contra-Break DMG increases by 15.0%."
+      },
+      {
+        "id": "skill-finality-skill-life-calls-at-every-turn",
+        "label": "Finality Skill: Life Calls at Every Turn (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Outside of Finality Chorus, Firefly • Afterflare's Finality Energy Acquisition Rate increases by 100%. When allies attack, gain Finality Energy based on the attack's Toughness Reduction, gaining 20 Finality Energy for every 10 Toughness Reduction.\nThe max limit of Finality Energy is 1,000, and Finality Countdown has a base SPD of 70."
+      },
+      {
+        "id": "trace-selfhood-silhouette",
+        "label": "Trace: Selfhood Silhouette",
+        "kind": "trace",
+        "does": [],
+        "gameText": "Finality: Contra-Break: Whenever an ally reduces an enemy target's Toughness to 0 or triggers Contra-Break, Firefly • Afterflare gains 1 point(s) of \"Emberglow.\" If the target is an Elite enemy or higher, gains an additional 4 point(s) of \"Emberglow.\""
+      },
+      {
+        "id": "trace-gossamer-dream",
+        "label": "Trace: Gossamer Dream",
+        "kind": "trace",
+        "does": [],
+        "gameText": "The Contra-Break DMG multiplier dealt by ally characters to enemy targets in the Weakness Protected state increases to 250% of the original multiplier, and the amount of \"Emberglow\" gained from triggering the Talent increases by 100%."
+      },
+      {
+        "id": "trace-limpid-heart",
+        "label": "Trace: Limpid Heart",
+        "kind": "trace",
+        "does": [],
+        "gameText": "When entering the Finality: Contra-Break state, action advances by 100%."
+      },
+      {
+        "id": "eidolon-1",
+        "label": "Eidolon 1: Wings Wet and Heavy",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 1
+        },
+        "does": [],
+        "gameText": "When Firefly • Afterflare is the Finality Leader, at the start of battle, gains a fixed 300 Finality Energy. During Finality Chorus, Firefly • Afterflare gains a fixed 50 Finality Energy after each action (up to 800 Finality Energy can be gained via this effect within a single Finality Chorus).\nWhen the Contra-Toughness applied by Firefly • Afterflare triggers Contra-Break, increases the multiplier of this Contra-Break DMG by 50%."
+      },
+      {
+        "id": "eidolon-2",
+        "label": "Eidolon 2: Tremor in a Stilled Cocoon",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 2
+        },
+        "does": [],
+        "gameText": "The Ultimate additionally deals fixed Fire Toughness Reduction equal to 20% of their original Max Toughness to all enemies (at least 10 and at most 300).\nWhen causing the target to go into Weakness Break state using Enhanced Skill, when triggering Contra-Break, or when hitting a target in the Weakness Protected state, Firefly • Afterflare immediately gains 1 extra turn during which an Ultimate can be inserted and used. This effect can trigger 1 time per turn, and the trigger count resets at the start of Firefly • Afterflare's turn."
+      },
+      {
+        "id": "eidolon-3",
+        "label": "Eidolon 3: Flare across a Forsaken Land",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 3
+        },
+        "does": [],
+        "gameText": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.\nFinality Skill Lv. +1, up to a maximum of Lv. 15."
+      },
+      {
+        "id": "eidolon-4",
+        "label": "Eidolon 4: Blaze through a Bygone Dream",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 4
+        },
+        "does": [],
+        "gameText": "Finality: Contra-Break: Immune to Crowd Control debuffs. DMG taken by all allies reduces by 10%, and their All-Type RES PEN increases by 10%."
+      },
+      {
+        "id": "eidolon-5",
+        "label": "Eidolon 5: Eclosion at a Kindled Dawn",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 5
+        },
+        "does": [],
+        "gameText": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.\nFinality Skill Lv. +1, up to a maximum of Lv. 15."
+      },
+      {
+        "id": "eidolon-6",
+        "label": "Eidolon 6: The Fervent Wish, Once More",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 6
+        },
+        "does": [],
+        "gameText": "While Firefly • Afterflare is on the field, enemy targets' recoverable Max Toughness decreases by 20%.\nFinality: Contra-Break: Contra-Time DMG dealt by Firefly • Afterflare gains 25% Final Amplification. After Firefly • Afterflare uses an attack, she additionally deals 1 instance of True DMG to each enemy target hit by this attack, with the DMG amount equal to 20% of the total Contra-Break DMG dealt by this unit to that target during this attack."
+      }
+    ],
+    "beta": true
+  },
+  {
+    "characterId": "1602",
+    "source": "nanoka.cc",
+    "version": "4.8.51",
+    "skills": [
+      {
+        "id": "skill-basic-atk-rod-cast-at-tides",
+        "label": "Basic ATK: Rod Cast at Tides (Lv. 6)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Deals Physical DMG equal to 100% of Hearthlorn's ATK to one designated enemy."
+      },
+      {
+        "id": "skill-skill-be-my-lighthouse",
+        "label": "Skill: Be My Lighthouse (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Makes one designated ally character other than this unit the \"First Mate.\" \"First Mate\" only takes effect on the most recent target. Grants corresponding effects to the target based on the active Filmset in the Innate Trace:\n\"Trailblaze Filmset\": Regenerates a fixed amount of 20 Energy.\n\"Finality Filmset\": Gains a fixed amount of 350 Finality Energy.\nAfterward, Hearthlorn enters the \"Voyage\" state for 3 turn(s). This duration decreases by 1 at the start of this unit's turn. While in the \"Voyage\" state, Hearthlorn's Skill is enhanced, Basic ATK cannot be used, and Hearthlorn cannot receive action advance effects from ally targets.\nWhen the \"First Mate\" uses an attack, Hearthlorn gains 1 point of \"Course,\" up to 20 point(s). Increases the CRIT DMG of both Hearthlorn and the \"First Mate\" by (20% + 3.0% × \"Course\"). When \"Voyage\" ends, 75% of \"Course\" is deducted."
+      },
+      {
+        "id": "skill-ultimate-a-new-era-roars-for-you",
+        "label": "Ultimate: A New Era Roars for You! (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Gains 3 \"Course\" and increases all allies' All-Type RES PEN by 25% for 3 turn(s). Then, deals Physical DMG equal to 300% of Hearthlorn's ATK to all enemies."
+      },
+      {
+        "id": "skill-talent-star-by-star-the-clockhand-runs",
+        "label": "Talent: Star by Star, the Clockhand Runs (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Activates the corresponding effect based on the active Filmset in Innate Trace:\n\"Trailblaze Filmset\": Increases the Skill DMG dealt by the \"First Mate\" by 60%, and additionally increases the Skill DMG dealt outside of their turn by 30%. When the \"First Mate\" uses their Ultimate, Hearthlorn immediately uses 1 instance of Enhanced Skill that is considered as a Follow-Up ATK. This effect can trigger up to 1 time per turn, and its trigger count resets at the start of Hearthlorn's turn.\n\"Finality Filmset\": The \"First Mate\" gains a 25% Contra-Time DMG Boost. While Hearthlorn is in the Finality: Contra-Time state, Direct DMG dealt by the \"First Mate\" is upgraded to Contra-Time DMG. Contra-Time Overture: Hearthlorn immediately uses 1 instance of Enhanced Skill considered as a Follow-Up ATK, and the \"First Mate\" gains a 15% Contra-Time DMG Boost, lasting for 3 turn(s). This effect can trigger up to 4 time(s), and its trigger count resets at the start of Hearthlorn's turn."
+      },
+      {
+        "id": "skill-technique-forsaken-of-the-shore",
+        "label": "Technique: Forsaken of the Shore",
+        "kind": "skill",
+        "does": [],
+        "gameText": "After using Technique, creates a Dimension that lasts for 15 second(s). Enemies within the Dimension are pulled by the Dimension and cannot move. After actively entering combat with enemies within the Dimension, Hearthlorn gains 5 \"Course\" and automatically triggers the Skill 1 time on the combat initiator other than this unit. This trigger does not consume Skill Points. Only 1 Dimension Effect created by allies can exist at the same time."
+      },
+      {
+        "id": "skill-skill-join-my-voyage",
+        "label": "Skill: Join My Voyage (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Gains 1 \"Course\" and deals Physical DMG equal to 200% of Hearthlorn's ATK to all enemies. This ability does not consume Skill Points."
+      },
+      {
+        "id": "skill-innate-trace-finality-s-chronocosm-beyond-time-and-tide",
+        "label": "Innate Trace: Finality's Chronocosm: Beyond Time and Tide",
+        "kind": "skill",
+        "does": [],
+        "gameText": "If there are no Finality characters in the team, activates \"Trailblaze Filmset\": All allies' CRIT DMG increases by 35%.\nIf there are Finality characters in the team, activates \"Finality Filmset\": All allies' base Contra-Time DMG increases by 15.0%. During Finality Chorus, Hearthlorn enters the Finality: Contra-Time state, and Direct DMG dealt is upgraded to Contra-Time DMG. When Finality Chorus starts, triggers this unit's Contra-Time Overture effect."
+      },
+      {
+        "id": "trace-the-course-through-fog",
+        "label": "Trace: The Course Through Fog",
+        "kind": "trace",
+        "does": [],
+        "gameText": "When \"First Mate\" uses Skill, Hearthlorn additionally uses Enhanced Skill 1 time, which is considered as a Follow-Up ATK. This effect can trigger up to 1 time, and the trigger count resets when \"Voyage\" ends."
+      },
+      {
+        "id": "trace-the-stride-without-rest",
+        "label": "Trace: The Stride Without Rest",
+        "kind": "trace",
+        "does": [],
+        "gameText": "When \"First Mate\" is present on the field, increases Hearthlorn's CRIT Rate by 100%. When using Ultimate, recovers 1 Skill Point."
+      },
+      {
+        "id": "trace-the-dream-from-youth",
+        "label": "Trace: The Dream From Youth",
+        "kind": "trace",
+        "does": [],
+        "gameText": "When Hearthlorn's SPD is equal to or higher than 120, increases his DMG dealt by 30%. For every 1 point of SPD exceeded, additionally increases his DMG dealt by 1%. Up to a max of 200 excess SPD can be taken into account for this effect."
+      },
+      {
+        "id": "eidolon-1",
+        "label": "Eidolon 1: Call Me Mikhail",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 1
+        },
+        "does": [],
+        "gameText": "After using the Skill \"Be My Lighthouse,\" immediately uses 1 Enhanced Skill that is considered as a Follow-Up ATK, and reduces the duration of \"Voyage\" by 1 turn. When Voyage ends, \"Voyage\" will no longer be deducted.\nWhen using the Enhanced Skill, reduces enemy targets' DEF by 15% for 3 turn(s)."
+      },
+      {
+        "id": "eidolon-2",
+        "label": "Eidolon 2: From Golden Harbor, I Sailed Anew",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 2
+        },
+        "does": [],
+        "gameText": "Increases Hearthlorn's SPD by 20% and Max \"Course\" by 10, and additionally gains 10 \"Course\" upon entering combat. Provides additional effects to \"First Mate\" based on the active Filmset in the Innate Trace:\n\"Trailblaze Filmset\": Additionally increases Skill DMG dealt by (2% × \"Course\").\n\"Finality Filmset\": Gains a (1% × \"Course\") Contra-Time DMG Boost."
+      },
+      {
+        "id": "eidolon-3",
+        "label": "Eidolon 3: Yet Reefs of Dark Beset My Tale",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 3
+        },
+        "does": [],
+        "gameText": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15."
+      },
+      {
+        "id": "eidolon-4",
+        "label": "Eidolon 4: Afar Stood Hearth and Home Forlorn",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 4
+        },
+        "does": [],
+        "gameText": "Increases the DMG Boost effect of the Trace \"The Dream From Youth\" by 100% of its original value."
+      },
+      {
+        "id": "eidolon-5",
+        "label": "Eidolon 5: I Dwelt Not On the Wreck of Yore",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 5
+        },
+        "does": [],
+        "gameText": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10."
+      },
+      {
+        "id": "eidolon-6",
+        "label": "Eidolon 6: No Stranger to This Unmoored Voyage",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 6
+        },
+        "does": [],
+        "gameText": "Grants additional effects to the \"First Mate\" based on the active Filmset in the Innate Trace:\n\"Trailblaze Filmset\": Skill DMG dealt is equal to 120% of its original DMG.\n\"Finality Filmset\": Contra-Time DMG dealt gains 15% Final Amplification.\nHearthlorn can also gain the continuous buff effects provided by the \"First Mate\" state.\nAt the start of this unit's turn, resets the trigger count of the Trace \"The Course Through Fog.\" Enhanced Skill additionally deals 3 instance(s) of DMG, with each instance dealing Physical DMG equal to 120% of Hearthlorn's ATK to one random enemy."
+      }
+    ],
+    "beta": true
+  },
+  {
     "characterId": "8001",
     "source": "nanoka.cc",
     "version": "4.8",
@@ -15277,5 +15574,295 @@
         "gameText": "When using Elation Skill, increases this unit's CRIT DMG by 100% for 3 turns."
       }
     ]
+  },
+  {
+    "characterId": "8011",
+    "source": "nanoka.cc",
+    "version": "4.8.51",
+    "skills": [
+      {
+        "id": "skill-basic-atk-the-splitting-of-a-second",
+        "label": "Basic ATK: The Splitting of a Second (Lv. 6)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Deals Wind Contra-Time DMG equal to 100% of the Trailblazer's ATK to one designated enemy.\nFinality: Contra-Break: Changes this ability's DMG to Trailblazer's 200% Wind Contra-Break DMG."
+      },
+      {
+        "id": "skill-skill-rewind-the-moment-of-truth",
+        "label": "Skill: Rewind! The Moment of Truth (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Makes one ally character become the \"Doomsday Harbinger\" and increases their CRIT Rate.20%. \"Doomsday Harbinger\" only takes effect on the newest target using Skill.\nFinality: Contra-Break: \"Doomsday Harbinger\"'s Break Effect increases by 40%.\nOtherFinality states: DMG dealt by \"Doomsday Harbinger\" increases by 40%."
+      },
+      {
+        "id": "skill-ultimate-blaze-beyond-bounds",
+        "label": "Ultimate: Blaze Beyond Bounds (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Gains 100 fixed Finality Energy. Deals Wind Contra-Time DMG equal to 200% of the Trailblazer's ATK to all enemies.\nFinality: Contra-Break: Changes this ability's DMG to Trailblazer's 200% Wind Contra-Break DMG."
+      },
+      {
+        "id": "skill-talent-frozen-time-flow-anew",
+        "label": "Talent: Frozen Time, Flow Anew! (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When the Trailblazer attacks, inflicts 1 random Weakness Type  on the target for 3 turn(s), prioritizing Weakness Type(s) of the Types of characters currently in the team.\nWhen the Trailblazer takes action, gains 1 Charge. While the Trailblazer is in any Finality state, when Charge reaches 6 point(s), consumes 6 Charge and launches the corresponding Follow-Up ATK based on the current state:\nFinality: Contra-Break: Deals Trailblazer's 300% Wind Contra-Break DMG to all enemies, and additionally deals Trailblazer's 100% Wind Contra-Break DMG to enemy targets with at least 3 Weakness Type(s).\nOther Finality states: Deals Wind Contra-Time DMG equal to 200% of the Trailblazer's ATK to all enemies, and additionally deals Wind Contra-Time DMG equal to 100% of the Trailblazer's ATK to enemy targets with at least 3 Weakness Type(s)."
+      },
+      {
+        "id": "skill-technique-this-is-my-finality",
+        "label": "Technique: This Is \"My\" Finality!",
+        "kind": "skill",
+        "does": [],
+        "gameText": "After using Technique, at the start of the next battle, gains a fixed 250 Finality Energy. If the Trailblazer is the Finality Leader, additionally gains a fixed 250 Finality Energy."
+      },
+      {
+        "id": "skill-finality-skill-contratemporal-traversal",
+        "label": "Finality Skill: Contratemporal Traversal (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Activates Finality Chorus. During this time, increases the SPD of the Trailblazer and \"Doomsday Harbinger\" by 10%. When an enemy target has at least 3/5/7 Type Weakness(es), the Contra-Time DMG they receive increases by 10.0%/15.0%/25.0%."
+      },
+      {
+        "id": "skill-innate-trace-finality-s-chronocosm-your-end-is-mine",
+        "label": "Innate Trace: Finality's Chronocosm: Your End Is Mine",
+        "kind": "skill",
+        "does": [],
+        "gameText": "During Finality Chorus, if \"Doomsday Harbinger\" is not the Trailblazer and is in the Finality: Contra-Break state, the Trailblazer enters the Finality: Contra-Break state. Otherwise, enters the Finality: Contra-Time state.\nFinality: Contra-Break: Break DMG dealt is upgraded to Contra-Break DMG.\nOther Finality states: Direct DMG dealt is upgraded to Contra-Time DMG.\n\nWhen the Trailblazer is on the field, all allies' base Contra-Time DMG increases by 15.0%."
+      },
+      {
+        "id": "skill-finality-skill-it-s-never-too-late",
+        "label": "Finality Skill: It's Never Too Late (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Outside of Finality Chorus, when an ally target attacks, if they hit any enemy target's Weakness Type, gain 100 Finality Energy. This effect can trigger up to 5 time(s), and the trigger count resets at the start of the Trailblazer's turn.\nFinality Energy has a max limit of 1000, and Finality Countdown has a base SPD of 80."
+      },
+      {
+        "id": "trace-unseal-yesterday-s-script",
+        "label": "Trace: Unseal Yesterday's Script",
+        "kind": "trace",
+        "does": [],
+        "gameText": "Finality: Contra-Break: When using the Talent's Follow-Up ATK, Break Effect increases by 100%, lasting until the current attack ends.\nOther Finality state: When using the Talent's Follow-Up ATK, DMG dealt increases by 100%, lasting until the current attack ends."
+      },
+      {
+        "id": "trace-embrace-tomorrow-s-stars",
+        "label": "Trace: Embrace Tomorrow's Stars",
+        "kind": "trace",
+        "does": [],
+        "gameText": "Any Finality state: When using an attack, gains a fixed 25 Finality Energy. This effect can trigger up to 4 time(s) in a single Finality Chorus."
+      },
+      {
+        "id": "trace-onward-to-the-journey-that-is-yours",
+        "label": "Trace: Onward! To the Journey That Is Yours",
+        "kind": "trace",
+        "does": [],
+        "gameText": "When using Basic ATK, additionally gains 1 point of Charge."
+      },
+      {
+        "id": "eidolon-1",
+        "label": "Eidolon 1: Terra Innominata, Falsely Mirrored",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 1
+        },
+        "does": [],
+        "gameText": "When using Ultimate, Contra-Time DMG taken by enemy targets increases by 10%, lasting for 3 turn(s)."
+      },
+      {
+        "id": "eidolon-2",
+        "label": "Eidolon 2: Golden Gaze, Inexorably Tethered",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 2
+        },
+        "does": [],
+        "gameText": "Any Finality state: CRIT Rate increases by 20% and CRIT DMG increases by 50%."
+      },
+      {
+        "id": "eidolon-3",
+        "label": "Eidolon 3: To Step in the Same River Twice",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 3
+        },
+        "does": [],
+        "gameText": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.\nFinality Skill Lv. +1, up to a maximum of Lv. 15."
+      },
+      {
+        "id": "eidolon-4",
+        "label": "Eidolon 4: To \"You\" Who Treads This Trail",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 4
+        },
+        "does": [],
+        "gameText": "When the Trailblazer uses an attack and hits an enemy target with at least 2 Weakness(es), the Trailblazer gains a 15% Contra-Time DMG Boost, lasting for 3 turn(s)."
+      },
+      {
+        "id": "eidolon-5",
+        "label": "Eidolon 5: To \"Me\" Who Closes This Course",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 5
+        },
+        "does": [],
+        "gameText": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.\nFinality Skill Lv. +1, up to a maximum of Lv. 15."
+      },
+      {
+        "id": "eidolon-6",
+        "label": "Eidolon 6: Yes, Time Is What We Are",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 6
+        },
+        "does": [],
+        "gameText": "When using the Talent's Follow-Up ATK, increases the CRIT DMG received by enemy targets with at least 3 Weaknesses by 100%, lasting until the end of this attack."
+      }
+    ],
+    "beta": true
+  },
+  {
+    "characterId": "8012",
+    "source": "nanoka.cc",
+    "version": "4.8.51",
+    "skills": [
+      {
+        "id": "skill-basic-atk-the-splitting-of-a-second",
+        "label": "Basic ATK: The Splitting of a Second (Lv. 6)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Deals Wind Contra-Time DMG equal to 100% of the Trailblazer's ATK to one designated enemy.\nFinality: Contra-Break: Changes this ability's DMG to Trailblazer's 200% Wind Contra-Break DMG."
+      },
+      {
+        "id": "skill-skill-rewind-the-moment-of-truth",
+        "label": "Skill: Rewind! The Moment of Truth (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Makes one ally character become the \"Doomsday Harbinger\" and increases their CRIT Rate.20%. \"Doomsday Harbinger\" only takes effect on the newest target using Skill.\nFinality: Contra-Break: \"Doomsday Harbinger\"'s Break Effect increases by 40%.\nOtherFinality states: DMG dealt by \"Doomsday Harbinger\" increases by 40%."
+      },
+      {
+        "id": "skill-ultimate-blaze-beyond-bounds",
+        "label": "Ultimate: Blaze Beyond Bounds (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Gains 100 fixed Finality Energy. Deals Wind Contra-Time DMG equal to 200% of the Trailblazer's ATK to all enemies.\nFinality: Contra-Break: Changes this ability's DMG to Trailblazer's 200% Wind Contra-Break DMG."
+      },
+      {
+        "id": "skill-talent-frozen-time-flow-anew",
+        "label": "Talent: Frozen Time, Flow Anew! (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "When the Trailblazer attacks, inflicts 1 random Weakness Type  on the target for 3 turn(s), prioritizing Weakness Type(s) of the Types of characters currently in the team.\nWhen the Trailblazer takes action, gains 1 Charge. While the Trailblazer is in any Finality state, when Charge reaches 6 point(s), consumes 6 Charge and launches the corresponding Follow-Up ATK based on the current state:\nFinality: Contra-Break: Deals Trailblazer's 300% Wind Contra-Break DMG to all enemies, and additionally deals Trailblazer's 100% Wind Contra-Break DMG to enemy targets with at least 3 Weakness Type(s).\nOther Finality states: Deals Wind Contra-Time DMG equal to 200% of the Trailblazer's ATK to all enemies, and additionally deals Wind Contra-Time DMG equal to 100% of the Trailblazer's ATK to enemy targets with at least 3 Weakness Type(s)."
+      },
+      {
+        "id": "skill-technique-this-is-my-finality",
+        "label": "Technique: This Is \"My\" Finality!",
+        "kind": "skill",
+        "does": [],
+        "gameText": "After using Technique, at the start of the next battle, gains a fixed 250 Finality Energy. If the Trailblazer is the Finality Leader, additionally gains a fixed 250 Finality Energy."
+      },
+      {
+        "id": "skill-finality-skill-contratemporal-traversal",
+        "label": "Finality Skill: Contratemporal Traversal (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Activates Finality Chorus. During this time, increases the SPD of the Trailblazer and \"Doomsday Harbinger\" by 10%. When an enemy target has at least 3/5/7 Type Weakness(es), the Contra-Time DMG they receive increases by 10.0%/15.0%/25.0%."
+      },
+      {
+        "id": "skill-innate-trace-finality-s-chronocosm-your-end-is-mine",
+        "label": "Innate Trace: Finality's Chronocosm: Your End Is Mine",
+        "kind": "skill",
+        "does": [],
+        "gameText": "During Finality Chorus, if \"Doomsday Harbinger\" is not the Trailblazer and is in the Finality: Contra-Break state, the Trailblazer enters the Finality: Contra-Break state. Otherwise, enters the Finality: Contra-Time state.\nFinality: Contra-Break: Break DMG dealt is upgraded to Contra-Break DMG.\nOther Finality states: Direct DMG dealt is upgraded to Contra-Time DMG.\n\nWhen the Trailblazer is on the field, all allies' base Contra-Time DMG increases by 15.0%."
+      },
+      {
+        "id": "skill-finality-skill-it-s-never-too-late",
+        "label": "Finality Skill: It's Never Too Late (Lv. 10)",
+        "kind": "skill",
+        "does": [],
+        "gameText": "Outside of Finality Chorus, when an ally target attacks, if they hit any enemy target's Weakness Type, gain 100 Finality Energy. This effect can trigger up to 5 time(s), and the trigger count resets at the start of the Trailblazer's turn.\nFinality Energy has a max limit of 1000, and Finality Countdown has a base SPD of 80."
+      },
+      {
+        "id": "trace-unseal-yesterday-s-script",
+        "label": "Trace: Unseal Yesterday's Script",
+        "kind": "trace",
+        "does": [],
+        "gameText": "Finality: Contra-Break: When using the Talent's Follow-Up ATK, Break Effect increases by 100%, lasting until the current attack ends.\nOther Finality state: When using the Talent's Follow-Up ATK, DMG dealt increases by 100%, lasting until the current attack ends."
+      },
+      {
+        "id": "trace-embrace-tomorrow-s-stars",
+        "label": "Trace: Embrace Tomorrow's Stars",
+        "kind": "trace",
+        "does": [],
+        "gameText": "Any Finality state: When using an attack, gains a fixed 25 Finality Energy. This effect can trigger up to 4 time(s) in a single Finality Chorus."
+      },
+      {
+        "id": "trace-onward-to-the-journey-that-is-yours",
+        "label": "Trace: Onward! To the Journey That Is Yours",
+        "kind": "trace",
+        "does": [],
+        "gameText": "When using Basic ATK, additionally gains 1 point of Charge."
+      },
+      {
+        "id": "eidolon-1",
+        "label": "Eidolon 1: Terra Innominata, Falsely Mirrored",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 1
+        },
+        "does": [],
+        "gameText": "When using Ultimate, Contra-Time DMG taken by enemy targets increases by 10%, lasting for 3 turn(s)."
+      },
+      {
+        "id": "eidolon-2",
+        "label": "Eidolon 2: Golden Gaze, Inexorably Tethered",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 2
+        },
+        "does": [],
+        "gameText": "Any Finality state: CRIT Rate increases by 20% and CRIT DMG increases by 50%."
+      },
+      {
+        "id": "eidolon-3",
+        "label": "Eidolon 3: To Step in the Same River Twice",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 3
+        },
+        "does": [],
+        "gameText": "Skill Lv. +2, up to a maximum of Lv. 15.\nTalent Lv. +2, up to a maximum of Lv. 15.\nFinality Skill Lv. +1, up to a maximum of Lv. 15."
+      },
+      {
+        "id": "eidolon-4",
+        "label": "Eidolon 4: To \"You\" Who Treads This Trail",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 4
+        },
+        "does": [],
+        "gameText": "When the Trailblazer uses an attack and hits an enemy target with at least 2 Weakness(es), the Trailblazer gains a 15% Contra-Time DMG Boost, lasting for 3 turn(s)."
+      },
+      {
+        "id": "eidolon-5",
+        "label": "Eidolon 5: To \"Me\" Who Closes This Course",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 5
+        },
+        "does": [],
+        "gameText": "Ultimate Lv. +2, up to a maximum of Lv. 15.\nBasic ATK Lv. +1, up to a maximum of Lv. 10.\nFinality Skill Lv. +1, up to a maximum of Lv. 15."
+      },
+      {
+        "id": "eidolon-6",
+        "label": "Eidolon 6: Yes, Time Is What We Are",
+        "kind": "eidolon",
+        "unlock": {
+          "dupes": 6
+        },
+        "does": [],
+        "gameText": "When using the Talent's Follow-Up ATK, increases the CRIT DMG received by enemy targets with at least 3 Weaknesses by 100%, lasting until the end of this attack."
+      }
+    ],
+    "beta": true
   }
 ]

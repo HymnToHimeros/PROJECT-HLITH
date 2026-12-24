@@ -285,7 +285,7 @@ interface WeaponOut {
   source: string;
 }
 /** HSR Light Cone `baseType` → path, as `role` in characters.json. */
-const HSR_PATH: Record<string, string> = { Warrior: 'destruction', Rogue: 'hunt', Mage: 'erudition', Shaman: 'harmony', Warlock: 'nihility', Knight: 'preservation', Priest: 'abundance', Memory: 'remembrance', Elation: 'elation' };
+const HSR_PATH: Record<string, string> = { Warrior: 'destruction', Rogue: 'hunt', Mage: 'erudition', Shaman: 'harmony', Warlock: 'nihility', Knight: 'preservation', Priest: 'abundance', Memory: 'remembrance', Elation: 'elation', Finality: 'finality' };
 /** ZZZ W-Engine `type` → specialty, as `role` in characters.json. */
 const ZZZ_SPECIALTY: Record<number, string> = { 1: 'attack', 2: 'stun', 3: 'anomaly', 4: 'support', 5: 'defense', 6: 'rupture', 7: 'armorer' };
 const RARITY: Record<number, WeaponOut['rarity']> = { 5: 'top', 4: 'mid', 3: 'low' };
