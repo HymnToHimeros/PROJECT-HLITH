@@ -1008,6 +1008,20 @@
     "loginDays": 7
   },
   {
+    "id": "shiyu-defense-critical-node-2026-12-25",
+    "title": "Shiyu Defense: Critical Node",
+    "kind": "endgame",
+    "start": "2026-12-24T20:00:00.000Z",
+    "end": "2027-01-07T19:59:59.000Z",
+    "reward": 780,
+    "currency": "polychrome",
+    "serverTime": {
+      "base": 8,
+      "start": true,
+      "end": true
+    }
+  },
+  {
     "id": "snap-tracking-hot-topics-2027-01-01",
     "title": "Snap! Tracking Hot Topics!",
     "kind": "event",
